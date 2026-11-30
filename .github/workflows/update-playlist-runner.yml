@@ -141,7 +141,8 @@ jobs:
           "$PY" -m unittest discover -s scripts -p 'test_*.py'
 
       - name: Sync and compare Guovin candidates
-        run: "$PY" scripts/sync_guovin.py
+        run: |
+          "$PY" scripts/sync_guovin.py
 
       - name: Discover, probe and rank streams
         env:
