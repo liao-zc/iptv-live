@@ -1,0 +1,21 @@
+name: Mainland runner heartbeat
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mainland-runner-heartbeat
+  cancel-in-progress: true
+
+jobs:
+  heartbeat:
+    runs-on: [self-hosted, linux, x64, mainland]
+    timeout-minutes: 5
+    steps:
+      - name: Report online
+        run: echo "mainland runner online at $(date -u +%Y-%m-%dT%H:%M:%SZ)"

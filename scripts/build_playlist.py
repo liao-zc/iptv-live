@@ -17,6 +17,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -29,6 +30,8 @@ from stream_checks import balanced_candidates, media_probe, decode_video, select
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "Mozilla/5.0 APTV-Live-Aggregator/2.0"
 MAX_DOWNLOAD = 512 * 1024
+DNS_TIMEOUT = 3
+_dns_cache: dict[tuple[str, int], list | None] = {}
 
 
 @dataclasses.dataclass
@@ -73,12 +76,36 @@ def atomic_json(path: Path, value) -> None:
     temp.replace(path)
 
 
+def resolve_host(host: str, port: int) -> list | None:
+    """Resolve DNS with a hard timeout; getaddrinfo itself ignores socket timeouts."""
+    key = (host, port)
+    if key in _dns_cache:
+        return _dns_cache[key]
+    result: dict[str, object] = {}
+
+    def worker() -> None:
+        try:
+            result["value"] = socket.getaddrinfo(host, port)
+        except OSError as exc:
+            result["error"] = exc
+
+    thread = threading.Thread(target=worker, daemon=True)
+    thread.start()
+    thread.join(DNS_TIMEOUT)
+    value = result.get("value")
+    _dns_cache[key] = value if isinstance(value, list) else None
+    return _dns_cache[key]
+
+
 def safe_public_url(url: str) -> bool:
     try:
         parsed = urllib.parse.urlsplit(url.split("|", 1)[0])
         if parsed.scheme not in {"http", "https"} or not parsed.hostname or parsed.username:
             return False
-        for item in socket.getaddrinfo(parsed.hostname, parsed.port or (443 if parsed.scheme == "https" else 80)):
+        addresses = resolve_host(parsed.hostname, parsed.port or (443 if parsed.scheme == "https" else 80))
+        if not addresses:
+            return False
+        for item in addresses:
             address = ipaddress.ip_address(item[4][0])
             if not address.is_global:
                 return False

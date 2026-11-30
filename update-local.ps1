@@ -133,19 +133,35 @@ Write-Host "ffmpeg : $Ffmpeg"
 
 Write-Step 'Checking egress IP'
 $isMainland = $false
-try {
-    $ipInfo = Invoke-RestMethod -Uri 'https://myip.ipip.net' -TimeoutSec 10
-    Write-Host "Egress: $ipInfo"
-    # Use code points to avoid Windows PowerShell 5.1 misreading UTF-8 literals.
-    $mainland = [string]([char]0x4E2D) + [char]0x56FD
-    $excluded = ([string]([char]0x9999) + [char]0x6E2F) + '|' + ([string]([char]0x6FB3) + [char]0x95E8) + '|' + ([string]([char]0x53F0) + [char]0x6E7E)
-    $isMainland = ($ipInfo -match $mainland) -and ($ipInfo -notmatch $excluded)
-    if (-not $isMainland) {
-        Write-Warning 'Egress IP is not mainland China. Disable VPN/proxy before validating.'
+$rawGeo = (& curl.exe --noproxy '*' -sS --connect-timeout 3 --max-time 10 'https://ipinfo.io/json' 2>$null | Out-String).Trim()
+if ($LASTEXITCODE -eq 0 -and $rawGeo) {
+    try {
+        $geo = $rawGeo | ConvertFrom-Json
+        Write-Host "Egress: IP=$($geo.ip) country=$($geo.country) region=$($geo.region) city=$($geo.city) org=$($geo.org)"
+        if ($geo.country -eq 'CN') { $isMainland = $true }
+    }
+    catch {
+        Write-Warning "Cannot parse ipinfo.io response: $($_.Exception.Message)"
     }
 }
-catch {
-    Write-Warning "Cannot query egress IP: $($_.Exception.Message)"
+else {
+    Write-Warning 'Cannot query ipinfo.io.'
+}
+if (-not $isMainland) {
+    $rawIp = (& curl.exe --noproxy '*' -sS --connect-timeout 3 --max-time 8 'https://myip.ipip.net' 2>$null | Out-String).Trim()
+    if ($LASTEXITCODE -eq 0 -and $rawIp) {
+        Write-Host "Egress: $rawIp"
+        # Use code points to avoid Windows PowerShell 5.1 misreading UTF-8 literals.
+        $mainland = [string]([char]0x4E2D) + [char]0x56FD
+        $excluded = ([string]([char]0x9999) + [char]0x6E2F) + '|' + ([string]([char]0x6FB3) + [char]0x95E8) + '|' + ([string]([char]0x53F0) + [char]0x6E7E)
+        $isMainland = ($rawIp -match $mainland) -and ($rawIp -notmatch $excluded)
+    }
+    else {
+        Write-Warning 'Cannot query myip.ipip.net.'
+    }
+}
+if (-not $isMainland) {
+    Write-Warning 'Egress IP is not mainland China. Disable VPN/proxy before validating.'
 }
 
 if (-not $isMainland -and -not $AllowNonMainland) {
@@ -176,7 +192,7 @@ catch {
 }
 
 Write-Step 'Result summary'
-$report = Get-Content (Join-Path $RepoRoot 'reports/latest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+$report = Get-Content (Join-Path $RepoRoot 'reports/latest.json') -Raw | ConvertFrom-Json
 $enabled = @(Select-String -Path (Join-Path $RepoRoot 'IPTV_ALL.m3u') -Pattern '^#EXTINF').Count
 Write-Host ("node={0} generated_at={1}" -f $report.node, $report.generated_at)
 Write-Host ("channels={0} disabled={1} IPTV_ALL_enabled={2}" -f $report.channel_count, $report.disabled_channel_count, $enabled)

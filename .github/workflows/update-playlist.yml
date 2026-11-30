@@ -17,19 +17,47 @@ on:
 permissions:
   contents: write
   issues: read
+  actions: read
 
 concurrency:
   group: update-aptv-playlist
   cancel-in-progress: true
 
 jobs:
+  detect-runner:
+    runs-on: ubuntu-latest
+    outputs:
+      runner: ${{ steps.pick.outputs.runner }}
+      mode: ${{ steps.pick.outputs.mode }}
+    steps:
+      - name: Detect mainland runner heartbeat
+        id: pick
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          online=false
+          recent=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/runner-heartbeat.yml/runs?status=completed&per_page=1" --jq '.workflow_runs[0].updated_at // empty' 2>/dev/null || true)
+          if [ -n "$recent" ]; then
+            age=$(( $(date -u +%s) - $(date -u -d "$recent" +%s) ))
+            if [ "$age" -lt 1800 ]; then online=true; fi
+          fi
+          if [ "$online" = true ]; then
+            echo 'runner=["self-hosted","linux","x64","mainland"]' >> "$GITHUB_OUTPUT"
+            echo 'mode=mainland' >> "$GITHUB_OUTPUT"
+          else
+            echo 'runner=["ubuntu-latest"]' >> "$GITHUB_OUTPUT"
+            echo 'mode=github' >> "$GITHUB_OUTPUT"
+          fi
+
   update:
-    # Prefer a mainland-China self-hosted runner when MAINLAND_RUNNER_READY=true.
-    # Otherwise fall back to a GitHub-hosted runner so the playlist keeps updating.
+    # Prefer the mainland self-hosted runner when its heartbeat is fresh.
+    # Fall back to a GitHub-hosted runner so the playlist keeps updating.
     # Issue-triggered runs are limited to the repository owner to protect a
     # self-hosted runner from untrusted issue content.
+    needs: detect-runner
     if: github.event_name != 'issues' || github.event.issue.user.login == github.repository_owner
-    runs-on: ${{ vars.MAINLAND_RUNNER_READY == 'true' && fromJSON('["self-hosted","linux","x64","mainland"]') || fromJSON('["ubuntu-latest"]') }}
+    runs-on: ${{ fromJSON(needs.detect-runner.outputs.runner) }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -37,7 +65,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install probe tools (GitHub-hosted fallback)
-        if: vars.MAINLAND_RUNNER_READY != 'true'
+        if: needs.detect-runner.outputs.mode != 'mainland'
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Verify probe toolchain
@@ -58,7 +86,7 @@ jobs:
       - name: Discover, probe and rank streams
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          APTV_PROBE_NODE: ${{ vars.MAINLAND_RUNNER_READY == 'true' && 'mainland-self-hosted' || 'github-hosted-overseas' }}
+          APTV_PROBE_NODE: ${{ needs.detect-runner.outputs.mode == 'mainland' && 'mainland-self-hosted' || 'github-hosted-overseas' }}
         run: |
           success=false
           for attempt in 1 2 3; do
