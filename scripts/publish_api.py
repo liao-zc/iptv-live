@@ -12,6 +12,7 @@ import base64
 import json
 import os
 import subprocess
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -70,6 +71,19 @@ def staged_paths() -> list[str]:
         for item in result.stdout.split(b"\0")
         if item
     ]
+
+
+def collect_paths(arguments: list[str]) -> list[str]:
+    paths: set[str] = set()
+    for argument in arguments:
+        local = Path(argument)
+        if local.is_dir():
+            paths.update(str(item.as_posix()) for item in local.rglob("*") if item.is_file())
+        elif local.is_file():
+            paths.add(local.as_posix())
+        else:
+            print(f"Skipping missing path: {argument}", file=sys.stderr)
+    return sorted(paths)
 
 
 def build_tree_entries(repo: str, token: str, paths: list[str]) -> list[dict]:
@@ -138,6 +152,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--message", default="chore: aggregate and validate APTV streams")
     parser.add_argument("--branch", default=os.environ.get("GITHUB_REF_NAME", "main"))
+    parser.add_argument(
+        "paths",
+        nargs="*",
+        help="files or directories to publish; defaults to staged git paths",
+    )
     args = parser.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN", "")
@@ -145,9 +164,9 @@ def main() -> int:
     if not token or not repo:
         raise SystemExit("GITHUB_TOKEN and GITHUB_REPOSITORY are required")
 
-    paths = staged_paths()
+    paths = collect_paths(args.paths) if args.paths else staged_paths()
     if not paths:
-        print("No staged changes to publish.")
+        print("No changes to publish.")
         return 0
 
     sha = publish(repo, token, args.branch, args.message, paths)

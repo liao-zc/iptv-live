@@ -7,7 +7,7 @@ on:
       - 'scripts/**'
       - 'config/**'
       - 'sources/**'
-      - '.github/workflows/update-playlist.yml'
+      - '.github/workflows/update-playlist-runner.yml'
   issues:
     types: [opened, edited, reopened]
   schedule:
@@ -83,9 +83,18 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - name: Download repository snapshot
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          find . -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+          curl --fail --silent --show-error --location --retry 5 --retry-all-errors --max-time 300 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/tarball/${GITHUB_SHA}" -o repo.tar.gz
+          tar -xzf repo.tar.gz --strip-components=1
+          rm repo.tar.gz
 
       - name: Install probe tools (GitHub-hosted fallback)
         if: needs.detect-runner.outputs.mode != 'mainland'
@@ -158,12 +167,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           "$PY" scripts/update_readme_timestamps.py
-          git add -- README.md IPTV_ALL.m3u IPTV_ADULT.m3u data/history.json reports/latest.json sources/ reports/
-          if git diff --cached --quiet; then
-            echo "No result changes."
-          else
-            "$PY" scripts/publish_api.py --branch main --message "chore: aggregate and validate APTV streams"
-          fi
+          "$PY" scripts/publish_api.py --branch main --message "chore: aggregate and validate APTV streams" \
+            README.md IPTV_ALL.m3u IPTV_ADULT.m3u data/history.json reports/latest.json sources reports
 
       - name: Purge jsDelivr playlist caches
         if: success()
