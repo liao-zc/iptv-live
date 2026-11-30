@@ -17,67 +17,17 @@ on:
 permissions:
   contents: write
   issues: read
-  actions: write
 
 concurrency:
   group: update-aptv-playlist
   cancel-in-progress: true
 
 jobs:
-  detect-runner:
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    outputs:
-      runner: ${{ steps.pick.outputs.runner }}
-      mode: ${{ steps.pick.outputs.mode }}
-    steps:
-      - name: Probe mainland runner at update time
-        id: pick
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          online=false
-          # Remove stale queued probes so they do not pile up while the runner is offline.
-          gh run list --repo "$GITHUB_REPOSITORY" --workflow=runner-probe.yml --branch main --status queued --limit 20 --json databaseId --jq '.[].databaseId' 2>/dev/null \
-            | while read -r id; do [ -n "$id" ] && gh run cancel "$id" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || true; done || true
-          before=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow=runner-probe.yml --branch main --limit 1 --json databaseId --jq '.[0].databaseId // empty' 2>/dev/null || true)
-          if gh workflow run runner-probe.yml --repo "$GITHUB_REPOSITORY" --ref main 2>/dev/null; then
-            run_id=""
-            for attempt in $(seq 1 8); do
-              sleep 5
-              info=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow=runner-probe.yml --branch main --limit 1 --json databaseId,status,conclusion --jq '.[0] // empty' 2>/dev/null || true)
-              [ -n "$info" ] || continue
-              id=$(printf '%s' "$info" | jq -r '.databaseId // empty')
-              status=$(printf '%s' "$info" | jq -r '.status // empty')
-              conclusion=$(printf '%s' "$info" | jq -r '.conclusion // empty')
-              [ -n "$id" ] && [ "$id" != "$before" ] || continue
-              run_id="$id"
-              if [ "$status" = "in_progress" ] || { [ "$status" = "completed" ] && [ "$conclusion" = "success" ]; }; then
-                online=true
-                break
-              fi
-            done
-            if [ "$online" != true ] && [ -n "$run_id" ]; then
-              gh run cancel "$run_id" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || true
-            fi
-          fi
-          if [ "$online" = true ]; then
-            echo 'runner=["self-hosted","Windows","X64","mainland"]' >> "$GITHUB_OUTPUT"
-            echo 'mode=mainland' >> "$GITHUB_OUTPUT"
-          else
-            echo 'runner=["ubuntu-latest"]' >> "$GITHUB_OUTPUT"
-            echo 'mode=github' >> "$GITHUB_OUTPUT"
-          fi
-
   update:
-    # Prefer the mainland self-hosted runner when it is online.
-    # Fall back to a GitHub-hosted runner so the playlist keeps updating.
-    # Issue-triggered runs are limited to the repository owner to protect a
-    # self-hosted runner from untrusted issue content.
-    needs: detect-runner
+    # Always validate on a GitHub-hosted runner. The local WiFi runner is not a
+    # representative validation path for mainland mobile playback.
     if: github.event_name != 'issues' || github.event.issue.user.login == github.repository_owner
-    runs-on: ${{ fromJSON(needs.detect-runner.outputs.runner) }}
+    runs-on: ubuntu-latest
     timeout-minutes: 60
     defaults:
       run:
@@ -102,8 +52,7 @@ jobs:
           cp IPTV_ALL.m3u .playlist-baseline/ 2>/dev/null || true
           cp IPTV_ADULT.m3u .playlist-baseline/ 2>/dev/null || true
 
-      - name: Install probe tools (GitHub-hosted fallback)
-        if: needs.detect-runner.outputs.mode != 'mainland'
+      - name: Install probe tools
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Select Python interpreter
@@ -153,7 +102,7 @@ jobs:
       - name: Discover, probe and rank streams
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          APTV_PROBE_NODE: ${{ needs.detect-runner.outputs.mode == 'mainland' && 'mainland-self-hosted' || 'github-hosted-overseas' }}
+          APTV_PROBE_NODE: github-hosted-overseas
         run: |
           success=false
           for attempt in 1 2 3; do

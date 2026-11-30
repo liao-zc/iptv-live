@@ -2,27 +2,21 @@
 
 ## 更新说明
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-11-30 18:18:47**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-11-30 16:11:03**。
 
-`reports/latest.json` 会记录本次验证节点：每次更新开始时先探测大陆 self-hosted runner，在线时优先使用它（`mainland-self-hosted`），否则自动回退到 `github-hosted-overseas`（GitHub 托管 runner，海外节点）。自动更新每 24 小时运行一次；`update-local.ps1` 用于本机大陆网络手动更新，会先检查出口 IP，不是中国大陆会拒绝执行。
+`reports/latest.json` 会记录本次验证节点。当前已关闭本机 self-hosted runner 的直播源验证，所有自动更新统一使用 GitHub 托管 runner（`github-hosted-overseas`）。这样可以避免把本机 WiFi/代理出口的验证结果误认为大陆手机流量可播放的结果。自动更新每 24 小时运行一次；`update-local.ps1` 仅用于本机手动更新，但它同样走本机出口，不代表手机流量。
 
 无效频道会暂时注释并继续复测；检测恢复后会自动重新启用。
 
-### 验证节点切换
+### 验证节点
 
-每次自动更新开始时，会临时触发 `runner-probe.yml` 到标签为 `self-hosted, Windows, X64, mainland` 的 runner；如果在约 40 秒内能开始或成功完成，就使用大陆 runner，否则取消探测并回退到 `ubuntu-latest`。不会再运行独立的高频心跳任务，只在更新时检查一次。
+自动更新不再触发 `runner-probe.yml`，也不再使用本机 self-hosted runner 验证直播源；统一在 `ubuntu-latest` 上探测、生成并发布 M3U。`reports/latest.json` 的 `node` 固定为 `github-hosted-overseas`。
 
-要启用大陆节点：
+本机 runner 可以继续用于其他任务，但不再参与直播源 M3U 的校验。若需要针对手机流量生成专用列表，应使用上海移动网络出口单独验证，而不是使用本机 WiFi。
 
-1. 注册标签为 `self-hosted, Windows, X64, mainland` 的 runner（当前本机注册名 `windows-shanghai-telecom`），并保持在线；
-2. 安装 Git for Windows（提供 `bash` 和 `git`）、Python 3.10+、`ffmpeg`、`ffprobe`，并确保 runner 的 `.env` 中 `PATH` 能找到它们；
-3. 下一次更新会优先在大陆 runner 上运行，`node` 记录为 `mainland-self-hosted`。
+### 本机手动更新
 
-workflow 在 Windows runner 上使用 Git Bash 执行命令；代码通过 GitHub API 下载仓库快照，验证结果通过 `scripts/publish_api.py` 走 GitHub API 发布，不依赖 `git clone` 或 `git push`。如果 runner 离线，更新会多等待约 40 秒，然后自动回退，不会无限排队。当前本机 runner 以登录用户身份运行，并在登录时自动启动；如果要改成开机即运行的系统服务，需要用管理员权限安装服务。
-
-### 本机手动更新（大陆网络）
-
-适合没有大陆 runner、但本机在中国大陆的情况。确认未开启 VPN/代理后，在仓库根目录运行：
+用于本机手动更新。注意：脚本走本机当前出口；如果本机 WiFi 带代理/VPN，生成结果不代表手机流量。在仓库根目录运行：
 
 ```powershell
 .\update-local.ps1
@@ -40,14 +34,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\update-local.ps1
 
 - `-CheckOnly`：只检查 Python、ffmpeg、ffprobe 和出口 IP，不执行更新。
 - `-NoPush`：只生成文件，不提交、不推送。
-- `-RunCi`：提交后允许 GitHub Actions 触发（按心跳检测选择大陆或海外节点，可能覆盖本机刚生成的结果；仅在大陆 runner 在线且需要远端复验时建议使用）。
+- `-RunCi`：提交后允许 GitHub Actions 触发（当前固定使用 `ubuntu-latest` 重新验证，可能覆盖本机刚生成的结果）。
 - `-Node mainland-shanghai`：指定 `reports/latest.json` 中记录的探测节点名称，默认 `mainland-local`。
 - `-AllowNonMainland`：出口 IP 不是/无法确认中国大陆时仍继续（不推荐）。
 - `-Python`、`-Ffprobe`、`-Ffmpeg`：手动指定工具路径；不指定时脚本会自动查找。
 
 需要 Python 3.10+、ffmpeg、ffprobe、git。脚本会自动把 ffprobe/ffmpeg 所在目录加入当前会话的 PATH。
 
-GitHub Actions 的手动入口（**Actions → Update IPTV playlist → Run workflow**）会按心跳检测自动选择大陆 self-hosted runner 或 `ubuntu-latest`。
+GitHub Actions 的手动入口（**Actions → Update IPTV playlist → Run workflow**）固定使用 `ubuntu-latest` 验证。
 
 ## 使用说明
 
@@ -71,8 +65,8 @@ https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u
 | --- | --- | --- |
 | Guovin/iptv-api | [打开订阅](https://guovin.github.io/iptv-api/result.m3u) | 2026-10-12 11:26:19 |
 | Guovin/TV | [打开订阅](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
-| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-30 09:14:05 |
-| iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-11-28 08:11:06 |
+| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-25 08:11:07 |
+| iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-11-05 10:19:33 |
 | YanG-1989/m3u | [打开订阅](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | fanmingming/live（IPv6） | [打开订阅](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
 
