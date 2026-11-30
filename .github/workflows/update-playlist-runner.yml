@@ -96,6 +96,12 @@ jobs:
           tar -xzf repo.tar.gz --strip-components=1
           rm repo.tar.gz
 
+      - name: Prepare playlist baseline
+        run: |
+          mkdir -p .playlist-baseline
+          cp IPTV_ALL.m3u .playlist-baseline/ 2>/dev/null || true
+          cp IPTV_ADULT.m3u .playlist-baseline/ 2>/dev/null || true
+
       - name: Install probe tools (GitHub-hosted fallback)
         if: needs.detect-runner.outputs.mode != 'mainland'
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
@@ -162,6 +168,18 @@ jobs:
             echo "All attempts failed; preserving the previous playlist."
             exit 1
           fi
+
+      - name: Detect playlist changes
+        run: |
+          changed=0
+          for file in IPTV_ALL.m3u IPTV_ADULT.m3u; do
+            baseline=".playlist-baseline/$file"
+            if [ ! -f "$baseline" ] || ! cmp -s "$file" "$baseline"; then
+              changed=1
+            fi
+          done
+          echo "PLAYLIST_FILES_CHANGED=$changed" >> "$GITHUB_ENV"
+          echo "Playlist files changed: $changed"
 
       - name: Commit validated results
         env:

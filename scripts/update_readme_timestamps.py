@@ -196,6 +196,9 @@ def ensure_upstream_table(readme: str) -> str:
 
 
 def committed_playlist_time() -> str:
+    if not (ROOT / ".git").exists():
+        playlist = ROOT / "IPTV_ALL.m3u"
+        return beijing_time(datetime.fromtimestamp(playlist.stat().st_mtime, BEIJING))
     result = subprocess.run(
         ["git", "log", "-1", "--format=%cI", "--", "IPTV_ALL.m3u", "IPTV_ADULT.m3u"],
         cwd=ROOT,
@@ -211,18 +214,27 @@ def committed_playlist_time() -> str:
 
 def ensure_local_timestamp(readme: str, changed: bool) -> str:
     marker = re.compile(r"本仓库 M3U 文件最近更新时间（北京时间）：\*\*[^*]+\*\*。")
+    if marker.search(readme):
+        if not changed:
+            return readme
+        value = beijing_time(datetime.now(BEIJING))
+        return marker.sub(
+            f"本仓库 M3U 文件最近更新时间（北京时间）：**{value}**。", readme, count=1
+        )
     value = beijing_time(datetime.now(BEIJING)) if changed else committed_playlist_time()
     line = f"本仓库 M3U 文件最近更新时间（北京时间）：**{value}**。"
-    if marker.search(readme):
-        if changed:
-            return marker.sub(line, readme, count=1)
-        return readme
     if "## 更新说明" not in readme:
         raise ValueError("README 中找不到更新说明标题")
     return readme.replace("## 更新说明", f"## 更新说明\n\n{line}", 1)
 
 
 def playlist_files_changed() -> bool:
+    override = os.environ.get("PLAYLIST_FILES_CHANGED")
+    if override in {"0", "1"}:
+        return override == "1"
+    if not (ROOT / ".git").exists():
+        # A GitHub API snapshot has no git metadata; assume the fresh build changed files.
+        return True
     result = subprocess.run(
         ["git", "diff", "--quiet", "HEAD", "--", "IPTV_ALL.m3u", "IPTV_ADULT.m3u"],
         cwd=ROOT,
