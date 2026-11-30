@@ -17,7 +17,7 @@ on:
 permissions:
   contents: write
   issues: read
-  actions: read
+  actions: write
 
 concurrency:
   group: update-aptv-playlist
@@ -26,21 +26,41 @@ concurrency:
 jobs:
   detect-runner:
     runs-on: ubuntu-latest
+    timeout-minutes: 3
     outputs:
       runner: ${{ steps.pick.outputs.runner }}
       mode: ${{ steps.pick.outputs.mode }}
     steps:
-      - name: Detect mainland runner heartbeat
+      - name: Probe mainland runner at update time
         id: pick
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           online=false
-          recent=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/runner-heartbeat.yml/runs?status=completed&per_page=1" --jq '.workflow_runs[0].updated_at // empty' 2>/dev/null || true)
-          if [ -n "$recent" ]; then
-            age=$(( $(date -u +%s) - $(date -u -d "$recent" +%s) ))
-            if [ "$age" -lt 1800 ]; then online=true; fi
+          # Remove stale queued probes so they do not pile up while the runner is offline.
+          gh run list --workflow=runner-probe.yml --branch main --status queued --limit 20 --json databaseId --jq '.[].databaseId' 2>/dev/null \
+            | while read -r id; do [ -n "$id" ] && gh run cancel "$id" >/dev/null 2>&1 || true; done || true
+          before=$(gh run list --workflow=runner-probe.yml --branch main --limit 1 --json databaseId --jq '.[0].databaseId // empty' 2>/dev/null || true)
+          if gh workflow run runner-probe.yml --ref main 2>/dev/null; then
+            run_id=""
+            for attempt in $(seq 1 8); do
+              sleep 5
+              info=$(gh run list --workflow=runner-probe.yml --branch main --limit 1 --json databaseId,status,conclusion --jq '.[0] // empty' 2>/dev/null || true)
+              [ -n "$info" ] || continue
+              id=$(printf '%s' "$info" | jq -r '.databaseId // empty')
+              status=$(printf '%s' "$info" | jq -r '.status // empty')
+              conclusion=$(printf '%s' "$info" | jq -r '.conclusion // empty')
+              [ -n "$id" ] && [ "$id" != "$before" ] || continue
+              run_id="$id"
+              if [ "$status" = "in_progress" ] || { [ "$status" = "completed" ] && [ "$conclusion" = "success" ]; }; then
+                online=true
+                break
+              fi
+            done
+            if [ "$online" != true ] && [ -n "$run_id" ]; then
+              gh run cancel "$run_id" >/dev/null 2>&1 || true
+            fi
           fi
           if [ "$online" = true ]; then
             echo 'runner=["self-hosted","linux","x64","mainland"]' >> "$GITHUB_OUTPUT"
@@ -51,7 +71,7 @@ jobs:
           fi
 
   update:
-    # Prefer the mainland self-hosted runner when its heartbeat is fresh.
+    # Prefer the mainland self-hosted runner when it responds to the update-time probe.
     # Fall back to a GitHub-hosted runner so the playlist keeps updating.
     # Issue-triggered runs are limited to the repository owner to protect a
     # self-hosted runner from untrusted issue content.

@@ -4,21 +4,21 @@
 
 本仓库 M3U 文件最近更新时间（北京时间）：**2026-11-30 16:11:03**。
 
-`reports/latest.json` 会记录本次验证节点：大陆 self-hosted runner 在线时优先使用它（`mainland-self-hosted`），否则自动回退到 `github-hosted-overseas`（GitHub 托管 runner，海外节点）。自动更新每 24 小时运行一次；`update-local.ps1` 用于本机大陆网络手动更新，会先检查出口 IP，不是中国大陆会拒绝执行。
+`reports/latest.json` 会记录本次验证节点：每次更新开始时先探测大陆 self-hosted runner，在线时优先使用它（`mainland-self-hosted`），否则自动回退到 `github-hosted-overseas`（GitHub 托管 runner，海外节点）。自动更新每 24 小时运行一次；`update-local.ps1` 用于本机大陆网络手动更新，会先检查出口 IP，不是中国大陆会拒绝执行。
 
 无效频道会暂时注释并继续复测；检测恢复后会自动重新启用。
 
 ### 验证节点切换
 
-自动更新会先检查大陆 runner 的心跳：`runner-heartbeat.yml` 每 15 分钟运行一次，只有该工作流最近成功运行过，才会把任务调度到标签为 `self-hosted, linux, x64, mainland` 的 runner；否则自动使用 `ubuntu-latest`，保证不会因为 runner 离线而一直排队。
+每次自动更新开始时，会临时触发 `runner-probe.yml` 到标签为 `self-hosted, linux, x64, mainland` 的 runner；如果在约 40 秒内能开始或成功完成，就使用大陆 runner，否则取消探测并回退到 `ubuntu-latest`。不会再运行独立的高频心跳任务，只在更新时检查一次。
 
 要启用大陆节点：
 
 1. 注册标签为 `self-hosted, linux, x64, mainland` 的 runner，并保持在线；
-2. 确保它能运行 `runner-heartbeat.yml`；
-3. 下一次定时任务或手动触发时，会优先在大陆 runner 上运行，`node` 记录为 `mainland-self-hosted`。
+2. 确保它能运行 `runner-probe.yml`；
+3. 下一次更新会优先在大陆 runner 上运行，`node` 记录为 `mainland-self-hosted`。
 
-不需要再设置 `MAINLAND_RUNNER_READY` 变量。如果 runner 离线超过约 30 分钟，任务会自动回退到 `ubuntu-latest`。
+如果 runner 离线，更新会多等待约 40 秒，然后自动回退，不会无限排队。不需要再设置 `MAINLAND_RUNNER_READY` 变量。
 
 ### 本机手动更新（大陆网络）
 

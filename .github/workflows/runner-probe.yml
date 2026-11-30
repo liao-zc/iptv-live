@@ -1,19 +1,13 @@
-name: Mainland runner heartbeat
+name: Mainland runner probe
 
 on:
-  schedule:
-    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: mainland-runner-heartbeat
-  cancel-in-progress: true
-
 jobs:
-  heartbeat:
+  probe:
     runs-on: [self-hosted, linux, x64, mainland]
     timeout-minutes: 5
     steps:
