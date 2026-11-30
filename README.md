@@ -10,15 +10,15 @@
 
 ### 验证节点切换
 
-每次自动更新开始时，会临时触发 `runner-probe.yml` 到标签为 `self-hosted, linux, x64, mainland` 的 runner；如果在约 40 秒内能开始或成功完成，就使用大陆 runner，否则取消探测并回退到 `ubuntu-latest`。不会再运行独立的高频心跳任务，只在更新时检查一次。
+每次自动更新开始时，会临时触发 `runner-probe.yml` 到标签为 `self-hosted, Windows, X64, mainland` 的 runner；如果在约 40 秒内能开始或成功完成，就使用大陆 runner，否则取消探测并回退到 `ubuntu-latest`。不会再运行独立的高频心跳任务，只在更新时检查一次。
 
 要启用大陆节点：
 
-1. 注册标签为 `self-hosted, linux, x64, mainland` 的 runner，并保持在线；
-2. 确保它能运行 `runner-probe.yml`；
+1. 注册标签为 `self-hosted, Windows, X64, mainland` 的 runner（当前本机注册名 `windows-shanghai-telecom`），并保持在线；
+2. 安装 Git for Windows（提供 `bash` 和 `git`）、Python 3.10+、`ffmpeg`、`ffprobe`，并确保 runner 的 `.env` 中 `PATH` 能找到它们；
 3. 下一次更新会优先在大陆 runner 上运行，`node` 记录为 `mainland-self-hosted`。
 
-如果 runner 离线，更新会多等待约 40 秒，然后自动回退，不会无限排队。不需要再设置 `MAINLAND_RUNNER_READY` 变量。
+workflow 在 Windows runner 上使用 Git Bash 执行命令；验证结果通过 `scripts/publish_api.py` 走 GitHub API 发布，不依赖 `git push`。如果 runner 离线，更新会多等待约 40 秒，然后自动回退，不会无限排队。当前本机 runner 以登录用户身份运行，并在登录时自动启动；如果要改成开机即运行的系统服务，需要用管理员权限安装服务。
 
 ### 本机手动更新（大陆网络）
 
