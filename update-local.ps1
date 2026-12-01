@@ -180,6 +180,9 @@ Invoke-Native $Python @('-m', 'unittest', 'discover', '-s', 'scripts', '-p', 'te
 Write-Step 'Syncing Guovin candidates'
 Invoke-Native $Python @('scripts/sync_guovin.py')
 
+  Write-Step 'Syncing community unicast candidates'
+  Invoke-Native $Python @('scripts/sync_community_sources.py')
+
 Write-Step "Probing and generating playlists (node=$Node); this may take several minutes"
 Invoke-Native $Python @('scripts/build_playlist.py', '--node', $Node)
 

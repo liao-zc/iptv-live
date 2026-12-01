@@ -40,10 +40,37 @@
         "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
         "https://live.fanmingming.com/tv/m3u/ipv6.m3u"
       ]
+    },
+    {
+      "name": "zzzzzhy/CHINA-IPTV unicast",
+      "urls": [
+        "https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u",
+        "https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u"
+      ]
+    },
+    {
+      "name": "hujingguang/ChinaIPTV",
+      "urls": [
+        "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8"
+      ]
+    },
+    {
+      "name": "frankwuzp/iptv-cn China IPv4",
+      "urls": [
+        "https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u",
+        "https://cdn.jsdelivr.net/gh/frankwuzp/iptv-cn@latest/tv-ipv4-cn.m3u"
+      ]
+    },
+    {
+      "name": "frankwuzp/iptv-cn CMCC",
+      "urls": [
+        "https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u",
+        "https://cdn.jsdelivr.net/gh/frankwuzp/iptv-cn@latest/tv-ipv4-cmcc.m3u"
+      ]
     }
   ],
   "request_timeout_seconds": 6,
-  "max_candidates_per_channel": 8,
+  "max_candidates_per_channel": 12,
   "minimum_output_channels": 50,
   "minimum_speed_kbps": 1200,
   "maximum_latency_ms": 2500,

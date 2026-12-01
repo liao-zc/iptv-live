@@ -252,7 +252,15 @@ def collect_candidates(config: dict) -> list[Candidate]:
         futures = [pool.submit(fetch_feed, feed, timeout) for feed in config["feeds"]]
         for future in concurrent.futures.as_completed(futures):
             items.extend(future.result())
-    local_sources = [(path, "Guovin/iptv-api" if path.name == "guovin-iptv-api.m3u" else "own registry") for path in sorted((ROOT / "sources").glob("*.m3u"))]
+    local_sources = [
+        (
+            path,
+            "Guovin/iptv-api" if path.name == "guovin-iptv-api.m3u"
+            else "Xisohi/CHINA-IPTV" if path.name == "xisohi-unicast.m3u"
+            else "own registry",
+        )
+        for path in sorted((ROOT / "sources").glob("*.m3u"))
+    ]
     local_sources.append((ROOT / "IPTV_ALL.m3u", "previous output"))
     local_sources.append((ROOT / "IPTV_ADULT.m3u", "previous output"))
     for path, source in local_sources:

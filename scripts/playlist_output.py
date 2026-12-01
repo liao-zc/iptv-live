@@ -7,29 +7,38 @@ def attr(value):
 
 def write_one(target, items, disabled, sort_key):
     lines = ['#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml.gz,https://assets.livednow.com/epg.xml"']
-    used_urls = set()
-    for item in sorted(items, key=sort_key):
-        if item.url in used_urls:
-            continue
-        used_urls.add(item.url)
-        info = f'#EXTINF:-1 tvg-id="{attr(item.tvg_id or item.name)}" tvg-name="{attr(item.name)}"'
-        if item.logo:
-            info += f' tvg-logo="{attr(item.logo)}"'
-        info += f' group-title="{attr(item.group)}",{item.name}'
-        lines.extend([info, item.url])
     if disabled:
         lines.extend(["", "# Disabled candidates are retried automatically every run."])
-    for item in sorted(disabled, key=sort_key):
-        info = f'#DISABLED-EXTINF:-1 tvg-id="{attr(item.tvg_id or item.name)}" tvg-name="{attr(item.name)}"'
+
+    # Sort active and disabled records together so each channel's candidates stay
+    # adjacent, while sort_key keeps related channels (such as CCTV1/CCTV2) ordered.
+    records = [(item, False) for item in items] + [(item, True) for item in disabled]
+    records.sort(key=lambda record: (sort_key(record[0]), record[1], record[0].source, record[0].url))
+    used_active_urls = set()
+    for item, is_disabled in records:
+        if not is_disabled and item.url in used_active_urls:
+            continue
+        if not is_disabled:
+            used_active_urls.add(item.url)
+
+        prefix = "#DISABLED-EXTINF" if is_disabled else "#EXTINF"
+        info = f'{prefix}:-1 tvg-id="{attr(item.tvg_id or item.name)}" tvg-name="{attr(item.name)}"'
         if item.logo:
             info += f' tvg-logo="{attr(item.logo)}"'
         info += f' group-title="{attr(item.group)}",{item.name}'
-        reason = item.reason or "not selected"
-        lines.extend([
-            f'# APTV-DISABLED channel="{attr(item.name)}" reason="{attr(reason)}"',
-            info,
-            f'#DISABLED-URL:{item.url}',
-        ])
+        if is_disabled:
+            reason = item.reason or "not selected"
+            lines.extend([
+                f'# APTV-DISABLED channel="{attr(item.name)}" source="{attr(item.source)}" reason="{attr(reason)}"',
+                info,
+                f'#DISABLED-URL:{item.url}',
+            ])
+        else:
+            lines.extend([
+                f'# APTV-SOURCE name="{attr(item.source)}"',
+                info,
+                item.url,
+            ])
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(target.suffix + ".tmp")
     temporary.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
