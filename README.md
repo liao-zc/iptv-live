@@ -2,7 +2,7 @@
 
 ## 更新说明
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-01 18:35:23**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-01 18:50:35**。
 
 `reports/latest.json` 会记录本次验证节点。当前已关闭本机 self-hosted runner 的直播源验证，所有自动更新统一使用 GitHub 托管 runner（`github-hosted-overseas`）。这样可以避免把本机 WiFi/代理出口的验证结果误认为大陆手机流量可播放的结果。自动更新每 24 小时运行一次；`update-local.ps1` 仅用于本机手动更新，但它同样走本机出口，不代表手机流量。
 
@@ -71,7 +71,7 @@ https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u
 | xisohi/CHINA-IPTV（单播） | [各省单播 TXT](https://github.com/xisohi/CHINA-IPTV/tree/main/Unicast)（本仓库抓取并转为 M3U） | 自动更新 |
 | frankwuzp/iptv-cn（IPv4） | [全国通用](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u) · [中国移动](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u) | 自动更新 |
 | Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List | [上游仓库](https://github.com/Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List) | 仅供参考，RTP 组播不导入主 M3U |
-| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-30 09:14:05 |
+| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-30 19:43:33 |
 | iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-11-28 08:11:06 |
 | YanG-1989/m3u | [打开订阅](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | fanmingming/live（IPv6） | [打开订阅](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
