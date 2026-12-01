@@ -2,11 +2,11 @@
 
 ## 更新说明
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-11-30 19:04:42**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-11-30 16:11:03**。
 
 `reports/latest.json` 会记录本次验证节点。当前已关闭本机 self-hosted runner 的直播源验证，所有自动更新统一使用 GitHub 托管 runner（`github-hosted-overseas`）。这样可以避免把本机 WiFi/代理出口的验证结果误认为大陆手机流量可播放的结果。自动更新每 24 小时运行一次；`update-local.ps1` 仅用于本机手动更新，但它同样走本机出口，不代表手机流量。
 
-无效频道会暂时注释并继续复测；检测恢复后会自动重新启用。
+`IPTV_ALL.m3u` 会保留本轮收集到的全部候选源：每个频道只启用一个当前最优源，其余未选中、探测失败或速度较慢的源会以 `#DISABLED-EXTINF` / `#DISABLED-URL` 注释保留，重复 URL 会去重。注释内容不会被播放器加载；下一轮会继续复测，恢复可用或速度更优时会自动重新启用。
 
 ### 验证节点
 
@@ -65,8 +65,8 @@ https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u
 | --- | --- | --- |
 | Guovin/iptv-api | [打开订阅](https://guovin.github.io/iptv-api/result.m3u) | 2026-10-12 11:26:19 |
 | Guovin/TV | [打开订阅](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
-| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-30 09:14:05 |
-| iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-11-28 08:11:06 |
+| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-25 08:11:07 |
+| iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-11-05 10:19:33 |
 | YanG-1989/m3u | [打开订阅](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | fanmingming/live（IPv6） | [打开订阅](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
 
