@@ -454,12 +454,16 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         values.sort(key=lambda x: (-x.speed_kbps, x.latency_ms, -x.score))
 
     def validate_group(values):
-        return select_decoded(
+        decoded = select_decoded(
             values,
             lambda candidate: (ffprobe(candidate, timeout), basic_probe(candidate, timeout)),
             lambda candidate: quality_ok(candidate, config, history, require_video=True),
             lambda candidate: history_score(candidate, history),
         )
+        # A failed FFmpeg decode is not proof that an IPTV player cannot play
+        # the stream. Keep the best candidate whose manifest and media
+        # segments passed the HTTP probe as a usable fallback.
+        return decoded or (values[0] if values else None)
 
     selected = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
@@ -484,6 +488,23 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
     selected_by_key: dict[str, list[Candidate]] = {}
     for item in selected:
         selected_by_key.setdefault(item.key, []).append(item)
+    # Keep at most two currently reachable sources per channel, preferring
+    # different upstreams so one repository outage does not remove both.
+    for key, values in passing.items():
+        chosen = selected_by_key.setdefault(key, [])
+        if len(chosen) >= 2:
+            continue
+        used_urls = {item.url.split("|", 1)[0] for item in chosen}
+        used_sources = {item.source for item in chosen}
+        for candidate in values:
+            url = candidate.url.split("|", 1)[0]
+            if url in used_urls or candidate.source in used_sources:
+                continue
+            chosen.append(candidate)
+            used_urls.add(url)
+            used_sources.add(candidate.source)
+            if len(chosen) >= 2:
+                break
     fallback_by_key: dict[str, list[Candidate]] = {}
     for item in items:
         item.group = canonical_group(item)
