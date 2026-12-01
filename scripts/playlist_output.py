@@ -20,9 +20,6 @@ def write_one(target, items, disabled, sort_key):
     if disabled:
         lines.extend(["", "# Disabled candidates are retried automatically every run."])
     for item in sorted(disabled, key=sort_key):
-        if item.url in used_urls:
-            continue
-        used_urls.add(item.url)
         info = f'#DISABLED-EXTINF:-1 tvg-id="{attr(item.tvg_id or item.name)}" tvg-name="{attr(item.name)}"'
         if item.logo:
             info += f' tvg-logo="{attr(item.logo)}"'

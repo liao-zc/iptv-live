@@ -518,7 +518,6 @@ def main() -> int:
     candidates = collect_candidates(config)
     selected, probed = select_streams(candidates, config, history_doc.get("streams", {}))
     selected = unique_playback_urls(selected)
-    selected_urls = {x.url for x in selected}
     selected_keys = {x.key for x in selected}
     disabled_channels: list[Candidate] = []
     seen_disabled_keys: set[str] = set()
@@ -536,7 +535,7 @@ def main() -> int:
         print(f"probe-only channels={len(selected)}")
         return 0
     selected = unique_playback_urls(merge_fresh_probe_reports(selected))
-    selected_urls = {x.url for x in selected}
+    selected_identities = {(x.key, x.url.split("|", 1)[0]) for x in selected}
     selected_keys = {x.key for x in selected}
     disabled_channels = []
     seen_disabled_keys = set()
@@ -549,7 +548,7 @@ def main() -> int:
         probe_status[item.url] = probe_status.get(item.url, False) or item.basic_ok
     playlist_disabled: list[Candidate] = []
     for item in candidates:
-        if not item.key or item.url in selected_urls:
+        if not item.key or (item.key, item.url.split("|", 1)[0]) in selected_identities:
             continue
         if item.url not in probe_status:
             item.reason = "not probed (candidate limit)"
