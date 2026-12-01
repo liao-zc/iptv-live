@@ -38,10 +38,11 @@ def write_one(target, items, disabled, sort_key):
 
 def write_playlists(root, selected, disabled, sort_key):
     adult_group = "成人频道"
+    public_excluded_groups = {adult_group, "地方频道"}
     adult_selected = [item for item in selected if item.group == adult_group]
     adult_disabled = [item for item in disabled if item.group == adult_group]
-    public_selected = [item for item in selected if item.group != adult_group]
-    # Adult channel records belong only in the dedicated adult playlist.
-    public_disabled = [item for item in disabled if item.group != adult_group]
+    # Adult and local channel records belong outside the public playlist.
+    public_selected = [item for item in selected if item.group not in public_excluded_groups]
+    public_disabled = [item for item in disabled if item.group not in public_excluded_groups]
     write_one(root / "IPTV_ALL.m3u", public_selected, public_disabled, sort_key)
     write_one(root / "IPTV_ADULT.m3u", adult_selected, adult_disabled, sort_key)
