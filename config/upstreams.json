@@ -70,7 +70,7 @@
     }
   ],
   "request_timeout_seconds": 6,
-  "max_candidates_per_channel": 12,
+  "max_candidates_per_channel": 48,
   "minimum_output_channels": 50,
   "minimum_speed_kbps": 1200,
   "maximum_latency_ms": 2500,
