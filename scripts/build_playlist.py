@@ -278,9 +278,20 @@ def collect_candidates(config: dict) -> list[Candidate]:
     ]
     local_sources.append((ROOT / "IPTV_ALL.m3u", "previous output"))
     local_sources.append((ROOT / "IPTV_ADULT.m3u", "previous output"))
+    excluded_xisohi = set()
+    try:
+        excluded_xisohi = {
+            line.strip() for line in (ROOT / "sources" / "xisohi-excluded-urls.txt").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        }
+    except OSError:
+        pass
     for path, source in local_sources:
         if path.exists():
-            items.extend(parse_m3u(path.read_text(encoding="utf-8-sig", errors="replace"), source))
+            parsed = parse_m3u(path.read_text(encoding="utf-8-sig", errors="replace"), source)
+            if source == "previous output" and excluded_xisohi:
+                parsed = [item for item in parsed if item.url not in excluded_xisohi]
+            items.extend(parsed)
     items.extend(issue_candidates(timeout))
     assign_keys(items)
     blocked_urls: set[str] = set()
