@@ -200,6 +200,21 @@ def assign_keys(items: list[Candidate]) -> None:
             item.name = canonical
 
 
+def candidate_marker(item: Candidate) -> tuple[str, str]:
+    """Identify one channel endpoint when upstreams vary only its auth token."""
+    raw_url = item.url.split("|", 1)[0].strip()
+    parsed = urllib.parse.urlsplit(raw_url)
+    volatile = {"accountinfo", "access_token", "auth", "authinfo", "rrsip", "sign", "signature", "token"}
+    query = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
+    stable_query = urllib.parse.urlencode(
+        sorted((key, value) for key, value in query if key.casefold() not in volatile)
+    )
+    endpoint = urllib.parse.urlunsplit(
+        (parsed.scheme.casefold(), parsed.netloc.casefold(), parsed.path, stable_query, "")
+    )
+    return folded(item.name or item.key), endpoint
+
+
 def fetch_feed(feed: dict, timeout: int) -> list[Candidate]:
     items: list[Candidate] = []
     for url in feed.get("urls", []):
@@ -283,8 +298,8 @@ def collect_candidates(config: dict) -> list[Candidate]:
     for item in items:
         if not item.key or not re.match(r"^https?://", item.url, re.I):
             continue
-        marker = (item.key, item.url.split("|", 1)[0])
-        if marker[1] in blocked_urls:
+        marker = candidate_marker(item)
+        if item.url.split("|", 1)[0] in blocked_urls:
             continue
         if marker not in unique or priority.get(item.source, 50) > priority.get(unique[marker].source, 50):
             unique[marker] = item
