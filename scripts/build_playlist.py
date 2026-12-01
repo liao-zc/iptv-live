@@ -166,6 +166,7 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
                 name = attrs.get("tvg-name") or display or attrs.get("tvg-id") or "Unknown"
                 if source.startswith("Tzwcard/"):
                     name = re.sub(r"^\s*\d+\s*[-–]\s*", "", name)
+                    name = re.sub(r"\s*(?:超清|高清|标清|HD|FHD|4K)$", "", name, flags=re.I).strip()
                 result.append(Candidate(
                     name=name.strip(), url=disabled_url, source=entry_source,
                     group=attrs.get("group-title") or "其他频道",
@@ -181,6 +182,7 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
             name = attrs.get("tvg-name") or display or attrs.get("tvg-id") or "Unknown"
             if source.startswith("Tzwcard/"):
                 name = re.sub(r"^\s*\d+\s*[-–]\s*", "", name)
+                name = re.sub(r"\s*(?:超清|高清|标清|HD|FHD|4K)$", "", name, flags=re.I).strip()
             result.append(Candidate(
                 name=name.strip(), url=line, source=entry_source,
                 group=attrs.get("group-title") or "其他频道",
@@ -590,7 +592,12 @@ def canonical_group(item: Candidate) -> str:
     if re.match(r"^(?:CCTV|CGTN|CETV)", name, re.I) or "央视" in group or "央视频道" in group:
         return "央视频道"
 
-    if "卫视频道" in group or "衛視頻道" in group or name.endswith(("卫视", "衛視")):
+    if (
+        "卫视频道" in group
+        or "衛視頻道" in group
+        or folded(name).endswith(folded("卫视"))
+        or folded(name).endswith(folded("衛視"))
+    ):
         return "卫视频道"
 
     local_markers = (
