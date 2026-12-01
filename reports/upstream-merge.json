@@ -2,7 +2,7 @@
   "upstream": "https://guovin.github.io/iptv-api/result.m3u",
   "candidate_count": 837,
   "unique_channel_count": 322,
-  "missing_before_merge_count": 177,
+  "missing_before_merge_count": 166,
   "missing_before_merge": [
     {
       "name": "广东珠江",
@@ -109,27 +109,11 @@
       "group": "地方频道"
     },
     {
-      "name": "东方财经",
-      "group": "地方频道"
-    },
-    {
-      "name": "炫动卡通",
-      "group": "动画频道"
-    },
-    {
       "name": "崇明电视台",
       "group": "地方频道"
     },
     {
       "name": "新闻综合",
-      "group": "地方频道"
-    },
-    {
-      "name": "法治天地",
-      "group": "地方频道"
-    },
-    {
-      "name": "生活时尚",
       "group": "地方频道"
     },
     {
@@ -149,27 +133,11 @@
       "group": "地方频道"
     },
     {
-      "name": "南京教科",
-      "group": "地方频道"
-    },
-    {
       "name": "南京新闻综合",
       "group": "地方频道"
     },
     {
-      "name": "宜兴新闻",
-      "group": "地方频道"
-    },
-    {
-      "name": "徐州新聞綜合",
-      "group": "地方频道"
-    },
-    {
       "name": "新沂新闻",
-      "group": "地方频道"
-    },
-    {
-      "name": "新沂生活",
       "group": "地方频道"
     },
     {
@@ -201,10 +169,6 @@
       "group": "地方频道"
     },
     {
-      "name": "沭阳综合",
-      "group": "地方频道"
-    },
-    {
       "name": "涟水综合",
       "group": "地方频道"
     },
@@ -229,14 +193,6 @@
       "group": "地方频道"
     },
     {
-      "name": "连云港新闻综合",
-      "group": "地方频道"
-    },
-    {
-      "name": "镇江新闻综合",
-      "group": "地方频道"
-    },
-    {
       "name": "靖江新闻综合",
       "group": "地方频道"
     },
@@ -246,10 +202,6 @@
     },
     {
       "name": "湖南爱晚",
-      "group": "地方频道"
-    },
-    {
-      "name": "金鹰纪实",
       "group": "地方频道"
     },
     {
@@ -711,6 +663,10 @@
     {
       "name": "齐齐哈尔新闻综合",
       "group": "地方频道"
+    },
+    {
+      "name": "闯关东",
+      "group": "经典剧场"
     }
   ]
 }
