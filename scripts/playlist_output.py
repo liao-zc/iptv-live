@@ -47,7 +47,7 @@ def write_one(target, items, disabled, sort_key):
 
 def write_playlists(root, selected, disabled, sort_key):
     adult_group = "成人频道"
-    public_excluded_groups = {adult_group, "地方频道"}
+    public_excluded_groups = {adult_group, "鍦版柟棰戦亾", "\u5176\u4ed6\u9891\u9053"}
     adult_selected = [item for item in selected if item.group == adult_group]
     adult_disabled = [item for item in disabled if item.group == adult_group]
     # Adult and local channel records belong outside the public playlist.

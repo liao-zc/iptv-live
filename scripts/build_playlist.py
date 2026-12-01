@@ -160,13 +160,8 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
         elif pending and line.upper().startswith("#DISABLED-URL:"):
             attrs, display = pending
             disabled_url = line.split(":", 1)[1].strip()
-            if re.match(r"^https?://", disabled_url, re.I) or (
-                source.startswith("Tzwcard/") and re.match(r"^rtp://", disabled_url, re.I)
-            ):
+            if re.match(r"^https?://", disabled_url, re.I):
                 name = attrs.get("tvg-name") or display or attrs.get("tvg-id") or "Unknown"
-                if source.startswith("Tzwcard/"):
-                    name = re.sub(r"^\s*\d+\s*[-–]\s*", "", name)
-                    name = re.sub(r"\s*(?:超清|高清|标清|HD|FHD|4K)$", "", name, flags=re.I).strip()
                 result.append(Candidate(
                     name=name.strip(), url=disabled_url, source=entry_source,
                     group=attrs.get("group-title") or "其他频道",
@@ -174,15 +169,9 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
                 ))
             pending = None
             entry_source = source
-        elif pending and (
-            re.match(r"^https?://", line, re.I)
-            or (source.startswith("Tzwcard/") and re.match(r"^rtp://", line, re.I))
-        ):
+        elif pending and re.match(r"^https?://", line, re.I):
             attrs, display = pending
             name = attrs.get("tvg-name") or display or attrs.get("tvg-id") or "Unknown"
-            if source.startswith("Tzwcard/"):
-                name = re.sub(r"^\s*\d+\s*[-–]\s*", "", name)
-                name = re.sub(r"\s*(?:超清|高清|标清|HD|FHD|4K)$", "", name, flags=re.I).strip()
             result.append(Candidate(
                 name=name.strip(), url=line, source=entry_source,
                 group=attrs.get("group-title") or "其他频道",
@@ -224,8 +213,6 @@ def is_local_channel(item: Candidate) -> bool:
     """Exclude municipal and regional subchannels from the public playlist."""
     name = folded(item.name)
     group = folded(item.group)
-    if item.source.startswith("Tzwcard/") and re.match(r"^(?:直播室|网络通道)\d+", item.name.strip()):
-        return True
     local_group = folded("\u5730\u65b9\u9891\u9053")
     if canonical_group(item) == "\u5730\u65b9\u9891\u9053":
         return not name.endswith(folded("\u536b\u89c6"))
@@ -368,13 +355,11 @@ def collect_candidates(config: dict) -> list[Candidate]:
         "iptv-org China": 75,
         "frankwuzp/iptv-cn China IPv4": 70,
         "frankwuzp/iptv-cn CMCC": 69,
-        "Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List": 60,
         "legacy snapshot": 40,
         "previous output": 20,
     }
     for item in items:
-        is_tzwcard_rtp = item.source.startswith("Tzwcard/") and re.match(r"^rtp://", item.url, re.I)
-        if not item.key or not (re.match(r"^https?://", item.url, re.I) or is_tzwcard_rtp):
+        if not item.key or not re.match(r"^https?://", item.url, re.I):
             continue
         marker = candidate_marker(item)
         if item.url.split("|", 1)[0] in blocked_urls:
@@ -390,11 +375,6 @@ def hls_media_probe(url: str, timeout: int, depth: int = 0):
 
 
 def basic_probe(item: Candidate, timeout: int) -> Candidate:
-    if item.url.lower().startswith("rtp://"):
-        # Guangdong operator RTP multicast is reachable only inside the matching
-        # IPTV network; retain it as a candidate without probing it over HTTP.
-        item.basic_ok = False
-        return item
     try:
         latency, speed, ok = hls_media_probe(item.url, timeout)
         item.latency_ms = int(latency * 1000)
@@ -451,7 +431,6 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         "iptv-org China": 75,
         "frankwuzp/iptv-cn China IPv4": 70,
         "frankwuzp/iptv-cn CMCC": 69,
-        "Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List": 60,
         "previous output": 20,
         "legacy snapshot": 10,
     }

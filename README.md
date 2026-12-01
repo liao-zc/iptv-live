@@ -70,11 +70,11 @@ https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u
 | hujingguang/ChinaIPTV | [打开订阅](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 自动更新 |
 | xisohi/CHINA-IPTV（单播） | [各省单播 TXT](https://github.com/xisohi/CHINA-IPTV/tree/main/Unicast)（本仓库抓取并转为 M3U） | 自动更新 |
 | frankwuzp/iptv-cn（IPv4） | [全国通用](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u) · [中国移动](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u) | 自动更新 |
-| Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List | [广东电信 RTP 组播 M3U](https://raw.githubusercontent.com/Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List/master/GuangdongIPTV_rtp.m3u8) | 仅广东电信 IPTV 网络 |
+| Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List | [上游仓库](https://github.com/Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List) | 仅供参考，RTP 组播不导入主 M3U |
 | iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-11-30 09:14:05 |
 | iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-11-28 08:11:06 |
 | YanG-1989/m3u | [打开订阅](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | fanmingming/live（IPv6） | [打开订阅](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
 | zzzzhy/CHINA-IPTV（单播候选） | [GitHub](https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u) · [国内 CDN](https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u) | 自动更新 |
 
-自动更新会从 Xisohi README 发现上海、江苏单播列表，解析 TVBox TXT 并转为 M3U；其他省份地址不会导入。Tzwcard 的 RTP 组播 M3U 会作为注释候选汇总到 `IPTV_ALL.m3u`，播放需要匹配的广东电信 IPTV 网络，因此不会被 HTTP(S)/HLS 探测启用；该仓库的 RTSP JSON 地址不在 M3U 输入中。frankwuzp 链接虽在原始清单中重复出现，此处合并列出。其他单播源也可能受地区和运营商限制；GitHub 自动验证节点不能代表大陆手机流量。上表有标注更新时间的项目按对应 M3U 文件的最近更新时间记录。
+自动更新会从 Xisohi README 发现上海、江苏单播列表，解析 TVBox TXT 并转为 M3U；其他省份地址不会导入。Tzwcard 仓库提供的是 RTP 组播地址，需匹配的广东电信 IPTV 网络和支持组播的播放器；此类地址不作为通用 HTTP(S) M3U 候选，因此不导入 `IPTV_ALL.m3u`。该仓库的 RTSP JSON 地址同样不导入。frankwuzp 链接虽在原始清单中重复出现，此处合并列出。其他单播源也可能受地区和运营商限制；GitHub 自动验证节点不能代表大陆手机流量。上表有标注更新时间的项目按对应 M3U 文件的最近更新时间记录。
