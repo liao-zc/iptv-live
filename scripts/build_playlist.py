@@ -471,6 +471,15 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             if result:
                 selected.append(result)
 
+    reachable_by_key: dict[str, list[Candidate]] = {}
+    for item in probed:
+        if item.key and item.basic_ok:
+            reachable_by_key.setdefault(item.key, []).append(item)
+    for values in reachable_by_key.values():
+        values.sort(key=lambda x: (
+            -x.speed_kbps, x.latency_ms, -source_priority.get(x.source, 1), x.url,
+        ))
+
     # Overseas probes routinely reject operator streams that only work on
     # mainland networks. Keep Xisohi's Shanghai/Jiangsu candidates available
     # for national, satellite and Hong Kong/Macau/Taiwan channels. Other
@@ -488,9 +497,9 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
     selected_by_key: dict[str, list[Candidate]] = {}
     for item in selected:
         selected_by_key.setdefault(item.key, []).append(item)
-    # Keep at most two currently reachable sources per channel, preferring
-    # different upstreams so one repository outage does not remove both.
-    for key, values in passing.items():
+    # Basic HTTP/segment reachability is enough for a backup. Keep at most two
+    # currently reachable sources per channel, preferring different upstreams.
+    for key, values in reachable_by_key.items():
         chosen = selected_by_key.setdefault(key, [])
         if len(chosen) >= 2:
             continue
@@ -498,7 +507,14 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         used_sources = {item.source for item in chosen}
         for candidate in values:
             url = candidate.url.split("|", 1)[0]
-            if url in used_urls or candidate.source in used_sources:
+            if url in used_urls:
+                continue
+            if not chosen:
+                chosen.append(candidate)
+                used_urls.add(url)
+                used_sources.add(candidate.source)
+                continue
+            if candidate.source in used_sources:
                 continue
             chosen.append(candidate)
             used_urls.add(url)
