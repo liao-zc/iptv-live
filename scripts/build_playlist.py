@@ -50,6 +50,7 @@ class Candidate:
     basic_ok: bool = False
     video_ok: bool = False
     score: float = 0.0
+    reason: str = ""
 
 
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
@@ -514,37 +515,63 @@ def main() -> int:
     candidates = collect_candidates(config)
     selected, probed = select_streams(candidates, config, history_doc.get("streams", {}))
     selected = unique_playback_urls(selected)
+    selected_urls = {x.url for x in selected}
     selected_keys = {x.key for x in selected}
-    disabled_by_key: dict[str, Candidate] = {}
+    disabled_channels: list[Candidate] = []
+    seen_disabled_keys: set[str] = set()
     for item in candidates:
-        if item.key and item.key not in selected_keys and item.key not in disabled_by_key:
-            disabled_by_key[item.key] = item
-    disabled = list(disabled_by_key.values())
-    for item in selected + disabled:
+        if item.key and item.key not in selected_keys and item.key not in seen_disabled_keys:
+            seen_disabled_keys.add(item.key)
+            disabled_channels.append(item)
+    for item in selected + disabled_channels:
         item.group = canonical_group(item)
     selected.sort(key=playlist_sort_key)
-    disabled.sort(key=playlist_sort_key)
-    report = report_for(selected, len(candidates), args.node, disabled)
+    disabled_channels.sort(key=playlist_sort_key)
+    report = report_for(selected, len(candidates), args.node, disabled_channels)
     if args.probe_only:
         atomic_json(ROOT / args.probe_only, report)
         print(f"probe-only channels={len(selected)}")
         return 0
     selected = unique_playback_urls(merge_fresh_probe_reports(selected))
+    selected_urls = {x.url for x in selected}
     selected_keys = {x.key for x in selected}
-    disabled = list({item.key: item for item in candidates if item.key not in selected_keys}.values())
-    for item in selected + disabled:
+    disabled_channels = []
+    seen_disabled_keys = set()
+    for item in candidates:
+        if item.key and item.key not in selected_keys and item.key not in seen_disabled_keys:
+            seen_disabled_keys.add(item.key)
+            disabled_channels.append(item)
+    probe_status: dict[str, bool] = {}
+    for item in probed:
+        probe_status[item.url] = probe_status.get(item.url, False) or item.basic_ok
+    playlist_disabled: list[Candidate] = []
+    for item in candidates:
+        if not item.key or item.url in selected_urls:
+            continue
+        if item.url not in probe_status:
+            item.reason = "not probed (candidate limit)"
+        elif not probe_status[item.url]:
+            item.reason = "probe failed"
+        else:
+            item.reason = "not selected (slower or lower rank)"
+        playlist_disabled.append(item)
+    for item in selected + playlist_disabled + disabled_channels:
         item.group = canonical_group(item)
     selected.sort(key=playlist_sort_key)
-    disabled.sort(key=playlist_sort_key)
+    playlist_disabled.sort(key=playlist_sort_key)
+    disabled_channels.sort(key=playlist_sort_key)
     minimum = int(config["minimum_output_channels"])
     if len(selected) < minimum:
         print(f"error: only {len(selected)} channels passed; minimum is {minimum}", file=sys.stderr)
         return 2
     update_history(history_doc, probed, int(config["history_retention_days"]))
     atomic_json(ROOT / "data" / "history.json", history_doc)
-    atomic_json(ROOT / "reports" / "latest.json", report_for(selected, len(candidates), args.node, disabled))
-    write_playlists(ROOT, selected, disabled, playlist_sort_key)
-    print(f"published_channels={len(selected)} disabled_channels={len(disabled)}")
+    atomic_json(ROOT / "reports" / "latest.json", report_for(selected, len(candidates), args.node, disabled_channels))
+    write_playlists(ROOT, selected, playlist_disabled, playlist_sort_key)
+    print(
+        f"published_channels={len(selected)} disabled_candidates={len(playlist_disabled)} "
+        f"disabled_channels={len(disabled_channels)}"
+    )
     return 0
 
 

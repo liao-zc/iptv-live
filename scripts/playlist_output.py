@@ -18,14 +18,18 @@ def write_one(target, items, disabled, sort_key):
         info += f' group-title="{attr(item.group)}",{item.name}'
         lines.extend([info, item.url])
     if disabled:
-        lines.extend(["", "# Disabled channels are retried automatically every run."])
+        lines.extend(["", "# Disabled candidates are retried automatically every run."])
     for item in sorted(disabled, key=sort_key):
+        if item.url in used_urls:
+            continue
+        used_urls.add(item.url)
         info = f'#DISABLED-EXTINF:-1 tvg-id="{attr(item.tvg_id or item.name)}" tvg-name="{attr(item.name)}"'
         if item.logo:
             info += f' tvg-logo="{attr(item.logo)}"'
         info += f' group-title="{attr(item.group)}",{item.name}'
+        reason = item.reason or "not selected"
         lines.extend([
-            f'# APTV-DISABLED channel="{attr(item.name)}" reason="no currently playable candidate"',
+            f'# APTV-DISABLED channel="{attr(item.name)}" reason="{attr(reason)}"',
             info,
             f'#DISABLED-URL:{item.url}',
         ])
