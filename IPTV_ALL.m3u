@@ -54,13 +54,13 @@
 #DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://epg.iill.top/logo/CCTV1.png" group-title="央视频道",CCTV-1
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8
 
-# APTV-DISABLED channel="CCTV-1" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" group-title="央视频道",CCTV-1
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227725/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+http://ott.mobaibox.com/PLTV/3/224/3221227725/index.m3u8
 
-# APTV-DISABLED channel="CCTV-1" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" group-title="央视频道",CCTV-1
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001022/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001022/index.m3u8
 
 # APTV-DISABLED channel="CCTV-2" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="央视频道",CCTV-2
@@ -94,13 +94,13 @@
 #DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://epg.iill.top/logo/CCTV2.png" group-title="央视频道",CCTV-2
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
 
-# APTV-DISABLED channel="CCTV-2" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" group-title="央视频道",CCTV-2
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228118/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+http://ott.mobaibox.com/PLTV/3/224/3221228118/index.m3u8
 
-# APTV-DISABLED channel="CCTV-2" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" group-title="央视频道",CCTV-2
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001220/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001220/index.m3u8
 
 # APTV-DISABLED channel="CCTV-3" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央视频道",CCTV-3
@@ -134,13 +134,13 @@
 #DISABLED-EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://epg.iill.top/logo/CCTV3.png" group-title="央视频道",CCTV-3
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
 
-# APTV-DISABLED channel="CCTV-3" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" group-title="央视频道",CCTV-3
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227424/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+http://ott.mobaibox.com/PLTV/3/224/3221227424/index.m3u8
 
-# APTV-DISABLED channel="CCTV-3" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" group-title="央视频道",CCTV-3
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001186/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001186/index.m3u8
 
 # APTV-DISABLED channel="CCTV-4" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="央视频道",CCTV-4
@@ -178,13 +178,13 @@
 #DISABLED-EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://epg.iill.top/logo/CCTV4.png" group-title="央视频道",CCTV-4
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
 
-# APTV-DISABLED channel="CCTV-4" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" group-title="央视频道",CCTV-4
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228307/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" group-title="央视频道",CCTV-4
+http://ott.mobaibox.com/PLTV/3/224/3221228307/index.m3u8
 
-# APTV-DISABLED channel="CCTV-4" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" group-title="央视频道",CCTV-4
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001221/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" group-title="央视频道",CCTV-4
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001221/index.m3u8
 
 # APTV-DISABLED channel="CCTV-4 Asia (720p)" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 Asia (720p)" group-title="央视频道",CCTV-4 Asia (720p)
@@ -229,13 +229,13 @@ http://107.150.60.122/live/cctv5hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://epg.iill.top/logo/CCTV5.png" group-title="央视频道",CCTV-5
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 
-# APTV-DISABLED channel="CCTV-5" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" group-title="央视频道",CCTV-5
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228395/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" group-title="央视频道",CCTV-5
+http://ott.mobaibox.com/PLTV/3/224/3221228395/index.m3u8
 
-# APTV-DISABLED channel="CCTV-5" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" group-title="央视频道",CCTV-5
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001187/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" group-title="央视频道",CCTV-5
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001187/index.m3u8
 
 # APTV-DISABLED channel="CCTV-5+" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV5Plus.cn@SD" tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
@@ -269,9 +269,9 @@ http://107.150.60.122/live/cctv5hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://epg.iill.top/logo/CCTV5+.png" group-title="央视频道",CCTV-5+
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
 
-# APTV-DISABLED channel="CCTV-5+" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228076/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
+http://ott.mobaibox.com/PLTV/3/224/3221228076/index.m3u8
 
 # APTV-DISABLED channel="CCTV-6" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="央视频道",CCTV-6
@@ -309,13 +309,13 @@ http://107.150.60.122/live/cctv5hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://epg.iill.top/logo/CCTV6.png" group-title="央视频道",CCTV-6
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 
-# APTV-DISABLED channel="CCTV-6" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" group-title="央视频道",CCTV-6
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228280/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+http://ott.mobaibox.com/PLTV/3/224/3221228280/index.m3u8
 
-# APTV-DISABLED channel="CCTV-6" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" group-title="央视频道",CCTV-6
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001188/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001188/index.m3u8
 
 # APTV-DISABLED channel="CCTV-7" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="央视频道",CCTV-7
@@ -349,13 +349,13 @@ http://107.150.60.122/live/cctv5hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://epg.iill.top/logo/CCTV7.png" group-title="央视频道",CCTV-7
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
 
-# APTV-DISABLED channel="CCTV-7" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" group-title="央视频道",CCTV-7
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227642/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+http://ott.mobaibox.com/PLTV/3/224/3221227642/index.m3u8
 
-# APTV-DISABLED channel="CCTV-7" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" group-title="央视频道",CCTV-7
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001236/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001236/index.m3u8
 
 # APTV-DISABLED channel="CCTV-8" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8
@@ -393,13 +393,13 @@ http://107.150.60.122/live/cctv5hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://epg.iill.top/logo/CCTV8.png" group-title="央视频道",CCTV-8
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
 
-# APTV-DISABLED channel="CCTV-8" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" group-title="央视频道",CCTV-8
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228398/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+http://ott.mobaibox.com/PLTV/3/224/3221228398/index.m3u8
 
-# APTV-DISABLED channel="CCTV-8" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" group-title="央视频道",CCTV-8
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001189/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001189/index.m3u8
 
 # APTV-DISABLED channel="CCTV-9" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="央视频道",CCTV-9
@@ -437,13 +437,13 @@ http://107.150.60.122/live/cctv5hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://epg.iill.top/logo/CCTV9.png" group-title="央视频道",CCTV-9
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
 
-# APTV-DISABLED channel="CCTV-9" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" group-title="央视频道",CCTV-9
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228758/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" group-title="央视频道",CCTV-9
+http://ott.mobaibox.com/PLTV/3/224/3221228758/index.m3u8
 
-# APTV-DISABLED channel="CCTV-9" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" group-title="央视频道",CCTV-9
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001237/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" group-title="央视频道",CCTV-9
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001237/index.m3u8
 
 # APTV-DISABLED channel="CCTV-9 (576i)" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV9.cn@SD" tvg-name="CCTV-9 (576i)" group-title="央视频道",CCTV-9 (576i)
@@ -488,13 +488,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://epg.iill.top/logo/CCTV10.png" group-title="央视频道",CCTV-10
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8
 
-# APTV-DISABLED channel="CCTV-10" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" group-title="央视频道",CCTV-10
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228654/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+http://ott.mobaibox.com/PLTV/3/224/3221228654/index.m3u8
 
-# APTV-DISABLED channel="CCTV-10" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" group-title="央视频道",CCTV-10
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001238/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001238/index.m3u8
 
 # APTV-DISABLED channel="CCTV-11" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="央视频道",CCTV-11
@@ -536,13 +536,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://epg.iill.top/logo/CCTV11.png" group-title="央视频道",CCTV-11
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8
 
-# APTV-DISABLED channel="CCTV-11" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" group-title="央视频道",CCTV-11
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227720/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+http://ott.mobaibox.com/PLTV/3/224/3221227720/index.m3u8
 
-# APTV-DISABLED channel="CCTV-11" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" group-title="央视频道",CCTV-11
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001309/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001309/index.m3u8
 
 # APTV-DISABLED channel="CCTV-12" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="央视频道",CCTV-12
@@ -584,13 +584,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://epg.iill.top/logo/CCTV12.png" group-title="央视频道",CCTV-12
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8
 
-# APTV-DISABLED channel="CCTV-12" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" group-title="央视频道",CCTV-12
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228657/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+http://ott.mobaibox.com/PLTV/3/224/3221228657/index.m3u8
 
-# APTV-DISABLED channel="CCTV-12" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" group-title="央视频道",CCTV-12
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001239/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001239/index.m3u8
 
 # APTV-DISABLED channel="CCTV-13" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="央视频道",CCTV-13
@@ -628,13 +628,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://epg.iill.top/logo/CCTV13.png" group-title="央视频道",CCTV-13
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
 
-# APTV-DISABLED channel="CCTV-13" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" group-title="央视频道",CCTV-13
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228324/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+http://ott.mobaibox.com/PLTV/3/224/3221228324/index.m3u8
 
-# APTV-DISABLED channel="CCTV-13" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" group-title="央视频道",CCTV-13
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001328/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001328/index.m3u8
 
 # APTV-DISABLED channel="CCTV-14" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央视频道",CCTV-14
@@ -668,13 +668,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://epg.iill.top/logo/CCTV14.png" group-title="央视频道",CCTV-14
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226591/index.m3u8
 
-# APTV-DISABLED channel="CCTV-14" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" group-title="央视频道",CCTV-14
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227656/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+http://ott.mobaibox.com/PLTV/3/224/3221227656/index.m3u8
 
-# APTV-DISABLED channel="CCTV-14" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" group-title="央视频道",CCTV-14
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001240/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001240/index.m3u8
 
 # APTV-DISABLED channel="CCTV-15" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="央视频道",CCTV-15
@@ -732,13 +732,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://epg.iill.top/logo/CCTV15.png" group-title="央视频道",CCTV-15
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8
 
-# APTV-DISABLED channel="CCTV-15" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227723/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+http://ott.mobaibox.com/PLTV/3/224/3221227723/index.m3u8
 
-# APTV-DISABLED channel="CCTV-15" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001338/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001338/index.m3u8
 
 # APTV-DISABLED channel="CCTV-16" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="央视频道",CCTV-16
@@ -776,13 +776,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://epg.iill.top/logo/CCTV16.png" group-title="央视频道",CCTV-16
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 
-# APTV-DISABLED channel="CCTV-16" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228144/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+http://ott.mobaibox.com/PLTV/3/224/3221228144/index.m3u8
 
-# APTV-DISABLED channel="CCTV-16" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001248/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001248/index.m3u8
 
 # APTV-DISABLED channel="CCTV-17" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="央视频道",CCTV-17
@@ -816,13 +816,13 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://epg.iill.top/logo/CCTV17.png" group-title="央视频道",CCTV-17
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
 
-# APTV-DISABLED channel="CCTV-17" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" group-title="央视频道",CCTV-17
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227726/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+http://ott.mobaibox.com/PLTV/3/224/3221227726/index.m3u8
 
-# APTV-DISABLED channel="CCTV-17" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" group-title="央视频道",CCTV-17
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001241/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001241/index.m3u8
 
 # APTV-DISABLED channel="CCTV-4K (1080p)" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV4K.cn@HD" tvg-name="CCTV-4K (1080p)" group-title="央视频道",CCTV-4K (1080p)
@@ -1003,13 +1003,13 @@ http://198.204.228.26/live/cetv1hd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN
 #DISABLED-URL:https://0472.org/hls/cgtn.m3u8
 
-# APTV-DISABLED channel="CGTN" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视频道",CGTN
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228978/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视频道",CGTN
+http://ott.mobaibox.com/PLTV/3/224/3221228978/index.m3u8
 
-# APTV-DISABLED channel="CGTN" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视频道",CGTN
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001058/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="央视频道",CGTN
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001058/index.m3u8
 
 # APTV-DISABLED channel="CGTN Arabic (1080p)" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic (1080p)" group-title="央视频道",CGTN Arabic (1080p)
@@ -1252,13 +1252,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.iill.top/logo/东方卫视.png" group-title="卫视频道",东方卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8
 
-# APTV-DISABLED channel="东方卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228956/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228956/index.m3u8
 
-# APTV-DISABLED channel="东方卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001013/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001013/index.m3u8
 
 # APTV-DISABLED channel="云南卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="卫视频道",云南卫视
@@ -1292,13 +1292,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B25" tvg-name="云南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Yunnan.png" group-title="卫视频道",云南卫视
 #DISABLED-URL:http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8
 
-# APTV-DISABLED channel="云南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228966/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228966/index.m3u8
 
-# APTV-DISABLED channel="云南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001223/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001223/index.m3u8
 
 # APTV-DISABLED channel="兵团卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="bingtuan" tvg-name="兵团卫视" tvg-logo="bingtuan.png" group-title="卫视频道",兵团卫视
@@ -1352,13 +1352,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B32" tvg-name="内蒙古卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Neimeng.png" group-title="卫视频道",内蒙古卫视
 #DISABLED-URL:http://video.qd.sdu.edu.cn/liverespath/5a601b122fcaacb6480b65cb74ee8f76347020d6/index.m3u8
 
-# APTV-DISABLED channel="内蒙古卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221229010/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://ott.mobaibox.com/PLTV/3/224/3221229010/index.m3u8
 
-# APTV-DISABLED channel="内蒙古卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001068/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001068/index.m3u8
 
 # APTV-DISABLED channel="内蒙古蒙语卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="内蒙古蒙语卫视" tvg-name="内蒙古蒙语卫视" tvg-logo="https://live.fanmingming.cn/tv/内蒙古蒙语卫视.png" group-title="卫视频道",内蒙古蒙语卫视
@@ -1416,13 +1416,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.iill.top/logo/北京卫视.png" group-title="卫视频道",北京卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8
 
-# APTV-DISABLED channel="北京卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228890/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228890/index.m3u8
 
-# APTV-DISABLED channel="北京卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001029/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001029/index.m3u8
 
 # APTV-DISABLED channel="南方卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="tvs-2" tvg-name="南方卫视" tvg-logo="tvs-2.png" group-title="卫视频道",南方卫视
@@ -1488,13 +1488,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://epg.iill.top/logo/吉林卫视.png" group-title="卫视频道",吉林卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
 
-# APTV-DISABLED channel="吉林卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8
 
-# APTV-DISABLED channel="吉林卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001225/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001225/index.m3u8
 
 # APTV-DISABLED channel="四川卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="卫视频道",四川卫视
@@ -1528,13 +1528,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.iill.top/logo/四川卫视.png" group-title="卫视频道",四川卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8
 
-# APTV-DISABLED channel="四川卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228877/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228877/index.m3u8
 
-# APTV-DISABLED channel="四川卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001130/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001130/index.m3u8
 
 # APTV-DISABLED channel="大湾区卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="卫视频道",大湾区卫视
@@ -1604,13 +1604,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://epg.iill.top/logo/天津卫视.png" group-title="卫视频道",天津卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8
 
-# APTV-DISABLED channel="天津卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228416/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228416/index.m3u8
 
-# APTV-DISABLED channel="天津卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001036/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001036/index.m3u8
 
 # APTV-DISABLED channel="宁夏卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="卫视频道",宁夏卫视
@@ -1644,13 +1644,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B33" tvg-name="宁夏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Ningxia.png" group-title="卫视频道",宁夏卫视
 #DISABLED-URL:http://video.qd.sdu.edu.cn/liverespath/eefad27700cf7ea30b4f5145f0b8d466a27c1478/index.m3u8
 
-# APTV-DISABLED channel="宁夏卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228958/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228958/index.m3u8
 
-# APTV-DISABLED channel="宁夏卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001074/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001074/index.m3u8
 
 # APTV-DISABLED channel="安多卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安多卫视.png" group-title="卫视频道",安多卫视
@@ -1720,13 +1720,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://epg.iill.top/logo/安徽卫视.png" group-title="卫视频道",安徽卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8
 
-# APTV-DISABLED channel="安徽卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228327/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228327/index.m3u8
 
-# APTV-DISABLED channel="安徽卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001037/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001037/index.m3u8
 
 # APTV-DISABLED channel="山东卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="卫视频道",山东卫视
@@ -1764,13 +1764,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://epg.iill.top/logo/山东卫视.png" group-title="卫视频道",山东卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8
 
-# APTV-DISABLED channel="山东卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228880/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228880/index.m3u8
 
-# APTV-DISABLED channel="山东卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001028/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001028/index.m3u8
 
 # APTV-DISABLED channel="山东教育卫视" reason="not probed (candidate limit)"
 #DISABLED-EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" group-title="卫视频道",山东教育卫视
@@ -1804,13 +1804,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B28" tvg-name="山西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Shanxi_.png" group-title="卫视频道",山西卫视
 #DISABLED-URL:http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226392/index.m3u8
 
-# APTV-DISABLED channel="山西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228870/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228870/index.m3u8
 
-# APTV-DISABLED channel="山西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001070/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001070/index.m3u8
 
 # APTV-DISABLED channel="广东卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="卫视频道",广东卫视
@@ -1848,13 +1848,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://epg.iill.top/logo/广东卫视.png" group-title="卫视频道",广东卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8
 
-# APTV-DISABLED channel="广东卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228838/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228838/index.m3u8
 
-# APTV-DISABLED channel="广东卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001032/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001032/index.m3u8
 
 # APTV-DISABLED channel="广西卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="卫视频道",广西卫视
@@ -1892,13 +1892,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://epg.iill.top/logo/广西卫视.png" group-title="卫视频道",广西卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8
 
-# APTV-DISABLED channel="广西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221229028/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视
+http://ott.mobaibox.com/PLTV/3/224/3221229028/index.m3u8
 
-# APTV-DISABLED channel="广西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001224/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001224/index.m3u8
 
 # APTV-DISABLED channel="康巴卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="B36" tvg-name="康巴卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Kangba.png" group-title="卫视频道",康巴卫视
@@ -1972,13 +1972,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B26" tvg-name="新疆卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Xinjiang.png" group-title="卫视频道",新疆卫视
 #DISABLED-URL:http://223.110.243.136/PLTV/3/224/3221225523/index.m3u8
 
-# APTV-DISABLED channel="新疆卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228934/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228934/index.m3u8
 
-# APTV-DISABLED channel="新疆卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001065/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001065/index.m3u8
 
 # APTV-DISABLED channel="旅游卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="hainan" tvg-name="旅游卫视" tvg-logo="hainan.png" group-title="卫视频道",旅游卫视
@@ -2064,13 +2064,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://epg.iill.top/logo/江苏卫视.png" group-title="卫视频道",江苏卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8
 
-# APTV-DISABLED channel="江苏卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228897/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228897/index.m3u8
 
-# APTV-DISABLED channel="江苏卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001033/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001033/index.m3u8
 
 # APTV-DISABLED channel="江西卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="卫视频道",江西卫视
@@ -2108,13 +2108,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://epg.iill.top/logo/江西卫视.png" group-title="卫视频道",江西卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
 
-# APTV-DISABLED channel="江西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221227738/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://ott.mobaibox.com/PLTV/3/224/3221227738/index.m3u8
 
-# APTV-DISABLED channel="江西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001034/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001034/index.m3u8
 
 # APTV-DISABLED channel="河北卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="卫视频道",河北卫视
@@ -2156,13 +2156,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://epg.iill.top/logo/河北卫视.png" group-title="卫视频道",河北卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
 
-# APTV-DISABLED channel="河北卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8
 
-# APTV-DISABLED channel="河北卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001229/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001229/index.m3u8
 
 # APTV-DISABLED channel="河南卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="卫视频道",河南卫视
@@ -2204,13 +2204,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://epg.iill.top/logo/河南卫视.png" group-title="卫视频道",河南卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
 
-# APTV-DISABLED channel="河南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8
 
-# APTV-DISABLED channel="河南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001222/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001222/index.m3u8
 
 # APTV-DISABLED channel="浙江卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn@SD" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
@@ -2300,13 +2300,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://epg.iill.top/logo/浙江卫视.png" group-title="卫视频道",浙江卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8
 
-# APTV-DISABLED channel="浙江卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228900/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228900/index.m3u8
 
-# APTV-DISABLED channel="浙江卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001023/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001023/index.m3u8
 
 # APTV-DISABLED channel="海南卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.com/tv/海南卫视.png" group-title="卫视频道",海南卫视
@@ -2324,13 +2324,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://epg.iill.top/logo/海南卫视.png" group-title="卫视频道",海南卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 
-# APTV-DISABLED channel="海南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228946/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228946/index.m3u8
 
-# APTV-DISABLED channel="海南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001183/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001183/index.m3u8
 
 # APTV-DISABLED channel="深圳卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="卫视频道",深圳卫视
@@ -2380,13 +2380,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://epg.iill.top/logo/深圳卫视.png" group-title="卫视频道",深圳卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8
 
-# APTV-DISABLED channel="深圳卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228835/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228835/index.m3u8
 
-# APTV-DISABLED channel="深圳卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001030/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001030/index.m3u8
 
 # APTV-DISABLED channel="湖北卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="卫视频道",湖北卫视
@@ -2416,13 +2416,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://epg.iill.top/logo/湖北卫视.png" group-title="卫视频道",湖北卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
 
-# APTV-DISABLED channel="湖北卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228159/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228159/index.m3u8
 
-# APTV-DISABLED channel="湖北卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001027/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001027/index.m3u8
 
 # APTV-DISABLED channel="湖南卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",湖南卫视
@@ -2460,13 +2460,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://epg.iill.top/logo/湖南卫视.png" group-title="卫视频道",湖南卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8
 
-# APTV-DISABLED channel="湖南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228883/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228883/index.m3u8
 
-# APTV-DISABLED channel="湖南卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001026/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001026/index.m3u8
 
 # APTV-DISABLED channel="甘肃卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="卫视频道",甘肃卫视
@@ -2488,13 +2488,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="gansu" tvg-name="甘肃卫视" tvg-logo="gansu.png" group-title="卫视频道",甘肃卫视
 #DISABLED-URL:http://183.207.248.71:80/cntv/live1/n-gansustv/n-gansustv
 
-# APTV-DISABLED channel="甘肃卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228961/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228961/index.m3u8
 
-# APTV-DISABLED channel="甘肃卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001298/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001298/index.m3u8
 
 # APTV-DISABLED channel="福建海峡卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="海峡卫视" tvg-name="福建海峡卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福建海峡卫视.png" group-title="卫视频道",福建海峡卫视
@@ -2548,13 +2548,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B30" tvg-name="西藏卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Xizang.png" group-title="卫视频道",西藏卫视
 #DISABLED-URL:http://video.qd.sdu.edu.cn/liverespath/223db5dc75cab2536cbebcda8e6730ff6bf58309/index.m3u8
 
-# APTV-DISABLED channel="西藏卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221229007/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://ott.mobaibox.com/PLTV/3/224/3221229007/index.m3u8
 
-# APTV-DISABLED channel="西藏卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001072/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001072/index.m3u8
 
 # APTV-DISABLED channel="贵州卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="卫视频道",贵州卫视
@@ -2588,13 +2588,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://epg.iill.top/logo/贵州卫视.png" group-title="卫视频道",贵州卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
 
-# APTV-DISABLED channel="贵州卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8
 
-# APTV-DISABLED channel="贵州卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001184/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001184/index.m3u8
 
 # APTV-DISABLED channel="辽宁卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="卫视频道",辽宁卫视
@@ -2632,13 +2632,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://epg.iill.top/logo/辽宁卫视.png" group-title="卫视频道",辽宁卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8
 
-# APTV-DISABLED channel="辽宁卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228310/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228310/index.m3u8
 
-# APTV-DISABLED channel="辽宁卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001035/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001035/index.m3u8
 
 # APTV-DISABLED channel="重庆卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/重庆卫视.png" group-title="卫视频道",重庆卫视
@@ -2668,13 +2668,13 @@ http://107.150.60.122/live/ssws.m3u8
 #DISABLED-EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.iill.top/logo/重庆卫视.png" group-title="卫视频道",重庆卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
 
-# APTV-DISABLED channel="重庆卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221229016/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://ott.mobaibox.com/PLTV/3/224/3221229016/index.m3u8
 
-# APTV-DISABLED channel="重庆卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001129/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001129/index.m3u8
 
 # APTV-DISABLED channel="陕西农林卫视" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="陕西农林卫视" tvg-name="陕西农林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西农林卫视.png" group-title="卫视频道",陕西农林卫视
@@ -2707,13 +2707,13 @@ http://107.150.60.122/live/snwshd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="B29" tvg-name="陕西卫视" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVlogo@main/img/Shanxi.png" group-title="卫视频道",陕西卫视
 #DISABLED-URL:http://223.110.245.139/PLTV/4/224/3221227022/index.m3u8
 
-# APTV-DISABLED channel="陕西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228952/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228952/index.m3u8
 
-# APTV-DISABLED channel="陕西卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001067/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001067/index.m3u8
 
 # APTV-DISABLED channel="青海卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="卫视频道",青海卫视
@@ -2739,13 +2739,13 @@ http://107.150.60.122/live/snwshd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="qinghai" tvg-name="青海卫视" tvg-logo="qinghai.png" group-title="卫视频道",青海卫视
 #DISABLED-URL:http://183.207.248.71:80/cntv/live1/n-qinghaistv/n-qinghaistv
 
-# APTV-DISABLED channel="青海卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228955/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228955/index.m3u8
 
-# APTV-DISABLED channel="青海卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001450/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001450/index.m3u8
 
 # APTV-DISABLED channel="黑龙江卫视" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
@@ -2791,13 +2791,13 @@ http://107.150.60.122/live/snwshd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://epg.iill.top/logo/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 
-# APTV-DISABLED channel="黑龙江卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228295/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://ott.mobaibox.com/PLTV/3/224/3221228295/index.m3u8
 
-# APTV-DISABLED channel="黑龙江卫视" reason="not probed (candidate limit)"
-#DISABLED-EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-#DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001031/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001031/index.m3u8
 
 # APTV-DISABLED channel="Beautiful Life TV" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="Beautiful Life TV" tvg-name="Beautiful Life TV" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="港澳台频道",Beautiful Life TV
@@ -3278,17 +3278,17 @@ http://37.27.111.214:8080/live/7/hls.m3u8
 #DISABLED-EXTINF:-1 tvg-id="凤凰卫视" tvg-name="凤凰卫视" group-title="港澳台频道",凤凰卫视
 #DISABLED-URL:http://tianhewan.top/ZIPP.php?url=http://211.72.65.236:8577/.m3u8
 
-# APTV-DISABLED channel="凤凰卫视中文台" reason="probe failed"
-#DISABLED-EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="港澳台频道",凤凰卫视中文台
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="凤凰卫视中文台" tvg-name="凤凰卫视中文台" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="港澳台频道",凤凰卫视中文台
+http://ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8
 
-# APTV-DISABLED channel="凤凰卫视资讯台" reason="probe failed"
-#DISABLED-EXTINF:-1 tvg-id="凤凰卫视资讯台" tvg-name="凤凰卫视资讯台" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="港澳台频道",凤凰卫视资讯台
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="凤凰卫视资讯台" tvg-name="凤凰卫视资讯台" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="港澳台频道",凤凰卫视资讯台
+http://ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
 
-# APTV-DISABLED channel="凤凰卫视香港台" reason="probe failed"
-#DISABLED-EXTINF:-1 tvg-id="凤凰卫视香港台" tvg-name="凤凰卫视香港台" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" group-title="港澳台频道",凤凰卫视香港台
-#DISABLED-URL:http://ott.mobaibox.com/PLTV/4/224/3221228530/index.m3u8
+# APTV-SOURCE name="Xisohi/CHINA-IPTV Shanghai/Jiangsu"
+#EXTINF:-1 tvg-id="凤凰卫视香港台" tvg-name="凤凰卫视香港台" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E9%A6%99%E6%B8%AF%E5%8F%B0.png" group-title="港澳台频道",凤凰卫视香港台
+http://ott.mobaibox.com/PLTV/4/224/3221228530/index.m3u8
 
 # APTV-DISABLED channel="凤凰新闻" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="凤凰新闻" tvg-name="凤凰新闻" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="港澳台频道",凤凰新闻

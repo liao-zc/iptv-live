@@ -200,6 +200,32 @@ def assign_keys(items: list[Candidate]) -> None:
             item.name = canonical
 
 
+def is_local_channel(item: Candidate) -> bool:
+    """Exclude municipal and regional subchannels from the public playlist."""
+    name = folded(item.name)
+    group = folded(item.group)
+    local_group = folded("\u5730\u65b9\u9891\u9053")
+    if canonical_group(item) == "\u5730\u65b9\u9891\u9053":
+        return not name.endswith(folded("\u536b\u89c6"))
+    if group in {folded("\u5730\u65b9"), folded("local"), folded("regional")}:
+        return not name.endswith(folded("\u536b\u89c6"))
+    local_name_patterns = (
+        r"^(?:DONGGUAN|HARBIN|SIPING|YICHANG|FUZHOU)",
+        r"^(?:XINJIANGTV|HUNANECONOMY|HEBEITV)\d*",
+        r"^GUANGXIVARIETY",
+    )
+    local_city_tokens = tuple(
+        folded(value) for value in (
+            "\u798f\u5dde", "\u4e1c\u839e", "\u54c8\u5c14\u6ee8", "\u56db\u5e73", "\u5b9c\u660c",
+        )
+    )
+    return (
+        any(re.search(pattern, name) for pattern in local_name_patterns)
+        or any(token in name for token in local_city_tokens)
+        or group == local_group
+    )
+
+
 def candidate_marker(item: Candidate) -> tuple[str, str]:
     """Identify one channel endpoint when upstreams vary only its auth token."""
     raw_url = item.url.split("|", 1)[0].strip()
@@ -272,6 +298,7 @@ def collect_candidates(config: dict) -> list[Candidate]:
             path,
             "Guovin/iptv-api" if path.name == "guovin-iptv-api.m3u"
             else "Xisohi/CHINA-IPTV" if path.name == "xisohi-unicast.m3u"
+            else "legacy snapshot" if path.name == "legacy-20260817.m3u"
             else "own registry",
         )
         for path in sorted((ROOT / "sources").glob("*.m3u"))
@@ -294,6 +321,11 @@ def collect_candidates(config: dict) -> list[Candidate]:
             items.extend(parsed)
     items.extend(issue_candidates(timeout))
     assign_keys(items)
+    before_local_filter = len(items)
+    items = [item for item in items if not is_local_channel(item)]
+    removed_local = before_local_filter - len(items)
+    if removed_local:
+        print(f"excluded_local_candidates={removed_local}")
     blocked_urls: set[str] = set()
     regional = load_json(ROOT / "config" / "regional_failures.json", {})
     try:
@@ -305,7 +337,18 @@ def collect_candidates(config: dict) -> list[Candidate]:
     if blocked_urls:
         print(f"regional_blocked_urls={len(blocked_urls)} expires_at={regional.get('expires_at')}")
     unique: dict[tuple[str, str], Candidate] = {}
-    priority = {"own registry": 100, "GitHub Issue": 95, "previous output": 90, "Guovin/TV": 80}
+    priority = {
+        "own registry": 100,
+        "Xisohi/CHINA-IPTV": 95,
+        "GitHub Issue": 90,
+        "Guovin/iptv-api": 85,
+        "Guovin/TV": 80,
+        "iptv-org China": 75,
+        "frankwuzp/iptv-cn China IPv4": 70,
+        "frankwuzp/iptv-cn CMCC": 69,
+        "legacy snapshot": 40,
+        "previous output": 20,
+    }
     for item in items:
         if not item.key or not re.match(r"^https?://", item.url, re.I):
             continue
@@ -370,7 +413,18 @@ def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool
 
 def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple[list[Candidate], list[Candidate]]:
     groups: dict[str, list[Candidate]] = {}
-    source_priority = {"own registry": 5, "previous output": 4, "GitHub Issue": 3, "Guovin/TV": 2}
+    source_priority = {
+        "own registry": 100,
+        "Xisohi/CHINA-IPTV": 95,
+        "GitHub Issue": 90,
+        "Guovin/iptv-api": 85,
+        "Guovin/TV": 80,
+        "iptv-org China": 75,
+        "frankwuzp/iptv-cn China IPv4": 70,
+        "frankwuzp/iptv-cn CMCC": 69,
+        "previous output": 20,
+        "legacy snapshot": 10,
+    }
     for item in items:
         groups.setdefault(item.key, []).append(item)
     capped = []
@@ -403,6 +457,47 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         for result in pool.map(validate_group, passing.values()):
             if result:
                 selected.append(result)
+
+    # Overseas probes routinely reject operator streams that only work on
+    # mainland networks. Keep Xisohi's Shanghai/Jiangsu candidates available
+    # for national, satellite and Hong Kong/Macau/Taiwan channels. Other
+    # repositories still need to pass the normal probe before being enabled.
+    regional_groups = {
+        "\u592e\u89c6\u9891\u9053", "\u536b\u89c6\u9891\u9053", "\u6e2f\u6fb3\u53f0\u9891\u9053",
+    }
+    snapshot_order: dict[str, int] = {}
+    snapshot = ROOT / "sources" / "xisohi-unicast.m3u"
+    if snapshot.exists():
+        snapshot_items = parse_m3u(
+            snapshot.read_text(encoding="utf-8-sig", errors="replace"), "Xisohi/CHINA-IPTV"
+        )
+        snapshot_order = {item.url: index for index, item in enumerate(snapshot_items)}
+    selected_by_key: dict[str, list[Candidate]] = {}
+    for item in selected:
+        selected_by_key.setdefault(item.key, []).append(item)
+    fallback_by_key: dict[str, list[Candidate]] = {}
+    for item in items:
+        item.group = canonical_group(item)
+        if item.source == "Xisohi/CHINA-IPTV" and item.group in regional_groups:
+            fallback_by_key.setdefault(item.key, []).append(item)
+    for key, values in fallback_by_key.items():
+        chosen = selected_by_key.setdefault(key, [])
+        existing_urls = {item.url.split("|", 1)[0] for item in chosen}
+        values.sort(key=lambda item: (
+            0 if item.source == "Xisohi/CHINA-IPTV" else 1,
+            snapshot_order.get(item.url, 1_000_000),
+            -source_priority.get(item.source, 1),
+            item.url,
+        ))
+        for item in values:
+            if len(chosen) >= 2:
+                break
+            url = item.url.split("|", 1)[0]
+            if url in existing_urls:
+                continue
+            chosen.append(item)
+            existing_urls.add(url)
+    selected = [item for values in selected_by_key.values() for item in values]
     selected.sort(key=lambda x: (x.group, x.name))
     return selected, probed
 
@@ -441,7 +536,7 @@ def canonical_group(item: Candidate) -> str:
         return "成人频道"
 
     hk_tw_words = (
-        "港·澳·台", "港澳台", "香港", "澳门", "澳門", "台湾", "台灣",
+        "港·澳·台", "港澳台", "台港澳", "香港", "澳门", "澳門", "台湾", "台灣",
         "TVBS", "三立", "东森", "東森", "纬来", "緯來", "台视", "台視",
         "华视", "華視", "民视", "民視", "公视", "公視", "中视", "中視",
         "凤凰", "鳳凰", "翡翠", "明珠", "VIUTV", "TAIWANPLUS", "無線", "无线"
