@@ -67,6 +67,12 @@
         "https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u",
         "https://cdn.jsdelivr.net/gh/frankwuzp/iptv-cn@latest/tv-ipv4-cmcc.m3u"
       ]
+    },
+    {
+      "name": "Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List",
+      "urls": [
+        "https://raw.githubusercontent.com/Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List/master/GuangdongIPTV_rtp.m3u8"
+      ]
     }
   ],
   "request_timeout_seconds": 6,

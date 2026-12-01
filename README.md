@@ -6,7 +6,7 @@
 
 `reports/latest.json` 会记录本次验证节点。当前已关闭本机 self-hosted runner 的直播源验证，所有自动更新统一使用 GitHub 托管 runner（`github-hosted-overseas`）。这样可以避免把本机 WiFi/代理出口的验证结果误认为大陆手机流量可播放的结果。自动更新每 24 小时运行一次；`update-local.ps1` 仅用于本机手动更新，但它同样走本机出口，不代表手机流量。
 
-`IPTV_ALL.m3u` 会保留本轮收集到的全部候选源，但会排除“地方频道”和“成人频道”，包括这两类的注释候选。每个频道只启用一个当前最优源，其余未选中、探测失败或速度较慢的源会以 `#DISABLED-EXTINF` / `#DISABLED-URL` 注释保留。完全相同的“频道 + URL”会在收集阶段去重；同一 URL 被不同频道引用时，各频道记录都会保留，只是只会有一个频道启用它。注释内容不会被播放器加载；下一轮会继续复测，恢复可用或速度更优时会自动重新启用。成人频道只保留在单独的 `IPTV_ADULT.m3u` 中。
+`IPTV_ALL.m3u` 会保留本轮收集到的全部候选源，但会排除“地方频道”和“成人频道”，包括这两类的注释候选。通常每个频道启用一个当前最优源；针对境外探测无法验证的大陆运营商地址，会额外保留最多两条 Xisohi 上海、江苏单播源。其余未选中、探测失败或速度较慢的源会以 `#DISABLED-EXTINF` / `#DISABLED-URL` 注释保留。完全相同的“频道 + URL”会在收集阶段去重；同一 URL 被不同频道引用时，各频道记录都会保留，只会在一个频道中启用。注释内容不会被播放器加载；下一轮会继续复测，恢复可用或速度更优时会自动重新启用。成人频道只保留在单独的 `IPTV_ADULT.m3u` 中。
 
 M3U 条目按频道顺序排列，同一频道的启用源和注释候选连续放置；CCTV1、CCTV2 等相邻频道也按台号排列，方便逐频道维护。
 
@@ -77,4 +77,4 @@ https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u
 | fanmingming/live（IPv6） | [打开订阅](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
 | zzzzhy/CHINA-IPTV（单播候选） | [GitHub](https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u) · [国内 CDN](https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u) | 自动更新 |
 
-自动更新会从 Xisohi README 发现各省单播列表，解析 TVBox TXT 并转为 M3U；组播列表不会导入。Tzwcard 的 M3U 提供 RTP 组播，JSON 另有 RTSP 地址；播放需要匹配的广东电信 IPTV 网络，且不受当前 HTTP(S)/HLS 探测流程验证。frankwuzp 链接虽在原始清单中重复出现，此处合并列出。其他单播源也可能受地区和运营商限制；GitHub 自动验证节点不能代表大陆手机流量。上表有标注更新时间的项目按对应 M3U 文件的最近更新时间记录。
+自动更新会从 Xisohi README 发现上海、江苏单播列表，解析 TVBox TXT 并转为 M3U；其他省份地址不会导入。Tzwcard 的 RTP 组播 M3U 会作为注释候选汇总到 `IPTV_ALL.m3u`，播放需要匹配的广东电信 IPTV 网络，因此不会被 HTTP(S)/HLS 探测启用；该仓库的 RTSP JSON 地址不在 M3U 输入中。frankwuzp 链接虽在原始清单中重复出现，此处合并列出。其他单播源也可能受地区和运营商限制；GitHub 自动验证节点不能代表大陆手机流量。上表有标注更新时间的项目按对应 M3U 文件的最近更新时间记录。
