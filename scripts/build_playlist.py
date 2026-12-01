@@ -201,17 +201,19 @@ def assign_keys(items: list[Candidate]) -> None:
 
 
 def fetch_feed(feed: dict, timeout: int) -> list[Candidate]:
+    items: list[Candidate] = []
     for url in feed.get("urls", []):
         for attempt in range(2):
             try:
                 text = download_text(url, timeout)
-                items = parse_m3u(text, feed["name"])
-                if items:
-                    print(f"source={feed['name']} entries={len(items)} url={url}")
-                    return items
+                parsed = parse_m3u(text, feed["name"])
+                if parsed:
+                    print(f"source={feed['name']} entries={len(parsed)} url={url}")
+                    items.extend(parsed)
+                    break
             except Exception as exc:
                 print(f"warning: {feed['name']} attempt={attempt + 1}: {exc}", file=sys.stderr)
-    return []
+    return items
 
 
 def issue_candidates(timeout: int) -> list[Candidate]:
@@ -252,6 +254,7 @@ def collect_candidates(config: dict) -> list[Candidate]:
             items.extend(future.result())
     local_sources = [(path, "Guovin/iptv-api" if path.name == "guovin-iptv-api.m3u" else "own registry") for path in sorted((ROOT / "sources").glob("*.m3u"))]
     local_sources.append((ROOT / "IPTV_ALL.m3u", "previous output"))
+    local_sources.append((ROOT / "IPTV_ADULT.m3u", "previous output"))
     for path, source in local_sources:
         if path.exists():
             items.extend(parse_m3u(path.read_text(encoding="utf-8-sig", errors="replace"), source))
