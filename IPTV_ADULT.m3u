@@ -1645,9 +1645,9 @@ http://cdn.adultiptv.net/milf.m3u8
 # APTV-DISABLED channel="Pornstar" source="legacy snapshot" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="Pornstar" tvg-name="Pornstar" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Pornstar
 #DISABLED-URL:http://cdn.adultiptv.net/pornstar.m3u8
-# APTV-DISABLED channel="POV" source="legacy snapshot" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="POV" tvg-name="POV" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",POV
-#DISABLED-URL:http://cdn.adultiptv.net/pov.m3u8
+# APTV-SOURCE name="legacy snapshot"
+#EXTINF:-1 tvg-id="POV" tvg-name="POV" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",POV
+http://cdn.adultiptv.net/pov.m3u8
 # APTV-DISABLED channel="PremiumPrincesses" source="legacy snapshot" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="PremiumPrincesses" tvg-name="PremiumPrincesses" tvg-logo="https://img.strpst.com/thumbs/1724137817/95959710_webp" group-title="成人频道",PremiumPrincesses
 #DISABLED-URL:https://edge-hls.doppiocdn.com/hls/95959710/master/95959710.m3u8
