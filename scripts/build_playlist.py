@@ -49,6 +49,8 @@ class Candidate:
     height: int = 0
     basic_ok: bool = False
     video_ok: bool = False
+    video_probe_status: str = "not_run"
+    video_probe_attempts: int = 0
     score: float = 0.0
     reason: str = ""
 
@@ -738,6 +740,8 @@ def main() -> int:
             item.reason = "not probed (candidate limit)"
         elif not probe_status[item.url]:
             item.reason = "probe failed"
+        elif item.video_probe_attempts and not item.video_ok:
+            item.reason = f"FFmpeg {item.video_probe_status}"
         else:
             item.reason = "not selected (slower or lower rank)"
         playlist_disabled.append(item)

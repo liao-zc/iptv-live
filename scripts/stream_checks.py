@@ -55,33 +55,121 @@ def media_probe(request_bytes, url, timeout, depth=0):
 
 
 def decode_video(item, timeout, user_agent):
-    """Require both video metadata and decoded frames; fail closed without tools."""
+    """Probe video metadata and retry HLS decoding with more tolerant settings."""
     item.video_ok = False
+    item.video_probe_status = "not_run"
+    item.video_probe_attempts = 0
     probe = shutil.which("ffprobe")
     decoder = shutil.which("ffmpeg")
     if not probe or not decoder:
+        item.video_probe_status = "tools_missing"
         return item
-    options = ["-v", "error", "-rw_timeout", str(timeout * 1_000_000), "-user_agent", user_agent]
     url = item.url.split("|", 1)[0]
+    # Larger analysis windows help with live playlists whose first segments do
+    # not contain codec headers or a keyframe. Reconnect only on transient HTTP
+    # and network errors; permanent 4xx responses should fail promptly.
+    profiles = [
+        {
+            "name": "standard",
+            "probe_size": "5M",
+            "analyze_duration": "5M",
+            "reconnect": False,
+        },
+        {
+            "name": "hls_retry",
+            "probe_size": "20M",
+            "analyze_duration": "20M",
+            "reconnect": True,
+        },
+    ]
+    probe_timeout = max(timeout + 3, 10)
+    decode_timeout = max(timeout + 5, 12)
+
+    def input_options(profile):
+        options = [
+            "-rw_timeout", str(max(timeout, 10) * 1_000_000),
+            "-user_agent", user_agent,
+            "-probesize", profile["probe_size"],
+            "-analyzeduration", profile["analyze_duration"],
+        ]
+        if profile["reconnect"]:
+            options.extend([
+                "-reconnect", "1",
+                "-reconnect_streamed", "1",
+                "-reconnect_delay_max", "2",
+                "-reconnect_on_network_error", "1",
+                "-reconnect_on_http_error", "5xx,408,429",
+            ])
+        return options
+
+    def failure_kind(stderr, default):
+        message = (stderr or "").lower()
+        for code in (401, 403, 404, 410, 429, 500, 502, 503, 504):
+            if f"http error {code}" in message or f"server returned {code}" in message:
+                return f"http_{code}"
+        if "timed out" in message or "timeout" in message:
+            return "network_timeout"
+        if "invalid data found" in message or "not a valid" in message:
+            return "invalid_media_data"
+        if "could not find codec parameters" in message:
+            return "codec_parameters_missing"
+        return default
+
     try:
-        result = subprocess.run(
-            [probe, *options, "-show_entries", "stream=codec_type,width,height", "-of", "json", url],
-            capture_output=True, text=True, timeout=timeout + 3, check=False,
-        )
-        videos = [s for s in json.loads(result.stdout or "{}").get("streams", []) if s.get("codec_type") == "video"]
-        if result.returncode or not videos:
+        videos = []
+        last_probe_failure = "ffprobe_failed"
+        for profile in profiles:
+            item.video_probe_attempts += 1
+            try:
+                result = subprocess.run(
+                    [probe, "-v", "error", *input_options(profile),
+                     "-show_entries", "stream=codec_type,width,height", "-of", "json", url],
+                    capture_output=True, text=True, timeout=probe_timeout, check=False,
+                )
+            except subprocess.TimeoutExpired:
+                last_probe_failure = "ffprobe_timeout"
+                continue
+            try:
+                streams = json.loads(result.stdout or "{}").get("streams", [])
+            except ValueError:
+                streams = []
+            videos = [s for s in streams if s.get("codec_type") == "video"]
+            if videos:
+                break
+            last_probe_failure = failure_kind(result.stderr, "no_video_stream" if not result.returncode else "ffprobe_failed")
+        if not videos:
+            item.video_probe_status = last_probe_failure
             return item
         item.width = max(int(s.get("width") or 0) for s in videos)
         item.height = max(int(s.get("height") or 0) for s in videos)
-        decoded = subprocess.run(
-            [decoder, *options, "-i", url, "-map", "0:v:0", "-an", "-frames:v", "3",
-             "-progress", "pipe:1", "-nostats", "-f", "null", "-"],
-            capture_output=True, text=True, timeout=timeout + 5, check=False,
-        )
-        frames = [int(line.split("=", 1)[1]) for line in decoded.stdout.splitlines() if line.startswith("frame=")]
-        item.video_ok = decoded.returncode == 0 and bool(frames) and max(frames) >= 3
-    except (OSError, ValueError, subprocess.TimeoutExpired):
+        last_decode_failure = "ffmpeg_decode_failed"
+        for profile in profiles:
+            item.video_probe_attempts += 1
+            decode_options = [decoder, "-v", "error", *input_options(profile)]
+            if profile["reconnect"]:
+                decode_options.extend(["-fflags", "+discardcorrupt+genpts", "-err_detect", "ignore_err"])
+            try:
+                decoded = subprocess.run(
+                    [*decode_options, "-i", url, "-map", "0:v:0", "-an", "-frames:v", "1",
+                     "-progress", "pipe:1", "-nostats", "-f", "null", "-"],
+                    capture_output=True, text=True, timeout=decode_timeout, check=False,
+                )
+            except subprocess.TimeoutExpired:
+                last_decode_failure = "ffmpeg_timeout"
+                continue
+            frames = [
+                int(line.split("=", 1)[1]) for line in decoded.stdout.splitlines()
+                if line.startswith("frame=") and line.split("=", 1)[1].isdigit()
+            ]
+            if decoded.returncode == 0 and frames and max(frames) >= 1:
+                item.video_ok = True
+                item.video_probe_status = "passed_retry" if profile["reconnect"] else "passed"
+                return item
+            last_decode_failure = failure_kind(decoded.stderr, "no_video_frames" if not frames else "ffmpeg_decode_failed")
+        item.video_probe_status = last_decode_failure
+    except (OSError, ValueError):
         item.video_ok = False
+        item.video_probe_status = "probe_error"
     return item
 
 
