@@ -2,7 +2,7 @@
 
 ## 更新说明
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-04 02:27:13**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-01 19:08:12**。
 
 `reports/latest.json` 会记录本次验证节点。当前已关闭本机 self-hosted runner 的直播源验证，所有自动更新统一使用 GitHub 托管 runner（`github-hosted-overseas`）。这样可以避免把本机 WiFi/代理出口的验证结果误认为大陆手机流量可播放的结果。自动更新每 24 小时运行一次；`update-local.ps1` 仅用于本机手动更新，但它同样走本机出口，不代表手机流量。
 
@@ -63,18 +63,28 @@ https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u
 
 其他直播源订阅入口：
 
-| 来源 | 订阅地址 | 更新时间 |
+| 来源 | 订阅地址 | 文件更新时间（北京时间） |
 | --- | --- | --- |
-| Guovin/iptv-api | [打开订阅](https://guovin.github.io/iptv-api/result.m3u) | 2026-10-12 11:26:19 |
-| Guovin/TV | [打开订阅](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
-| hujingguang/ChinaIPTV | [打开订阅](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 自动更新 |
-| xisohi/CHINA-IPTV（单播） | [各省单播 TXT](https://github.com/xisohi/CHINA-IPTV/tree/main/Unicast)（本仓库抓取并转为 M3U） | 自动更新 |
-| frankwuzp/iptv-cn（IPv4） | [全国通用](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u) · [中国移动](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u) | 自动更新 |
-| Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List | [上游仓库](https://github.com/Tzwcard/ChinaTelecom-GuangdongIPTV-RTP-List) | 仅供参考，RTP 组播不导入主 M3U |
-| iptv-org 中国 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-12-03 08:15:20 |
-| iptv-org 台湾 | [打开订阅](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-12-02 14:04:01 |
-| YanG-1989/m3u | [打开订阅](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
-| fanmingming/live（IPv6） | [打开订阅](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
-| zzzzhy/CHINA-IPTV（单播候选） | [GitHub](https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u) · [国内 CDN](https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u) | 自动更新 |
+| hujingguang/ChinaIPTV | [https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2026-12-04 15:07:53 |
+| vbskycn/iptv（IPv4） | [https://live.zbds.top/tv/iptv4.m3u](https://live.zbds.top/tv/iptv4.m3u) · [https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u](https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u) | 2026-12-04 12:13:29 |
+| zwc456baby/iptv_alive | [https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u](https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u) | 2026-12-04 04:41:44 |
+| suxuang/myIPTV（IPv4） | [https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u](https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u) · [https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u](https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u) | 2026-11-25 01:19:15 |
+| suxuang/myIPTV（移动 IPTV） | [https://raw.githubusercontent.com/suxuang/myIPTV/main/%E7%A7%BB%E5%8A%A8IPTV.m3u](https://raw.githubusercontent.com/suxuang/myIPTV/main/%E7%A7%BB%E5%8A%A8IPTV.m3u) | 2025-08-08 10:02:16 |
+| suxuang/myIPTV（APTV 手机专享） | [https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u](https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u) | 2026-08-18 14:52:10 |
+| frankwuzp/iptv-cn（境内通用 IPv4） | [https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u) | 2021-12-16 23:20:55 |
+| frankwuzp/iptv-cn（中国移动 IPv4） | [https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u](https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u) | 2021-11-26 23:00:52 |
+| Xisohi 上海单播（移动） | [https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/mobile.txt](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/mobile.txt) | 2026-07-27 17:22:28 |
+| Xisohi 上海单播（电信） | [https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/telecom.txt](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/telecom.txt) | 2026-08-17 10:43:27 |
+| Xisohi 上海单播（联通） | [https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/unicom.txt](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/unicom.txt) | 2026-09-28 09:02:12 |
+| Xisohi 江苏单播（移动） | [https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/mobile.txt](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/mobile.txt) | 2026-08-06 14:56:02 |
+| Xisohi 江苏单播（电信） | [https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/telecom.txt](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/telecom.txt) | 2025-05-30 22:19:46 |
+| Xisohi 江苏单播（联通） | [https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/unicom.txt](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/unicom.txt) | 2026-11-25 17:38:09 |
+| zzzzzhy/CHINA-IPTV（单播候选） | [https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u](https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u) · [https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u](https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u) | 2026-12-03 15:40:56 |
+| Guovin/iptv-api | [https://guovin.github.io/iptv-api/result.m3u](https://guovin.github.io/iptv-api/result.m3u) | 2026-10-12 11:26:19 |
+| Guovin/TV | [https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
+| iptv-org 中国 | [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-12-04 08:14:10 |
+| iptv-org 台湾 | [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-12-02 14:04:01 |
+| YanG-1989/m3u | [https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
+| fanmingming/live（IPv6） | [https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u](https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u) | 2025-05-09 20:49:35 |
 
-自动更新会从 Xisohi README 发现上海、江苏单播列表，解析 TVBox TXT 并转为 M3U；其他省份地址不会导入。Tzwcard 仓库提供的是 RTP 组播地址，需匹配的广东电信 IPTV 网络和支持组播的播放器；此类地址不作为通用 HTTP(S) M3U 候选，因此不导入 `IPTV_ALL.m3u`。该仓库的 RTSP JSON 地址同样不导入。frankwuzp 链接虽在原始清单中重复出现，此处合并列出。其他单播源也可能受地区和运营商限制；GitHub 自动验证节点不能代表大陆手机流量。上表有标注更新时间的项目按对应 M3U 文件的最近更新时间记录。
+自动更新会从 Xisohi README 发现上海、江苏单播列表，解析 TVBox TXT 并转为 M3U；其他省份地址不会导入。Tzwcard 仓库提供的是 RTP 组播地址，需匹配的广东电信 IPTV 网络和支持组播的播放器；此类地址不作为通用 HTTP(S) M3U 候选，因此不导入 `IPTV_ALL.m3u`。该仓库的 RTSP JSON 地址同样不导入。其他单播源也可能受地区和运营商限制；GitHub 自动验证节点不能代表大陆手机流量。表格的更新时间按每个上游文件的最近一次 GitHub 提交时间计算，统一显示为北京时间。

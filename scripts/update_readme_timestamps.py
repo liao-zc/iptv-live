@@ -22,6 +22,109 @@ BEIJING = timezone(timedelta(hours=8), name="北京时间")
 TIME_FORMAT = "%Y-%m-%d %H:%M:%S"
 UPSTREAMS = [
     {
+        "name": "hujingguang/ChinaIPTV",
+        "kind": "github_commit",
+        "repo": "hujingguang/ChinaIPTV",
+        "path": "cnTV_AutoUpdate.m3u8",
+        "ref": "main",
+        "urls": ["https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8"],
+    },
+    {
+        "name": "vbskycn/iptv（IPv4）",
+        "kind": "github_commit",
+        "repo": "vbskycn/iptv",
+        "path": "tv/iptv4.m3u",
+        "ref": "master",
+        "urls": [
+            "https://live.zbds.top/tv/iptv4.m3u",
+            "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+        ],
+    },
+    {
+        "name": "zwc456baby/iptv_alive",
+        "kind": "github_commit",
+        "repo": "zwc456baby/iptv_alive",
+        "path": "live.m3u",
+        "ref": "master",
+        "urls": ["https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u"],
+    },
+    {
+        "name": "suxuang/myIPTV（IPv4）",
+        "kind": "github_commit",
+        "repo": "suxuang/myIPTV",
+        "path": "ipv4.m3u",
+        "ref": "main",
+        "urls": [
+            "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+            "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+        ],
+    },
+    {
+        "name": "suxuang/myIPTV（移动 IPTV）",
+        "kind": "github_commit",
+        "repo": "suxuang/myIPTV",
+        "path": "移动IPTV.m3u",
+        "ref": "main",
+        "urls": ["https://raw.githubusercontent.com/suxuang/myIPTV/main/%E7%A7%BB%E5%8A%A8IPTV.m3u"],
+    },
+    {
+        "name": "suxuang/myIPTV（APTV 手机专享）",
+        "kind": "github_commit",
+        "repo": "suxuang/myIPTV",
+        "path": "APTV手机专享.m3u",
+        "ref": "main",
+        "urls": ["https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u"],
+    },
+    {
+        "name": "frankwuzp/iptv-cn（境内通用 IPv4）",
+        "kind": "github_commit",
+        "repo": "frankwuzp/iptv-cn",
+        "path": "tv-ipv4-cn.m3u",
+        "ref": "main",
+        "urls": ["https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u"],
+    },
+    {
+        "name": "frankwuzp/iptv-cn（中国移动 IPv4）",
+        "kind": "github_commit",
+        "repo": "frankwuzp/iptv-cn",
+        "path": "tv-ipv4-cmcc.m3u",
+        "ref": "main",
+        "urls": ["https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u"],
+    },
+    *[
+        {
+            "name": f"Xisohi 上海单播（{carrier}）",
+            "kind": "github_commit",
+            "repo": "xisohi/CHINA-IPTV",
+            "path": f"Unicast/shanghai/{carrier_file}.txt",
+            "ref": "main",
+            "urls": [f"https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/{carrier_file}.txt"],
+        }
+        for carrier, carrier_file in (("移动", "mobile"), ("电信", "telecom"), ("联通", "unicom"))
+    ],
+    *[
+        {
+            "name": f"Xisohi 江苏单播（{carrier}）",
+            "kind": "github_commit",
+            "repo": "xisohi/CHINA-IPTV",
+            "path": f"Unicast/jiangsu/{carrier_file}.txt",
+            "ref": "main",
+            "urls": [f"https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/{carrier_file}.txt"],
+        }
+        for carrier, carrier_file in (("移动", "mobile"), ("电信", "telecom"), ("联通", "unicom"))
+    ],
+    {
+        "name": "zzzzzhy/CHINA-IPTV（单播候选）",
+        "kind": "github_commit",
+        "repo": "zzzzzhy/CHINA-IPTV",
+        "path": "unicast.m3u",
+        "ref": "dist",
+        "urls": [
+            "https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u",
+            "https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u",
+        ],
+    },
+    {
         "name": "Guovin/iptv-api",
         "kind": "last_modified",
         "url": "https://guovin.github.io/iptv-api/result.m3u",
@@ -195,6 +298,38 @@ def ensure_upstream_table(readme: str) -> str:
     return readme
 
 
+def render_subscription_table(readme: str) -> str:
+    """Render actual feed URLs and preserve known times before refreshing them."""
+    heading = "\u5176\u4ed6\u76f4\u64ad\u6e90\u8ba2\u9605\u5165\u53e3\uff1a"
+    following_note = "\u81ea\u52a8\u66f4\u65b0\u4f1a\u4ece Xisohi README"
+    start = readme.find(heading)
+    end = readme.find(following_note, start)
+    if start < 0 or end < 0:
+        raise ValueError("README is missing the subscription table boundaries")
+
+    previous_times = {}
+    for line in readme[start:end].splitlines():
+        fields = [field.strip() for field in line.split("|")]
+        if len(fields) == 5 and fields[1]:
+            previous_times[fields[1]] = fields[3]
+
+    rows = [
+        heading,
+        "",
+        "| \u6765\u6e90 | \u8ba2\u9605\u5730\u5740 | \u6587\u4ef6\u66f4\u65b0\u65f6\u95f4\uff08\u5317\u4eac\u65f6\u95f4\uff09 |",
+        "| --- | --- | --- |",
+    ]
+    for source in UPSTREAMS:
+        addresses = source.get("urls") or [source.get("url", "")]
+        links = " · ".join(f"[{address}]({address})" for address in addresses if address)
+        old_time = previous_times.get(source["name"], "")
+        known_time = old_time if re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}", old_time) else "\u9996\u6b21\u540c\u6b65\u4e2d"
+        rows.append(f"| {source['name']} | {links} | {known_time} |")
+
+    table = "\n".join(rows)
+    return readme[:start] + table + "\n\n" + readme[end:]
+
+
 def committed_playlist_time() -> str:
     if not (ROOT / ".git").exists():
         playlist = ROOT / "IPTV_ALL.m3u"
@@ -246,7 +381,7 @@ def playlist_files_changed() -> bool:
 
 
 def refresh_readme(now: datetime | None = None) -> str:
-    readme = ensure_upstream_table(README.read_text(encoding="utf-8"))
+    readme = render_subscription_table(README.read_text(encoding="utf-8"))
     playlists_changed = playlist_files_changed()
     readme = ensure_local_timestamp(readme, playlists_changed)
     for source in UPSTREAMS:

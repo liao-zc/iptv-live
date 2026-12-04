@@ -55,6 +55,41 @@
       ]
     },
     {
+      "name": "vbskycn/iptv",
+      "urls": [
+        "https://live.zbds.top/tv/iptv4.m3u",
+        "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
+      ]
+    },
+    {
+      "name": "zwc456baby/iptv_alive",
+      "urls": [
+        "https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u",
+        "https://cdn.jsdelivr.net/gh/zwc456baby/iptv_alive@master/live.m3u"
+      ]
+    },
+    {
+      "name": "suxuang/myIPTV",
+      "urls": [
+        "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+        "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u"
+      ]
+    },
+    {
+      "name": "suxuang/myIPTV",
+      "urls": [
+        "https://raw.githubusercontent.com/suxuang/myIPTV/main/%E7%A7%BB%E5%8A%A8IPTV.m3u",
+        "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/%E7%A7%BB%E5%8A%A8IPTV.m3u"
+      ]
+    },
+    {
+      "name": "suxuang/myIPTV",
+      "urls": [
+        "https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u",
+        "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u"
+      ]
+    },
+    {
       "name": "frankwuzp/iptv-cn China IPv4",
       "urls": [
         "https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u",
