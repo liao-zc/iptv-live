@@ -60,36 +60,12 @@ UPSTREAMS = [
         ],
     },
     {
-        "name": "suxuang/myIPTV（移动 IPTV）",
-        "kind": "github_commit",
-        "repo": "suxuang/myIPTV",
-        "path": "移动IPTV.m3u",
-        "ref": "main",
-        "urls": ["https://raw.githubusercontent.com/suxuang/myIPTV/main/%E7%A7%BB%E5%8A%A8IPTV.m3u"],
-    },
-    {
         "name": "suxuang/myIPTV（APTV 手机专享）",
         "kind": "github_commit",
         "repo": "suxuang/myIPTV",
         "path": "APTV手机专享.m3u",
         "ref": "main",
         "urls": ["https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u"],
-    },
-    {
-        "name": "frankwuzp/iptv-cn（境内通用 IPv4）",
-        "kind": "github_commit",
-        "repo": "frankwuzp/iptv-cn",
-        "path": "tv-ipv4-cn.m3u",
-        "ref": "main",
-        "urls": ["https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u"],
-    },
-    {
-        "name": "frankwuzp/iptv-cn（中国移动 IPv4）",
-        "kind": "github_commit",
-        "repo": "frankwuzp/iptv-cn",
-        "path": "tv-ipv4-cmcc.m3u",
-        "ref": "main",
-        "urls": ["https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u"],
     },
     *[
         {
@@ -111,7 +87,7 @@ UPSTREAMS = [
             "ref": "main",
             "urls": [f"https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/{carrier_file}.txt"],
         }
-        for carrier, carrier_file in (("移动", "mobile"), ("电信", "telecom"), ("联通", "unicom"))
+        for carrier, carrier_file in (("移动", "mobile"), ("联通", "unicom"))
     ],
     {
         "name": "zzzzzhy/CHINA-IPTV（单播候选）",
@@ -165,15 +141,6 @@ UPSTREAMS = [
         "ref": "main",
         "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
         "schedule": "未找到公开的固定运行计划",
-    },
-    {
-        "name": "fanmingming/live（IPv6）",
-        "kind": "github_commit",
-        "repo": "fanmingming/live",
-        "path": "tv/m3u/ipv6.m3u",
-        "ref": "main",
-        "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-        "schedule": "未找到该 M3U 的固定运行计划",
     },
 ]
 

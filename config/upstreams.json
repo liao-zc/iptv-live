@@ -35,13 +35,6 @@
       ]
     },
     {
-      "name": "fanmingming/live",
-      "urls": [
-        "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
-        "https://live.fanmingming.com/tv/m3u/ipv6.m3u"
-      ]
-    },
-    {
       "name": "zzzzzhy/CHINA-IPTV unicast",
       "urls": [
         "https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u",
@@ -78,29 +71,8 @@
     {
       "name": "suxuang/myIPTV",
       "urls": [
-        "https://raw.githubusercontent.com/suxuang/myIPTV/main/%E7%A7%BB%E5%8A%A8IPTV.m3u",
-        "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/%E7%A7%BB%E5%8A%A8IPTV.m3u"
-      ]
-    },
-    {
-      "name": "suxuang/myIPTV",
-      "urls": [
         "https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u",
         "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u"
-      ]
-    },
-    {
-      "name": "frankwuzp/iptv-cn China IPv4",
-      "urls": [
-        "https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cn.m3u",
-        "https://cdn.jsdelivr.net/gh/frankwuzp/iptv-cn@latest/tv-ipv4-cn.m3u"
-      ]
-    },
-    {
-      "name": "frankwuzp/iptv-cn CMCC",
-      "urls": [
-        "https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u",
-        "https://cdn.jsdelivr.net/gh/frankwuzp/iptv-cn@latest/tv-ipv4-cmcc.m3u"
       ]
     }
   ],

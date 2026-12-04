@@ -62,7 +62,14 @@ def sync() -> int:
     )
     # Only keep one candidate per channel in each of the two requested regions.
     paths = sorted(
-        (path for path in all_paths if path.split("/")[2].casefold() in ALLOWED_REGIONS),
+        (
+            path for path in all_paths
+            if path.split("/")[2].casefold() in ALLOWED_REGIONS
+            and not (
+                path.split("/")[2].casefold() == "jiangsu"
+                and Path(path).stem.casefold() == "telecom"
+            )
+        ),
         key=lambda path: (
             path.split("/")[2].casefold(),
             CARRIER_PRIORITY.get(Path(path).stem.casefold(), 99),

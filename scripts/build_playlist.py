@@ -32,6 +32,11 @@ USER_AGENT = "Mozilla/5.0 APTV-Live-Aggregator/2.0"
 MAX_DOWNLOAD = 512 * 1024
 DNS_TIMEOUT = 3
 _dns_cache: dict[tuple[str, int], list | None] = {}
+RETIRED_UPSTREAM_SOURCES = {
+    "fanmingming/live",
+    "frankwuzp/iptv-cn China IPv4",
+    "frankwuzp/iptv-cn CMCC",
+}
 
 
 @dataclasses.dataclass
@@ -304,6 +309,13 @@ def collect_candidates(config: dict) -> list[Candidate]:
         futures = [pool.submit(fetch_feed, feed, timeout) for feed in config["feeds"]]
         for future in concurrent.futures.as_completed(futures):
             items.extend(future.result())
+    current_upstream_urls = {item.url for item in items}
+    previous_report = load_json(ROOT / "reports" / "latest.json", {})
+    retired_report_urls = {
+        item.get("url")
+        for item in previous_report.get("channels", [])
+        if item.get("source") in RETIRED_UPSTREAM_SOURCES and item.get("url")
+    }
     local_sources = [
         (
             path,
@@ -327,8 +339,17 @@ def collect_candidates(config: dict) -> list[Candidate]:
     for path, source in local_sources:
         if path.exists():
             parsed = parse_m3u(path.read_text(encoding="utf-8-sig", errors="replace"), source)
-            if source == "previous output" and excluded_xisohi:
-                parsed = [item for item in parsed if item.url not in excluded_xisohi]
+            if source == "previous output":
+                parsed = [
+                    item for item in parsed
+                    if item.url not in excluded_xisohi
+                    and item.url not in retired_report_urls
+                    and item.source not in RETIRED_UPSTREAM_SOURCES
+                    and not (
+                        item.source == "suxuang/myIPTV"
+                        and item.url not in current_upstream_urls
+                    )
+                ]
             items.extend(parsed)
     items.extend(issue_candidates(timeout))
     assign_keys(items)
@@ -359,8 +380,6 @@ def collect_candidates(config: dict) -> list[Candidate]:
         "zwc456baby/iptv_alive": 77,
         "suxuang/myIPTV": 76,
         "iptv-org China": 75,
-        "frankwuzp/iptv-cn China IPv4": 70,
-        "frankwuzp/iptv-cn CMCC": 69,
         "legacy snapshot": 40,
         "previous output": 20,
     }
@@ -439,8 +458,6 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         "zwc456baby/iptv_alive": 77,
         "suxuang/myIPTV": 76,
         "iptv-org China": 75,
-        "frankwuzp/iptv-cn China IPv4": 70,
-        "frankwuzp/iptv-cn CMCC": 69,
         "previous output": 20,
         "legacy snapshot": 10,
     }
@@ -680,7 +697,9 @@ def report_for(items: list[Candidate], candidates: int, node: str, disabled: lis
     }
 
 
-def merge_fresh_probe_reports(selected: list[Candidate]) -> list[Candidate]:
+def merge_fresh_probe_reports(
+    selected: list[Candidate], current_suxuang_urls: set[str] | None = None
+) -> list[Candidate]:
     by_key = {x.key: x for x in selected}
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
     probe_paths = (ROOT / "reports" / "probes").glob("*.json") if (ROOT / "reports" / "probes").exists() else []
@@ -696,6 +715,14 @@ def merge_fresh_probe_reports(selected: list[Candidate]) -> list[Candidate]:
             try:
                 item = Candidate(**{k: v for k, v in raw.items() if k in Candidate.__dataclass_fields__})
             except TypeError:
+                continue
+            if item.source in RETIRED_UPSTREAM_SOURCES:
+                continue
+            if (
+                item.source == "suxuang/myIPTV"
+                and current_suxuang_urls is not None
+                and item.url not in current_suxuang_urls
+            ):
                 continue
             if item.key and item.video_ok and (item.key not in by_key or item.score > by_key[item.key].score):
                 by_key[item.key] = item
@@ -728,7 +755,10 @@ def main() -> int:
         atomic_json(ROOT / args.probe_only, report)
         print(f"probe-only channels={len(selected)}")
         return 0
-    selected = unique_playback_urls(merge_fresh_probe_reports(selected))
+    current_suxuang_urls = {
+        item.url for item in candidates if item.source == "suxuang/myIPTV"
+    }
+    selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
     selected_identities = {(x.key, x.url.split("|", 1)[0]) for x in selected}
     selected_keys = {x.key for x in selected}
     disabled_channels = []
