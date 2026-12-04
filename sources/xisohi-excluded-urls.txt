@@ -4,7 +4,6 @@ http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000664
 http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000665/1.m3u8
 http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000666/1.m3u8
 http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000667/1.m3u8
-http://10.13.32.101:8006/nmgd_hls/04710001000000050000000000000776/1.m3u8
 http://10.255.126.201:8112/AHBKLIVE/00000001000000050000000000000583
 http://10.255.126.201:8112/AHBKLIVE/00000001000000050000000000000587
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000039
@@ -171,6 +170,11 @@ http://10.255.128.136/PLTV/88888888/224/3221226206/10000100000000060000000000787
 http://10.255.128.136/PLTV/88888888/224/3221226245/10000100000000060000000000801384_0.smil/index.m3u8?fmt=ts2hls
 http://10.255.128.136/PLTV/88888888/224/3221226261/10000100000000060000000000801427_0.smil/index.m3u8?fmt=ts2hls
 http://10.255.128.136/PLTV/88888888/224/3221226271/10000100000000060000000000801385_0.smil/index.m3u8?fmt=ts2hls
+http://10.255.129.26:6060/ZTE_EPG16/2/9360?virtualDomain=ZTE_EPG16.live_hls.zte.com
+http://10.255.129.26:6060/ZTE_EPG16/2/9361?virtualDomain=ZTE_EPG16.live_hls.zte.com
+http://10.255.129.26:6060/ZTE_EPG16/2/9362?virtualDomain=ZTE_EPG16.live_hls.zte.com
+http://10.255.129.26:6060/ZTE_EPG16/2/9363?virtualDomain=ZTE_EPG16.live_hls.zte.com
+http://10.255.129.26:6060/ZTE_EPG16/2/9364?virtualDomain=ZTE_EPG16.live_hls.zte.com
 http://111.56.121.176/000000001000/5000000007000010001/1.m3u8?fmt=ts2hls
 http://111.56.121.176/050000001888/5000000188800000164/1.m3u8?fmt=ts2hls
 http://111.56.121.176/050000001888/5000000188800000166/1.m3u8?fmt=ts2hls
@@ -557,8 +561,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225837/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225846/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225850/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226010/index.m3u8
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226011/index.m3u8
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226226/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226228/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226242/index.m3u8
@@ -614,6 +616,11 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227736/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227739/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227742/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227748/index.m3u8
+http://hwottcdn1.ln.chinamobile.com/PLTV/88888888/224/3221227671/index.m3u8
+http://hwottcdn1.ln.chinamobile.com/PLTV/88888888/224/3221227674/index.m3u8
+http://hwottcdn1.ln.chinamobile.com/PLTV/88888888/224/3221227741/index.m3u8
+http://hwottcdn1.ln.chinamobile.com/PLTV/88888888/224/3221227744/index.m3u8
+http://hwottcdn1.ln.chinamobile.com/PLTV/88888888/224/3221227769/index.m3u8
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225712/01.m3u8
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225716/01.m3u8
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225765/01.m3u8
