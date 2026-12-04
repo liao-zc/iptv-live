@@ -299,13 +299,14 @@ def ensure_upstream_table(readme: str) -> str:
 
 
 def render_subscription_table(readme: str) -> str:
-    """Render actual feed URLs and preserve known times before refreshing them."""
+    """Render compact links and preserve known times before refreshing them."""
     heading = "\u5176\u4ed6\u76f4\u64ad\u6e90\u8ba2\u9605\u5165\u53e3\uff1a"
-    following_note = "\u81ea\u52a8\u66f4\u65b0\u4f1a\u4ece Xisohi README"
     start = readme.find(heading)
-    end = readme.find(following_note, start)
-    if start < 0 or end < 0:
-        raise ValueError("README is missing the subscription table boundaries")
+    if start < 0:
+        raise ValueError("README is missing the subscription table heading")
+    end = readme.find("\n## ", start + len(heading))
+    if end < 0:
+        end = len(readme)
 
     previous_times = {}
     for line in readme[start:end].splitlines():
@@ -321,13 +322,18 @@ def render_subscription_table(readme: str) -> str:
     ]
     for source in UPSTREAMS:
         addresses = source.get("urls") or [source.get("url", "")]
-        links = " · ".join(f"[{address}]({address})" for address in addresses if address)
+        links = " · ".join(
+            f"[{('备用' if index else 'TXT' if address.lower().split('?', 1)[0].endswith('.txt') else 'M3U')}]({address})"
+            for index, address in enumerate(addresses)
+            if address
+        )
         old_time = previous_times.get(source["name"], "")
         known_time = old_time if re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}", old_time) else "\u9996\u6b21\u540c\u6b65\u4e2d"
         rows.append(f"| {source['name']} | {links} | {known_time} |")
 
     table = "\n".join(rows)
-    return readme[:start] + table + "\n\n" + readme[end:]
+    tail = readme[end:].lstrip("\n")
+    return readme[:start] + table + ("\n\n" + tail if tail else "\n")
 
 
 def committed_playlist_time() -> str:
