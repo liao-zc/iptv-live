@@ -265,7 +265,7 @@ http://cdn.adultiptv.net/asian.m3u8
 # APTV-DISABLED channel="Asian" source="legacy snapshot" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="Asian" tvg-name="Asian" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Asian
 #DISABLED-URL:http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
-# APTV-DISABLED channel="Asian" source="legacy snapshot" reason="probe failed"
+# APTV-DISABLED channel="Asian" source="legacy snapshot" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="Asian" tvg-name="Asian" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Asian
 #DISABLED-URL:http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 # APTV-DISABLED channel="Asian2021" source="legacy snapshot" reason="probe failed"
