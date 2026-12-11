@@ -180,6 +180,9 @@ Invoke-Native $Python @('-m', 'unittest', 'discover', '-s', 'scripts', '-p', 'te
 Write-Step 'Syncing Guovin candidates'
 Invoke-Native $Python @('scripts/sync_guovin.py')
 
+Write-Step 'Syncing channel logos'
+Invoke-Native $Python @('scripts/sync_channel_logos.py')
+
   Write-Step 'Syncing community unicast candidates'
   Invoke-Native $Python @('scripts/sync_community_sources.py')
 
@@ -213,7 +216,8 @@ $outputs = @(
     'data/history.json',
     'reports/latest.json',
     'reports/upstream-merge.json',
-    'sources/guovin-iptv-api.m3u'
+    'sources/guovin-iptv-api.m3u',
+    'sources/fanmingming-channel-logos.json'
 )
 $existing = @($outputs | Where-Object { Test-Path (Join-Path $RepoRoot $_) })
 Invoke-Native 'git' (@('add', '--') + $existing)

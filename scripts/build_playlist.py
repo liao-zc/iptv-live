@@ -216,6 +216,17 @@ def assign_keys(items: list[Candidate]) -> None:
             item.name = canonical
 
 
+def apply_channel_logos(items: list[Candidate]) -> None:
+    """Prefer the synchronized fanmingming icon for every known channel."""
+    logos = load_json(ROOT / "sources" / "fanmingming-channel-logos.json", {})
+    if not isinstance(logos, dict):
+        return
+    for item in items:
+        logo = logos.get(item.key)
+        if isinstance(logo, str) and logo.startswith("https://"):
+            item.logo = logo
+
+
 def is_local_channel(item: Candidate) -> bool:
     """Exclude municipal and regional subchannels from the public playlist."""
     name = folded(item.name)
@@ -353,6 +364,7 @@ def collect_candidates(config: dict) -> list[Candidate]:
             items.extend(parsed)
     items.extend(issue_candidates(timeout))
     assign_keys(items)
+    apply_channel_logos(items)
     before_local_filter = len(items)
     items = [item for item in items if not is_local_channel(item)]
     removed_local = before_local_filter - len(items)

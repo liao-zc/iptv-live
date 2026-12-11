@@ -92,13 +92,14 @@ jobs:
 
       - name: Validate aggregator source
         run: |
-          "$PY" -m py_compile scripts/build_playlist.py scripts/stream_checks.py scripts/sync_guovin.py scripts/sync_community_sources.py scripts/playlist_output.py scripts/update_readme_timestamps.py scripts/publish_api.py
+          "$PY" -m py_compile scripts/build_playlist.py scripts/stream_checks.py scripts/sync_guovin.py scripts/sync_community_sources.py scripts/sync_channel_logos.py scripts/playlist_output.py scripts/update_readme_timestamps.py scripts/publish_api.py
           "$PY" -m unittest discover -s scripts -p 'test_*.py'
 
       - name: Sync upstream candidate lists
         run: |
           "$PY" scripts/sync_guovin.py
           "$PY" scripts/sync_community_sources.py
+          "$PY" scripts/sync_channel_logos.py
 
       - name: Discover, probe and rank streams
         env:
