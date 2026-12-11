@@ -1,9 +1,4 @@
 http://10.10.246.7:8112/AHBKLIVE/00000001000000050000000000000633
-http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000663
-http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000664
-http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000665/1.m3u8
-http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000666/1.m3u8
-http://10.13.32.101:8006/nmgd_hls/00000001000000050000000000000667/1.m3u8
 http://10.255.126.201:8112/AHBKLIVE/00000001000000050000000000000583
 http://10.255.126.201:8112/AHBKLIVE/00000001000000050000000000000587
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000039
@@ -161,7 +156,6 @@ http://10.255.127.35:6060/gitv_live/G_ZHEJIANG-4K/index.m3u8?Playtype=1&gMac=00&
 http://10.255.127.35:6060/gitv_live/SXWS/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 http://10.255.128.136/PLTV/88888888/224/3221225751/10000100000000060000000000000288_0.smil/index.m3u8?fmt=ts2hls
 http://10.255.128.136/PLTV/88888888/224/3221225752/10000100000000060000000000000289_0.smil/index.m3u8?fmt=ts2hls
-http://10.255.128.136/PLTV/88888888/224/3221225754/10000100000000060000000000000291_0.smil/index.m3u8?fmt=ts2hls
 http://10.255.128.136/PLTV/88888888/224/3221225755/10000100000000060000000000000292_0.smil/index.m3u8?fmt=ts2hls
 http://10.255.128.136/PLTV/88888888/224/3221225758/10000100000000060000000000000295_0.smil/index.m3u8?fmt=ts2hls
 http://10.255.128.136/PLTV/88888888/224/3221225798/10000100000000060000000000000424_0.smil/index.m3u8?fmt=ts2hls
@@ -554,7 +548,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226226/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226228/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226242/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226243/index.m3u8
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226347/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226348/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226364/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226380/index.m3u8
@@ -594,9 +587,7 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236436/1/index.m3u8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236940/1.m3u8?fmt=ts2hls
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226950/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227638/index.m3u8
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227641/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227644/index.m3u8
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227647/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227711/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227715/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227730/index.m3u8
@@ -733,7 +724,6 @@ http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078715ba68/index.m
 http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227642/index.m3u8?servicetype=1
 http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227654/index.m3u8?servicetype=1
 https://0472.org/hls/cgtnd.m3u8
-https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 https://cdn9.163189.xyz/smt3.1.1.php?id=hkphoenix_twn

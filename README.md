@@ -3,13 +3,13 @@
 主订阅：`https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u`
 备用订阅：`https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u`
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-11 16:19:06**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-11 18:04:19**。
 
 ## 其他直播源订阅入口：
 
 | 来源 | 订阅地址 | 文件更新时间（北京时间） |
 | --- | --- | --- |
-| hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2026-12-11 16:07:59 |
+| hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2026-12-11 18:02:49 |
 | vbskycn/iptv（IPv4） | [M3U](https://live.zbds.top/tv/iptv4.m3u) · [备用](https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u) | 2026-12-11 12:14:56 |
 | zwc456baby/iptv_alive | [M3U](https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u) | 2026-12-11 04:41:44 |
 | suxuang/myIPTV（IPv4） | [M3U](https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u) · [备用](https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u) | 2026-12-10 09:16:25 |
