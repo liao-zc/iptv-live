@@ -349,9 +349,9 @@ http://cdn.adultiptv.net/bigdick.m3u8
 # APTV-DISABLED channel="Big_SlutNasty" source="legacy snapshot" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="Big_SlutNasty" tvg-name="Big_SlutNasty" tvg-logo="https://img.strpst.com/thumbs/1724137860/154314790_webp" group-title="成人频道",Big_SlutNasty
 #DISABLED-URL:https://edge-hls.doppiocdn.com/hls/154314790/master/154314790.m3u8
-# APTV-DISABLED channel="Big Tits" source="legacy snapshot" reason="probe failed"
-#DISABLED-EXTINF:-1 tvg-id="Big Tits" tvg-name="Big Tits" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Big Tits
-#DISABLED-URL:http://cdn.adultiptv.net/bigtits.m3u8
+# APTV-SOURCE name="legacy snapshot"
+#EXTINF:-1 tvg-id="Big Tits" tvg-name="Big Tits" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Big Tits
+http://cdn.adultiptv.net/bigtits.m3u8
 # APTV-DISABLED channel="BimBimMup" source="legacy snapshot" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="BimBimMup" tvg-name="BimBimMup" tvg-logo="https://img.strpst.com/thumbs/1724137698/140079810_webp" group-title="成人频道",BimBimMup
 #DISABLED-URL:https://edge-hls.doppiocdn.com/hls/140079810/master/140079810.m3u8
@@ -1642,9 +1642,9 @@ http://cdn.adultiptv.net/milf.m3u8
 # APTV-DISABLED channel="_Pollie_" source="legacy snapshot" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="_Pollie_" tvg-name="_Pollie_" tvg-logo="https://img.strpst.com/thumbs/1724137784/137468395_webp" group-title="成人频道",_Pollie_
 #DISABLED-URL:https://edge-hls.doppiocdn.com/hls/137468395/master/137468395.m3u8
-# APTV-DISABLED channel="Pornstar" source="legacy snapshot" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="Pornstar" tvg-name="Pornstar" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Pornstar
-#DISABLED-URL:http://cdn.adultiptv.net/pornstar.m3u8
+# APTV-SOURCE name="legacy snapshot"
+#EXTINF:-1 tvg-id="Pornstar" tvg-name="Pornstar" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",Pornstar
+http://cdn.adultiptv.net/pornstar.m3u8
 # APTV-SOURCE name="legacy snapshot"
 #EXTINF:-1 tvg-id="POV" tvg-name="POV" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="成人频道",POV
 http://cdn.adultiptv.net/pov.m3u8

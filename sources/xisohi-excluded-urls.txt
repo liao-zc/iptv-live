@@ -733,6 +733,7 @@ http://ztecdn.hb.chinamobile.com:6060/170000001115/UmaiCHAN638078715ba68/index.m
 http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227642/index.m3u8?servicetype=1
 http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227654/index.m3u8?servicetype=1
 https://0472.org/hls/cgtnd.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 https://cdn9.163189.xyz/smt3.1.1.php?id=hkphoenix_twn
