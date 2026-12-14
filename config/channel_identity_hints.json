@@ -1,0 +1,16 @@
+{
+  "channel_url_hints": {
+    "湖南卫视": ["hnws", "hunan"],
+    "浙江卫视": ["zjws", "zhejiang"],
+    "东方卫视": ["dfws", "dragon"],
+    "江苏卫视": ["jsws", "jiangsu"],
+    "北京卫视": ["bjws", "brtv"],
+    "广东卫视": ["gdws", "guangdong"],
+    "安徽卫视": ["ahws", "anhui"],
+    "凤凰卫视": ["phoenix", "fenghuang"],
+    "上海纪实": ["shjishi"],
+    "上海新闻综合": ["shxwzh"],
+    "上海第一财经": ["dycj", "diyicaijing"],
+    "CGTN": ["cgtn"]
+  }
+}

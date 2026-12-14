@@ -7,6 +7,7 @@ import argparse
 import concurrent.futures
 import dataclasses
 import datetime as dt
+import functools
 import hashlib
 import ipaddress
 import json
@@ -47,6 +48,8 @@ class Candidate:
     group: str = "其他频道"
     tvg_id: str = ""
     logo: str = ""
+    supporting_sources: list[str] = dataclasses.field(default_factory=list)
+    identity_reason: str = ""
     key: str = ""
     latency_ms: int = 0
     speed_kbps: int = 0
@@ -75,6 +78,13 @@ def load_json(path: Path, default):
         return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return default
+
+
+@functools.lru_cache(maxsize=1)
+def channel_identity_settings() -> tuple[dict, dict]:
+    hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
+    aliases = load_json(ROOT / "config" / "aliases.json", {})
+    return hints, aliases
 
 
 def atomic_json(path: Path, value) -> None:
@@ -147,14 +157,19 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
     result: list[Candidate] = []
     pending = None
     entry_source = source
+    entry_supporting_sources: list[str] = []
     for raw in text.replace("\r", "").split("\n"):
         line = raw.strip()
         if line.upper().startswith("# APTV-SOURCE "):
             match = re.search(r'\bname="([^"]*)"', line)
             entry_source = match.group(1) if match else source
+            support_match = re.search(r'\bidentity-sources="([^"]*)"', line)
+            entry_supporting_sources = [x.strip() for x in support_match.group(1).split(",") if x.strip()] if support_match else [entry_source]
         elif line.upper().startswith("# APTV-DISABLED "):
             match = re.search(r'\bsource="([^"]*)"', line)
             entry_source = match.group(1) if match else source
+            support_match = re.search(r'\bidentity-sources="([^"]*)"', line)
+            entry_supporting_sources = [x.strip() for x in support_match.group(1).split(",") if x.strip()] if support_match else [entry_source]
         elif line.upper().startswith("#DISABLED-EXTINF:"):
             line = "#EXTINF:" + line.split(":", 1)[1]
             attrs = dict(ATTR_RE.findall(line))
@@ -172,20 +187,24 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
                 result.append(Candidate(
                     name=name.strip(), url=disabled_url, source=entry_source,
                     group=attrs.get("group-title") or "其他频道",
-                    tvg_id=attrs.get("tvg-id", ""), logo=attrs.get("tvg-logo", "")
+                    tvg_id=attrs.get("tvg-id", ""), logo=attrs.get("tvg-logo", ""),
+                    supporting_sources=list(entry_supporting_sources),
                 ))
             pending = None
             entry_source = source
+            entry_supporting_sources = []
         elif pending and re.match(r"^https?://", line, re.I):
             attrs, display = pending
             name = attrs.get("tvg-name") or display or attrs.get("tvg-id") or "Unknown"
             result.append(Candidate(
                 name=name.strip(), url=line, source=entry_source,
                 group=attrs.get("group-title") or "其他频道",
-                tvg_id=attrs.get("tvg-id", ""), logo=attrs.get("tvg-logo", "")
+                tvg_id=attrs.get("tvg-id", ""), logo=attrs.get("tvg-logo", ""),
+                supporting_sources=list(entry_supporting_sources),
             ))
             pending = None
             entry_source = source
+            entry_supporting_sources = []
     return result
 
 
@@ -268,6 +287,80 @@ def candidate_marker(item: Candidate) -> tuple[str, str]:
     return folded(item.name or item.key), endpoint
 
 
+def identity_url_check(item: Candidate) -> tuple[bool, str]:
+    """Reject explicit label/URL conflicts and recognize URL identity hints."""
+    raw_url = urllib.parse.unquote(item.url.split("|", 1)[0]).upper()
+    key = item.key or folded(item.name)
+
+    expected_cctv = re.match(r"^CCTV[- ]?(\d{1,2})(\+)?", item.name.strip(), re.I)
+    cctv_tokens = list(re.finditer(
+        r"CCTV[-_ ]?(\d{1,2})(PLUS|\+|P)?(?=HD|SD|UHD|FHD|4K|[^A-Z0-9]|$)",
+        raw_url,
+        re.I,
+    ))
+    if expected_cctv and cctv_tokens:
+        expected_number = int(expected_cctv.group(1))
+        expected_plus = bool(expected_cctv.group(2))
+        for match in cctv_tokens:
+            actual_number = int(match.group(1))
+            actual_plus = bool(match.group(2))
+            if (actual_number, actual_plus) != (expected_number, expected_plus):
+                expected_name = f"CCTV-{expected_number}{'+' if expected_plus else ''}"
+                actual_name = f"CCTV-{actual_number}{'+' if actual_plus else ''}"
+                return False, f"URL explicitly identifies {actual_name}, label says {expected_name}"
+        return True, "URL contains matching CCTV channel token"
+
+    identity_config, aliases = channel_identity_settings()
+    hint_map = identity_config.get("channel_url_hints", {}) if isinstance(identity_config, dict) else {}
+    url_key = folded(raw_url)
+    matching_channels = set()
+    for channel, hints in hint_map.items():
+        channel_key = folded(channel)
+        if any(folded(hint) and folded(hint) in url_key for hint in hints):
+            matching_channels.add(channel_key)
+    if matching_channels:
+        if key in matching_channels:
+            return True, "URL contains matching channel-specific token"
+        if len(matching_channels) == 1:
+            other = next(iter(matching_channels))
+            return False, f"URL contains a channel token for {other}, not {item.name}"
+
+    terms = [folded(item.name)]
+    for canonical, values in aliases.items():
+        if folded(canonical) == key:
+            terms.extend(folded(value) for value in values)
+    for term in terms:
+        if len(term) >= 5 and not term.isdigit() and term in url_key:
+            return True, "URL contains a channel name or alias"
+    return False, "URL does not expose a recognizable channel identity"
+
+
+def identity_validation_reason(item: Candidate, endpoint_claims: dict[str, set[str]]) -> str:
+    endpoint = candidate_marker(item)[1]
+    claimed_keys = endpoint_claims.get(endpoint, set())
+    if len(claimed_keys) > 1:
+        labels = ", ".join(sorted(claimed_keys))
+        return f"same endpoint is listed for conflicting channel identities ({labels})"
+
+    identity_matches, identity_message = identity_url_check(item)
+    if identity_matches:
+        return ""
+    if identity_message.startswith("URL explicitly identifies") or identity_message.startswith("URL contains a channel token"):
+        return identity_message
+
+    # A manually maintained source registry is treated as an explicit local
+    # identity decision. Aggregated snapshots alone do not count as corroboration.
+    if item.source == "own registry":
+        return ""
+    corroborating_sources = {
+        source for source in item.supporting_sources
+        if source not in {"previous output", "legacy snapshot", "own registry"}
+    }
+    if len(corroborating_sources) >= 2:
+        return ""
+    return "channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
+
+
 def fetch_feed(feed: dict, timeout: int) -> list[Candidate]:
     items: list[Candidate] = []
     for url in feed.get("urls", []):
@@ -276,6 +369,8 @@ def fetch_feed(feed: dict, timeout: int) -> list[Candidate]:
                 text = download_text(url, timeout)
                 parsed = parse_m3u(text, feed["name"])
                 if parsed:
+                    for item in parsed:
+                        item.supporting_sources = [feed["name"]]
                     print(f"source={feed['name']} entries={len(parsed)} url={url}")
                     items.extend(parsed)
                     break
@@ -309,7 +404,10 @@ def issue_candidates(timeout: int) -> list[Candidate]:
         match_url = re.search(r"https?://[^\s<>]+", body)
         match_name = re.search(r"###\s*(?:Channel name|频道名称)\s*\n+\s*([^\n]+)", body, re.I)
         if match_url and match_name:
-            result.append(Candidate(match_name.group(1).strip(), match_url.group(0).rstrip(".,)"), "GitHub Issue"))
+            result.append(Candidate(
+                match_name.group(1).strip(), match_url.group(0).rstrip(".,)"), "GitHub Issue",
+                supporting_sources=["GitHub Issue"],
+            ))
     return result
 
 
@@ -381,6 +479,7 @@ def collect_candidates(config: dict) -> list[Candidate]:
     if blocked_urls:
         print(f"regional_blocked_urls={len(blocked_urls)} expires_at={regional.get('expires_at')}")
     unique: dict[tuple[str, str], Candidate] = {}
+    unique_sources: dict[tuple[str, str], set[str]] = {}
     priority = {
         "own registry": 100,
         "Xisohi/CHINA-IPTV": 95,
@@ -401,8 +500,27 @@ def collect_candidates(config: dict) -> list[Candidate]:
         marker = candidate_marker(item)
         if item.url.split("|", 1)[0] in blocked_urls:
             continue
-        if marker not in unique or priority.get(item.source, 50) > priority.get(unique[marker].source, 50):
+        sources = set(item.supporting_sources or [item.source])
+        if marker not in unique:
             unique[marker] = item
+            unique_sources[marker] = sources
+        else:
+            unique_sources[marker].update(sources)
+            if priority.get(item.source, 50) > priority.get(unique[marker].source, 50):
+                unique[marker] = item
+            unique[marker].supporting_sources = sorted(unique_sources[marker])
+
+    endpoint_claims: dict[str, set[str]] = {}
+    for item in unique.values():
+        endpoint = candidate_marker(item)[1]
+        endpoint_claims.setdefault(endpoint, set()).add(item.key)
+    rejected_identity = 0
+    for item in unique.values():
+        item.supporting_sources = sorted(unique_sources[candidate_marker(item)])
+        item.identity_reason = identity_validation_reason(item, endpoint_claims)
+        rejected_identity += bool(item.identity_reason)
+    if rejected_identity:
+        print(f"identity_rejected_candidates={rejected_identity}")
     print(f"candidates={len(unique)}")
     return list(unique.values())
 
@@ -473,7 +591,8 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         "previous output": 20,
         "legacy snapshot": 10,
     }
-    for item in items:
+    identity_verified = [item for item in items if not item.identity_reason]
+    for item in identity_verified:
         groups.setdefault(item.key, []).append(item)
     capped = []
     limit = int(config["max_candidates_per_channel"])
@@ -519,20 +638,6 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             -x.speed_kbps, x.latency_ms, -source_priority.get(x.source, 1), x.url,
         ))
 
-    # Overseas probes routinely reject operator streams that only work on
-    # mainland networks. Keep Xisohi's Shanghai/Jiangsu candidates available
-    # for national, satellite and Hong Kong/Macau/Taiwan channels. Other
-    # repositories still need to pass the normal probe before being enabled.
-    regional_groups = {
-        "\u592e\u89c6\u9891\u9053", "\u536b\u89c6\u9891\u9053", "\u6e2f\u6fb3\u53f0\u9891\u9053",
-    }
-    snapshot_order: dict[str, int] = {}
-    snapshot = ROOT / "sources" / "xisohi-unicast.m3u"
-    if snapshot.exists():
-        snapshot_items = parse_m3u(
-            snapshot.read_text(encoding="utf-8-sig", errors="replace"), "Xisohi/CHINA-IPTV"
-        )
-        snapshot_order = {item.url: index for index, item in enumerate(snapshot_items)}
     selected_by_key: dict[str, list[Candidate]] = {}
     for item in selected:
         selected_by_key.setdefault(item.key, []).append(item)
@@ -560,28 +665,6 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             used_sources.add(candidate.source)
             if len(chosen) >= 2:
                 break
-    fallback_by_key: dict[str, list[Candidate]] = {}
-    for item in items:
-        item.group = canonical_group(item)
-        if item.source == "Xisohi/CHINA-IPTV" and item.group in regional_groups:
-            fallback_by_key.setdefault(item.key, []).append(item)
-    for key, values in fallback_by_key.items():
-        chosen = selected_by_key.setdefault(key, [])
-        existing_urls = {item.url.split("|", 1)[0] for item in chosen}
-        values.sort(key=lambda item: (
-            0 if item.source == "Xisohi/CHINA-IPTV" else 1,
-            snapshot_order.get(item.url, 1_000_000),
-            -source_priority.get(item.source, 1),
-            item.url,
-        ))
-        for item in values:
-            if len(chosen) >= 2:
-                break
-            url = item.url.split("|", 1)[0]
-            if url in existing_urls:
-                continue
-            chosen.append(item)
-            existing_urls.add(url)
     selected = [item for values in selected_by_key.values() for item in values]
     selected.sort(key=lambda x: (x.group, x.name))
     return selected, probed
@@ -771,6 +854,14 @@ def main() -> int:
         item.url for item in candidates if item.source == "suxuang/myIPTV"
     }
     selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
+    identity_verified_urls = {
+        (item.key, item.url.split("|", 1)[0])
+        for item in candidates if not item.identity_reason
+    }
+    selected = [
+        item for item in selected
+        if (item.key, item.url.split("|", 1)[0]) in identity_verified_urls
+    ]
     selected_identities = {(x.key, x.url.split("|", 1)[0]) for x in selected}
     selected_keys = {x.key for x in selected}
     disabled_channels = []
@@ -786,7 +877,9 @@ def main() -> int:
     for item in candidates:
         if not item.key or (item.key, item.url.split("|", 1)[0]) in selected_identities:
             continue
-        if item.url not in probe_status:
+        if item.identity_reason:
+            item.reason = f"identity check: {item.identity_reason}"
+        elif item.url not in probe_status:
             item.reason = "not probed (candidate limit)"
         elif not probe_status[item.url]:
             item.reason = "probe failed"

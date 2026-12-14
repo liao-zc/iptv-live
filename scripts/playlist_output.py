@@ -28,14 +28,16 @@ def write_one(target, items, disabled, sort_key):
         info += f' group-title="{attr(item.group)}",{item.name}'
         if is_disabled:
             reason = item.reason or "not selected"
+            supporting_sources = ",".join(item.supporting_sources)
             lines.extend([
-                f'# APTV-DISABLED channel="{attr(item.name)}" source="{attr(item.source)}" reason="{attr(reason)}"',
+                f'# APTV-DISABLED channel="{attr(item.name)}" source="{attr(item.source)}" identity-sources="{attr(supporting_sources)}" reason="{attr(reason)}"',
                 info,
                 f'#DISABLED-URL:{item.url}',
             ])
         else:
+            supporting_sources = ",".join(item.supporting_sources)
             lines.extend([
-                f'# APTV-SOURCE name="{attr(item.source)}"',
+                f'# APTV-SOURCE name="{attr(item.source)}" identity-sources="{attr(supporting_sources)}"',
                 info,
                 item.url,
             ])
