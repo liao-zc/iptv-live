@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from build_playlist import Candidate, ROOT, assign_keys, download_text, resolve_channel_logos
+from build_playlist import Candidate, ROOT, assign_keys, channel_logo_key, download_text, resolve_channel_logos
 
 
 CATALOG_URL = "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/demo.m3u"
@@ -63,9 +63,8 @@ def refresh_playlist(path: Path, logos: dict[str, str]) -> int:
     # Reuse the build's channel-level fallback policy for channels absent from
     # fanmingming, while applying upstream logos as the preferred mapping.
     resolved = resolve_channel_logos(items)
-    resolved.update({key: value for key, value in logos.items() if isinstance(value, str) and value.startswith("https://")})
     for index, item in records:
-        logo = resolved.get(item.key)
+        logo = resolved.get(channel_logo_key(item))
         if not logo:
             continue
         attrs = dict(ATTR_RE.findall(lines[index]))

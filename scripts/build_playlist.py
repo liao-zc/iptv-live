@@ -251,25 +251,52 @@ LOGO_SOURCE_PRIORITY = {
 }
 
 
+def channel_logo_key(item: Candidate) -> str:
+    """Use channel identity rather than source-specific tvg-id for logo grouping."""
+    aliases = alias_lookup()
+    for value in (item.name, item.tvg_id):
+        key = folded(value)
+        if key in aliases:
+            return folded(aliases[key])
+    return folded(item.name or item.tvg_id)
+
+
 def resolve_channel_logos(items: list[Candidate]) -> dict[str, str]:
     """Choose exactly one logo per normalized channel, preferring fanmingming."""
     upstream = load_json(ROOT / "sources" / "fanmingming-channel-logos.json", {})
     if not isinstance(upstream, dict):
         upstream = {}
+    aliases = alias_lookup()
+
     fallback: dict[str, tuple[int, str]] = {}
-    for item in items:
-        logo = item.logo.strip()
-        if not item.key or not logo.startswith(("http://", "https://")):
+    upstream_by_key: dict[str, str] = {}
+    for raw_key, logo in upstream.items():
+        if not isinstance(logo, str) or not logo.startswith("https://"):
             continue
-        rank = LOGO_SOURCE_PRIORITY.get(item.source, 1)
-        current = fallback.get(item.key)
-        if current is None or rank > current[0] or (rank == current[0] and logo.casefold() < current[1].casefold()):
-            fallback[item.key] = (rank, logo)
+        raw_folded = folded(str(raw_key))
+        upstream_by_key[folded(aliases.get(raw_folded, raw_key))] = logo
+
+    for item in items:
+        key = channel_logo_key(item)
+        logo = item.logo.strip()
+        if key and logo.startswith(("http://", "https://")):
+            rank = LOGO_SOURCE_PRIORITY.get(item.source, 1)
+            current = fallback.get(key)
+            if current is None or rank > current[0] or (rank == current[0] and logo.casefold() < current[1].casefold()):
+                fallback[key] = (rank, logo)
+
+        # Match fanmingming by either the normalized channel name or the
+        # source's tvg-id, then assign it to the shared channel-name key.
+        for value in (item.name, item.tvg_id):
+            match_key = folded(value)
+            canonical = folded(aliases.get(match_key, value))
+            logo = upstream_by_key.get(canonical)
+            if logo and key:
+                upstream_by_key[key] = logo
+                break
 
     resolved = {key: logo for key, (_, logo) in fallback.items()}
-    for key, logo in upstream.items():
-        if isinstance(logo, str) and logo.startswith("https://"):
-            resolved[key] = logo
+    resolved.update(upstream_by_key)
     return resolved
 
 
@@ -277,8 +304,9 @@ def apply_channel_logos(items: list[Candidate]) -> None:
     """Apply one channel-level logo to every source row for that channel."""
     logos = resolve_channel_logos(items)
     for item in items:
-        if item.key in logos:
-            item.logo = logos[item.key]
+        key = channel_logo_key(item)
+        if key in logos:
+            item.logo = logos[key]
 
 
 def is_local_channel(item: Candidate) -> bool:
