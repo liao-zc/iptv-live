@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from build_playlist import Candidate, ROOT, assign_keys, download_text
+from build_playlist import Candidate, ROOT, assign_keys, download_text, resolve_channel_logos
 
 
 CATALOG_URL = "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/demo.m3u"
@@ -39,7 +39,13 @@ def refresh_playlist(path: Path, logos: dict[str, str]) -> int:
         return 0
     lines = path.read_text(encoding="utf-8-sig", errors="replace").splitlines()
     changed = 0
+    records: list[tuple[int, Candidate]] = []
+    source = "previous output"
     for index, line in enumerate(lines):
+        source_match = re.search(r'\b(?:name|source)="([^"]*)"', line)
+        if line.startswith(("# APTV-SOURCE ", "# APTV-DISABLED ")) and source_match:
+            source = source_match.group(1)
+            continue
         if not (line.startswith("#EXTINF:") or line.startswith("#DISABLED-EXTINF:")):
             continue
         attrs = dict(ATTR_RE.findall(line))
@@ -48,19 +54,28 @@ def refresh_playlist(path: Path, logos: dict[str, str]) -> int:
             name=attrs.get("tvg-name") or display,
             tvg_id=attrs.get("tvg-id", ""),
             url="",
-            source="playlist",
+            source=source,
+            logo=attrs.get("tvg-logo", ""),
         )
-        assign_keys([item])
-        logo = logos.get(item.key)
+        records.append((index, item))
+    items = [item for _, item in records]
+    assign_keys(items)
+    # Reuse the build's channel-level fallback policy for channels absent from
+    # fanmingming, while applying upstream logos as the preferred mapping.
+    resolved = resolve_channel_logos(items)
+    resolved.update({key: value for key, value in logos.items() if isinstance(value, str) and value.startswith("https://")})
+    for index, item in records:
+        logo = resolved.get(item.key)
         if not logo:
             continue
+        attrs = dict(ATTR_RE.findall(lines[index]))
         escaped = logo.replace("&", "&amp;").replace('"', "&quot;")
         if "tvg-logo" in attrs:
             replacement = f' tvg-logo="{escaped}"'
-            updated, count = LOGO_RE.subn(replacement, line, count=1)
+            updated, count = LOGO_RE.subn(replacement, lines[index], count=1)
         else:
-            updated, count = re.subn(r'(?=\s+group-title=)', f' tvg-logo="{escaped}"', line, count=1)
-        if count and updated != line:
+            updated, count = re.subn(r'(?=\s+group-title=)', f' tvg-logo="{escaped}"', lines[index], count=1)
+        if count and updated != lines[index]:
             lines[index] = updated
             changed += 1
     if changed:

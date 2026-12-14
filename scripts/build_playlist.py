@@ -235,15 +235,50 @@ def assign_keys(items: list[Candidate]) -> None:
             item.name = canonical
 
 
-def apply_channel_logos(items: list[Candidate]) -> None:
-    """Prefer the synchronized fanmingming icon for every known channel."""
-    logos = load_json(ROOT / "sources" / "fanmingming-channel-logos.json", {})
-    if not isinstance(logos, dict):
-        return
+LOGO_SOURCE_PRIORITY = {
+    "own registry": 100,
+    "Xisohi/CHINA-IPTV": 95,
+    "GitHub Issue": 90,
+    "Guovin/iptv-api": 85,
+    "Guovin/TV": 80,
+    "hujingguang/ChinaIPTV": 79,
+    "vbskycn/iptv": 78,
+    "zwc456baby/iptv_alive": 77,
+    "suxuang/myIPTV": 76,
+    "iptv-org China": 75,
+    "previous output": 20,
+    "legacy snapshot": 10,
+}
+
+
+def resolve_channel_logos(items: list[Candidate]) -> dict[str, str]:
+    """Choose exactly one logo per normalized channel, preferring fanmingming."""
+    upstream = load_json(ROOT / "sources" / "fanmingming-channel-logos.json", {})
+    if not isinstance(upstream, dict):
+        upstream = {}
+    fallback: dict[str, tuple[int, str]] = {}
     for item in items:
-        logo = logos.get(item.key)
+        logo = item.logo.strip()
+        if not item.key or not logo.startswith(("http://", "https://")):
+            continue
+        rank = LOGO_SOURCE_PRIORITY.get(item.source, 1)
+        current = fallback.get(item.key)
+        if current is None or rank > current[0] or (rank == current[0] and logo.casefold() < current[1].casefold()):
+            fallback[item.key] = (rank, logo)
+
+    resolved = {key: logo for key, (_, logo) in fallback.items()}
+    for key, logo in upstream.items():
         if isinstance(logo, str) and logo.startswith("https://"):
-            item.logo = logo
+            resolved[key] = logo
+    return resolved
+
+
+def apply_channel_logos(items: list[Candidate]) -> None:
+    """Apply one channel-level logo to every source row for that channel."""
+    logos = resolve_channel_logos(items)
+    for item in items:
+        if item.key in logos:
+            item.logo = logos[item.key]
 
 
 def is_local_channel(item: Candidate) -> bool:
@@ -890,6 +925,10 @@ def main() -> int:
         playlist_disabled.append(item)
     for item in selected + playlist_disabled + disabled_channels:
         item.group = canonical_group(item)
+    # Fresh probe reports can reintroduce rows carrying stale, inconsistent
+    # logo URLs. Resolve logos only after the final active/disabled sets exist
+    # so every row for a channel (including commented candidates) is identical.
+    apply_channel_logos(selected + playlist_disabled + disabled_channels)
     selected.sort(key=playlist_sort_key)
     playlist_disabled.sort(key=playlist_sort_key)
     disabled_channels.sort(key=playlist_sort_key)
