@@ -60,7 +60,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
     match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
     if not match:
         return "not_required", ""
-    number, plus = match.groups()
+    number, suffix = match.groups()
     ffmpeg = shutil.which("ffmpeg")
     tesseract = shutil.which("tesseract")
     if not ffmpeg or not tesseract:
@@ -86,7 +86,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
 
     try:
         recognized = subprocess.run(
-            [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "11"],
+            [tesseract, "stdin", "stdout", "-l", "chi_sim+eng", "--psm", "6"],
             input=frame.stdout, capture_output=True,
             timeout=max(timeout, 10), check=False,
         )
@@ -98,14 +98,25 @@ def verify_cctv_watermark(item, timeout, user_agent):
     ocr_text = (recognized.stdout or b"").decode("utf-8", errors="replace").upper()
     text = re.sub(r"[^A-Z0-9+]", "", ocr_text)
     actual = re.search(r"CCTV(\d{1,2})(\+|K)?", text)
-    if not actual:
-        excerpt = re.sub(r"\s+", " ", ocr_text).strip()[:48]
-        return "unreadable", f"no CCTV watermark was recognized (OCR: {excerpt or 'empty'})"
-    expected_suffix = (plus or "").upper()
-    actual_suffix = (actual.group(2) or "").upper()
-    if actual.group(1) != number or actual_suffix != expected_suffix:
-        return "mismatch", f"picture watermark says CCTV-{actual.group(1)}{actual_suffix}"
-    return "matched", "picture watermark matches channel label"
+    expected_suffix = (suffix or "").upper()
+    if actual:
+        actual_suffix = (actual.group(2) or "").upper()
+        if actual.group(1) != number or actual_suffix != expected_suffix:
+            return "mismatch", f"picture watermark says CCTV-{actual.group(1)}{actual_suffix}"
+        return "matched", "picture watermark matches channel label"
+
+    chinese_markers = {
+        "1": "综合", "2": "财经", "3": "综艺", "4": "中文国际",
+        "5": "体育", "5+": "体育赛事", "6": "电影", "7": "国防军事",
+        "8": "电视剧", "9": "纪录", "10": "科教", "11": "戏曲",
+        "12": "社会与法", "13": "新闻", "14": "少儿", "15": "音乐",
+        "16": "奥林匹克", "17": "农业农村",
+    }
+    marker = chinese_markers.get(number + expected_suffix)
+    if marker and marker in ocr_text:
+        return "matched", "picture sublabel matches channel"
+    excerpt = re.sub(r"\s+", " ", ocr_text).strip()[:48]
+    return "unreadable", f"no CCTV watermark was recognized (OCR: {excerpt or 'empty'})"
 
 
 def decode_video(item, timeout, user_agent):

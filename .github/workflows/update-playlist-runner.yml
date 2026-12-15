@@ -53,7 +53,7 @@ jobs:
           cp IPTV_ADULT.m3u .playlist-baseline/ 2>/dev/null || true
 
       - name: Install probe tools
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg tesseract-ocr
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg tesseract-ocr tesseract-ocr-chi-sim
 
       - name: Select Python interpreter
         id: python

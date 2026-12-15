@@ -679,15 +679,17 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         values.sort(key=lambda x: (-x.speed_kbps, x.latency_ms, -x.score))
 
     def validate_group(values):
+        requires_visual_identity = any("CCTV" in item.name.upper() for item in values)
+        validation_values = values[:8] if requires_visual_identity else values
         decoded = select_decoded(
-            values,
+            validation_values,
             lambda candidate: (ffprobe(candidate, timeout), basic_probe(candidate, timeout)),
             lambda candidate: quality_ok(candidate, config, history, require_video=True),
             lambda candidate: history_score(candidate, history),
         )
         if decoded:
             return decoded
-        if any("CCTV" in item.name.upper() for item in values):
+        if requires_visual_identity:
             # Never publish a CCTV stream whose decoded picture could not be
             # matched to its labelled channel. A reachable URL is not identity proof.
             return None
