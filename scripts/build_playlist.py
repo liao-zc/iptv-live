@@ -687,7 +687,7 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         )
         if decoded:
             return decoded
-        if values and re.match(r"^CCTV[- ]?\d{1,2}\+?", values[0].name.strip(), re.I):
+        if any("CCTV" in item.name.upper() for item in values):
             # Never publish a CCTV stream whose decoded picture could not be
             # matched to its labelled channel. A reachable URL is not identity proof.
             return None
@@ -892,6 +892,8 @@ def merge_fresh_probe_reports(
                 and item.url not in current_suxuang_urls
             ):
                 continue
+            if item.name.upper().startswith("CCTV") and item.content_identity_status != "matched":
+                continue
             if item.key and item.video_ok and (item.key not in by_key or item.score > by_key[item.key].score):
                 by_key[item.key] = item
     return sorted(by_key.values(), key=lambda x: (x.group, x.name))
@@ -927,6 +929,10 @@ def main() -> int:
         item.url for item in candidates if item.source == "suxuang/myIPTV"
     }
     selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
+    selected = [
+        item for item in selected
+        if not item.name.upper().startswith("CCTV") or item.content_identity_status == "matched"
+    ]
     identity_verified_urls = {
         (item.key, item.url.split("|", 1)[0])
         for item in candidates if not item.identity_reason

@@ -74,7 +74,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
         "-user_agent", user_agent,
         "-i", url,
         "-frames:v", "1",
-        "-vf", "crop=iw*0.38:ih*0.25:0:0,scale=iw*3:ih*3:flags=lanczos,format=gray,eq=contrast=1.6:brightness=0.08",
+        "-vf", "crop=iw*0.22:ih*0.19:0:0,scale=iw*2:ih*2:flags=lanczos,format=gray,eq=contrast=1.6:brightness=0.08",
         "-f", "image2pipe", "-vcodec", "png", "pipe:1",
     ]
     try:
@@ -86,7 +86,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
 
     try:
         recognized = subprocess.run(
-            [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "11"],
+            [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "7"],
             input=frame.stdout, capture_output=True,
             timeout=max(timeout, 10), check=False,
         )
