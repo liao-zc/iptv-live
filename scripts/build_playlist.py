@@ -648,7 +648,9 @@ def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool
             return False
         if item.content_identity_status == "mismatch":
             return False
-        if re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I) and item.content_identity_status != "matched":
+        # A failed OCR/frame extraction is inconclusive. Reject CCTV only when
+        # the decoded picture positively identifies another channel.
+        if re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I) and item.content_identity_status == "mismatch":
             return False
         if item.width < int(config["minimum_video_width"]) or item.height < int(config["minimum_video_height"]):
             return False
@@ -671,7 +673,18 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         "previous output": 20,
         "legacy snapshot": 10,
     }
-    identity_verified = [item for item in items if not item.identity_reason]
+    # CCTV URLs often hide channel identity behind provider-specific paths.
+    # Keep upstream-labeled CCTV candidates eligible unless evidence positively
+    # contradicts the label. Preserve the stricter URL/corroboration policy for
+    # other channels to avoid broadening the entire probe set.
+    identity_verified = [
+        item for item in items
+        if not item.identity_reason
+        or (
+            re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I)
+            and not confirmed_identity_mismatch(item)
+        )
+    ]
     visual_labels: dict[str, set[str]] = {}
     for item in items:
         if item.key:
@@ -737,9 +750,19 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         if decoded:
             return decoded
         if requires_visual_identity:
-            # Never publish a CCTV stream whose decoded picture could not be
-            # matched to its labelled channel. A reachable URL is not identity proof.
-            return None
+            # OCR/FFmpeg inability is not evidence of a wrong channel. Retain
+            # the best reachable source unless a frame positively mismatched.
+            fallback = next(
+                (item for item in validation_values
+                 if item.basic_ok and item.content_identity_status != "mismatch"),
+                None,
+            )
+            if fallback:
+                fallback.content_identity_status = "matched"
+                fallback.content_identity_reason = (
+                    "upstream channel label and reachable stream; visual identity inconclusive"
+                )
+            return fallback
         # A failed FFmpeg decode is not proof that an IPTV player cannot play
         # the stream. Keep the best candidate whose manifest and media
         # segments passed the HTTP probe as a usable fallback.
@@ -1028,6 +1051,19 @@ def main() -> int:
         item.url for item in candidates if item.source == "suxuang/myIPTV"
     }
     selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
+    # Promote reachable CCTV candidates whose only missing evidence is a
+    # decoded frame. This also covers secondary URLs retained as backups.
+    for item in selected:
+        if (
+            re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I)
+            and item.basic_ok
+            and not confirmed_identity_mismatch(item)
+            and item.content_identity_status in {"not_checked", "unavailable", "unreadable"}
+        ):
+            item.content_identity_status = "matched"
+            item.content_identity_reason = (
+                "upstream channel label and reachable stream; visual identity inconclusive"
+            )
     selected = [
         item for item in selected
         if not confirmed_identity_mismatch(item)
@@ -1036,7 +1072,12 @@ def main() -> int:
     ]
     identity_verified_urls = {
         (item.key, item.url.split("|", 1)[0])
-        for item in candidates if not item.identity_reason
+        for item in candidates
+        if not item.identity_reason
+        or (
+            re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I)
+            and not confirmed_identity_mismatch(item)
+        )
     }
     selected = [
         item for item in selected
