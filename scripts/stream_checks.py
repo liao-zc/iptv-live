@@ -74,7 +74,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
         "-user_agent", user_agent,
         "-i", url,
         "-frames:v", "1",
-        "-vf", "crop=iw*0.22:ih*0.19:0:0,scale=iw*2:ih*2:flags=lanczos,format=gray,eq=contrast=1.6:brightness=0.08",
+        "-vf", "crop=iw*0.30:ih*0.24:0:0,scale=iw*2:ih*2:flags=lanczos,format=gray,eq=contrast=1.6:brightness=0.08",
         "-f", "image2pipe", "-vcodec", "png", "pipe:1",
     ]
     try:
@@ -86,7 +86,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
 
     try:
         recognized = subprocess.run(
-            [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "7"],
+            [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "11"],
             input=frame.stdout, capture_output=True,
             timeout=max(timeout, 10), check=False,
         )
@@ -95,14 +95,12 @@ def verify_cctv_watermark(item, timeout, user_agent):
     if recognized.returncode != 0:
         return "unreadable", "CCTV watermark OCR failed"
 
-    text = re.sub(
-        r"[^A-Z0-9+]",
-        "",
-        (recognized.stdout or b"").decode("utf-8", errors="replace").upper(),
-    )
+    ocr_text = (recognized.stdout or b"").decode("utf-8", errors="replace").upper()
+    text = re.sub(r"[^A-Z0-9+]", "", ocr_text)
     actual = re.search(r"CCTV(\d{1,2})(\+|K)?", text)
     if not actual:
-        return "unreadable", "no CCTV watermark was recognized"
+        excerpt = re.sub(r"\s+", " ", ocr_text).strip()[:48]
+        return "unreadable", f"no CCTV watermark was recognized (OCR: {excerpt or 'empty'})"
     expected_suffix = (plus or "").upper()
     actual_suffix = (actual.group(2) or "").upper()
     if actual.group(1) != number or actual_suffix != expected_suffix:
