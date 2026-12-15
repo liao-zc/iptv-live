@@ -936,6 +936,30 @@ def main() -> int:
     history_doc = load_json(ROOT / "data" / "history.json", {"version": 1, "streams": {}})
     candidates = collect_candidates(config)
     selected, probed = select_streams(candidates, config, history_doc.get("streams", {}))
+    visual_hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
+    manually_verified = visual_hints.get("manually_verified_cctv_urls", {})
+    selected_keys_before_manual = {item.key for item in selected}
+    for item in candidates:
+        match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
+        channel_id = "CCTV" + match.group(1) + (match.group(2) or "").upper() if match else ""
+        if (
+            channel_id
+            and item.url.split("|", 1)[0] in manually_verified.get(channel_id, [])
+            and item.key not in selected_keys_before_manual
+            and not item.identity_reason
+        ):
+            if not item.basic_ok:
+                basic_probe(item, int(config["request_timeout_seconds"]))
+            if (
+                item.basic_ok
+                and item.speed_kbps >= int(config["minimum_speed_kbps"])
+                and item.latency_ms <= int(config["maximum_latency_ms"])
+            ):
+                item.content_identity_status = "matched"
+                item.content_identity_reason = "source URL is manually verified for this CCTV channel"
+                item.score = history_score(item, history_doc.get("streams", {}))
+                selected.append(item)
+                selected_keys_before_manual.add(item.key)
     selected = unique_playback_urls(selected)
     selected_keys = {x.key for x in selected}
     disabled_channels: list[Candidate] = []
