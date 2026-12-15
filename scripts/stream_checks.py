@@ -88,7 +88,15 @@ def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=Non
         "-user_agent", user_agent,
         "-i", url,
         "-frames:v", "1",
-        "-vf", "crop=iw*0.30:ih*0.24:0:0,scale=iw*2:ih*2:flags=lanczos,format=gray,eq=contrast=1.6:brightness=0.08",
+        "-filter_complex",
+        "[0:v]split=4[a][b][c][d];"
+        "[a]crop=iw*0.30:ih*0.24:0:0,scale=iw*2:ih*2:flags=lanczos[tl];"
+        "[b]crop=iw*0.30:ih*0.24:iw*0.70:0,scale=iw*2:ih*2:flags=lanczos[tr];"
+        "[c]crop=iw*0.30:ih*0.24:0:ih*0.76,scale=iw*2:ih*2:flags=lanczos[bl];"
+        "[d]crop=iw*0.30:ih*0.24:iw*0.70:ih*0.76,scale=iw*2:ih*2:flags=lanczos[br];"
+        "[tl][tr]hstack=inputs=2[top];[bl][br]hstack=inputs=2[bottom];"
+        "[top][bottom]vstack=inputs=2,format=gray,eq=contrast=1.6:brightness=0.08[logos]",
+        "-map", "[logos]",
         "-f", "image2pipe", "-vcodec", "png", "pipe:1",
     ]
     try:
@@ -108,7 +116,7 @@ def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=Non
             frame_path = image_file.name
             image_file.write(frame.stdout)
         recognized = subprocess.run(
-            [tesseract, frame_path, "stdout", "-l", "chi_sim+eng", "--psm", "6"],
+            [tesseract, frame_path, "stdout", "-l", "chi_sim+eng", "--psm", "11"],
             capture_output=True, timeout=max(timeout, 10), check=False,
         )
     except (OSError, subprocess.TimeoutExpired):
