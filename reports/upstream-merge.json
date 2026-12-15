@@ -2,8 +2,12 @@
   "upstream": "https://guovin.github.io/iptv-api/result.m3u",
   "candidate_count": 837,
   "unique_channel_count": 322,
-  "missing_before_merge_count": 171,
+  "missing_before_merge_count": 183,
   "missing_before_merge": [
+    {
+      "name": "广东珠江",
+      "group": "地方频道"
+    },
     {
       "name": "广东新闻",
       "group": "地方频道"
@@ -85,7 +89,19 @@
       "group": "地方频道"
     },
     {
+      "name": "北京新闻",
+      "group": "地方频道"
+    },
+    {
+      "name": "上海纪实",
+      "group": "地方频道"
+    },
+    {
       "name": "上海都市",
+      "group": "地方频道"
+    },
+    {
+      "name": "东方影视",
       "group": "地方频道"
     },
     {
@@ -98,6 +114,10 @@
     },
     {
       "name": "新闻综合",
+      "group": "地方频道"
+    },
+    {
+      "name": "法治天地",
       "group": "地方频道"
     },
     {
@@ -221,6 +241,10 @@
       "group": "地方频道"
     },
     {
+      "name": "金鹰纪实",
+      "group": "地方频道"
+    },
+    {
       "name": "长沙新闻综合",
       "group": "地方频道"
     },
@@ -270,6 +294,10 @@
     },
     {
       "name": "广西国际",
+      "group": "地方频道"
+    },
+    {
+      "name": "南宁影视娱乐",
       "group": "地方频道"
     },
     {
@@ -343,6 +371,10 @@
     {
       "name": "福建新闻",
       "group": "地方频道"
+    },
+    {
+      "name": "福建电视剧",
+      "group": "经典剧场"
     },
     {
       "name": "福建经济",
@@ -513,7 +545,15 @@
       "group": "地方频道"
     },
     {
+      "name": "山东少儿",
+      "group": "动画频道"
+    },
+    {
       "name": "山东新闻",
+      "group": "地方频道"
+    },
+    {
+      "name": "山东教育",
       "group": "地方频道"
     },
     {
@@ -679,6 +719,14 @@
     {
       "name": "齐齐哈尔新闻综合",
       "group": "地方频道"
+    },
+    {
+      "name": "淘电影",
+      "group": "经典剧场"
+    },
+    {
+      "name": "游戏风云",
+      "group": "其他频道"
     },
     {
       "name": "爱电竞",
