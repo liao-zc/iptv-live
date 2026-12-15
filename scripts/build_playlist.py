@@ -701,8 +701,6 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             and item.url.split("|", 1)[0] in manually_verified.get(channel_id, [])
             and not item.identity_reason
             and item.basic_ok
-            and item.speed_kbps >= int(config["minimum_speed_kbps"])
-            and item.latency_ms <= int(config["maximum_latency_ms"])
         )
         if is_manual_source:
             item.content_identity_status = "matched"
@@ -994,8 +992,6 @@ def main() -> int:
                 basic_probe(item, int(config["request_timeout_seconds"]))
             if (
                 item.basic_ok
-                and item.speed_kbps >= int(config["minimum_speed_kbps"])
-                and item.latency_ms <= int(config["maximum_latency_ms"])
             ):
                 item.content_identity_status = "matched"
                 item.content_identity_reason = "source URL is manually verified for this CCTV channel"
