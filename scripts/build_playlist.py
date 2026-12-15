@@ -1030,6 +1030,7 @@ def main() -> int:
     selected = [
         item for item in selected
         if not confirmed_identity_mismatch(item)
+        and item.content_identity_status not in {"not_checked", "unavailable"}
         and (not item.name.upper().startswith("CCTV") or item.content_identity_status == "matched")
     ]
     identity_verified_urls = {
@@ -1061,6 +1062,8 @@ def main() -> int:
             continue
         if item.identity_reason:
             item.reason = f"identity check: {item.identity_reason}"
+        elif item.content_identity_status in {"not_checked", "unavailable"}:
+            item.reason = "visual identity not checked (no decoded frame)"
         elif item.url not in probe_status:
             item.reason = "not probed (candidate limit)"
         elif not probe_status[item.url]:
