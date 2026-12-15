@@ -680,6 +680,17 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
 
     def validate_group(values):
         requires_visual_identity = any("CCTV" in item.name.upper() for item in values)
+        if requires_visual_identity:
+            verified_map = load_json(ROOT / "config" / "channel_identity_hints.json", {}).get(
+                "manually_verified_cctv_urls", {}
+            )
+            for item in values:
+                match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
+                channel_id = "CCTV" + match.group(1) + (match.group(2) or "").upper() if match else ""
+                if item.basic_ok and item.url.split("|", 1)[0] in verified_map.get(channel_id, []):
+                    item.content_identity_status = "matched"
+                    item.content_identity_reason = "source URL is manually verified for this CCTV channel"
+                    return item
         validation_values = values[:8] if requires_visual_identity else values
         decoded = select_decoded(
             validation_values,
