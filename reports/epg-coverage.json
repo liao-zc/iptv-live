@@ -1,0 +1,966 @@
+{
+  "checked_at": "2026-12-15T09:04:10.241853+00:00",
+  "playlist": "IPTV_ALL.m3u",
+  "active_channels": 52,
+  "covered_channels": 0,
+  "coverage_ratio": 0.0,
+  "missing_channels": [
+    {
+      "tvg_id": "ABCNews.us",
+      "name": "ABC News"
+    },
+    {
+      "tvg_id": "AlJazeeraEnglish.qa",
+      "name": "Al Jazeera English"
+    },
+    {
+      "tvg_id": "BBCNews.uk",
+      "name": "BBC News"
+    },
+    {
+      "tvg_id": "BBCOne.uk",
+      "name": "BBC One"
+    },
+    {
+      "tvg_id": "BBCTwo.uk",
+      "name": "BBC Two"
+    },
+    {
+      "tvg_id": "CCTV1",
+      "name": "CCTV-1"
+    },
+    {
+      "tvg_id": "CCTV12",
+      "name": "CCTV-12"
+    },
+    {
+      "tvg_id": "CCTV13",
+      "name": "CCTV-13"
+    },
+    {
+      "tvg_id": "CCTV14",
+      "name": "CCTV-14"
+    },
+    {
+      "tvg_id": "CCTV15",
+      "name": "CCTV-15"
+    },
+    {
+      "tvg_id": "CCTV16",
+      "name": "CCTV-16"
+    },
+    {
+      "tvg_id": "CCTV17",
+      "name": "CCTV-17"
+    },
+    {
+      "tvg_id": "CCTV2",
+      "name": "CCTV-2"
+    },
+    {
+      "tvg_id": "CCTV3",
+      "name": "CCTV-3"
+    },
+    {
+      "tvg_id": "CCTV4",
+      "name": "CCTV-4"
+    },
+    {
+      "tvg_id": "CCTV5",
+      "name": "CCTV-5"
+    },
+    {
+      "tvg_id": "CCTV5+",
+      "name": "CCTV-5+"
+    },
+    {
+      "tvg_id": "CCTV6",
+      "name": "CCTV-6"
+    },
+    {
+      "tvg_id": "CCTV7",
+      "name": "CCTV-7"
+    },
+    {
+      "tvg_id": "CCTV8",
+      "name": "CCTV-8"
+    },
+    {
+      "tvg_id": "CCTV9",
+      "name": "CCTV-9"
+    },
+    {
+      "tvg_id": "CGTN",
+      "name": "CGTN"
+    },
+    {
+      "tvg_id": "NHKWorldJapan.jp",
+      "name": "NHK World Japan"
+    },
+    {
+      "tvg_id": "SkyNews.uk",
+      "name": "Sky News"
+    },
+    {
+      "tvg_id": "东南卫视",
+      "name": "东南卫视"
+    },
+    {
+      "tvg_id": "东方卫视",
+      "name": "东方卫视"
+    },
+    {
+      "tvg_id": "云南卫视",
+      "name": "云南卫视"
+    },
+    {
+      "tvg_id": "内蒙古卫视",
+      "name": "内蒙古卫视"
+    },
+    {
+      "tvg_id": "凤凰卫视中文台",
+      "name": "凤凰卫视中文台"
+    },
+    {
+      "tvg_id": "凤凰卫视资讯台",
+      "name": "凤凰卫视资讯台"
+    },
+    {
+      "tvg_id": "北京卫视",
+      "name": "北京卫视"
+    },
+    {
+      "tvg_id": "吉林卫视",
+      "name": "吉林卫视"
+    },
+    {
+      "tvg_id": "四川卫视",
+      "name": "四川卫视"
+    },
+    {
+      "tvg_id": "天津卫视",
+      "name": "天津卫视"
+    },
+    {
+      "tvg_id": "安徽卫视",
+      "name": "安徽卫视"
+    },
+    {
+      "tvg_id": "山东卫视",
+      "name": "山东卫视"
+    },
+    {
+      "tvg_id": "山西卫视",
+      "name": "山西卫视"
+    },
+    {
+      "tvg_id": "广东卫视",
+      "name": "广东卫视"
+    },
+    {
+      "tvg_id": "广西卫视",
+      "name": "广西卫视"
+    },
+    {
+      "tvg_id": "江苏卫视",
+      "name": "江苏卫视"
+    },
+    {
+      "tvg_id": "江西卫视",
+      "name": "江西卫视"
+    },
+    {
+      "tvg_id": "河南卫视",
+      "name": "河南卫视"
+    },
+    {
+      "tvg_id": "浙江卫视",
+      "name": "浙江卫视"
+    },
+    {
+      "tvg_id": "湖北卫视",
+      "name": "湖北卫视"
+    },
+    {
+      "tvg_id": "湖南卫视",
+      "name": "湖南卫视"
+    },
+    {
+      "tvg_id": "甘肃卫视",
+      "name": "甘肃卫视"
+    },
+    {
+      "tvg_id": "贵州卫视",
+      "name": "贵州卫视"
+    },
+    {
+      "tvg_id": "辽宁卫视",
+      "name": "辽宁卫视"
+    },
+    {
+      "tvg_id": "重庆卫视",
+      "name": "重庆卫视"
+    },
+    {
+      "tvg_id": "陕西卫视",
+      "name": "陕西卫视"
+    },
+    {
+      "tvg_id": "青海卫视",
+      "name": "青海卫视"
+    },
+    {
+      "tvg_id": "黑龙江卫视",
+      "name": "黑龙江卫视"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://live.fanmingming.cn/e.xml",
+      "channel_ids": 0,
+      "channel_ids_with_programmes": 0,
+      "latest_programme_start": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://epg.112114.xyz/pp.xml.gz",
+      "channel_ids": 0,
+      "channel_ids_with_programmes": 0,
+      "latest_programme_start": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://assets.livednow.com/epg.xml",
+      "channel_ids": 0,
+      "channel_ids_with_programmes": 0,
+      "latest_programme_start": null,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ],
+  "logo_count": 52,
+  "broken_logos": [
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://i.imgur.com/7sJLzKi.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV1.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV12.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV13.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV14.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV15.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV16.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV17.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV2.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV3.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV4.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV5+.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV5.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV6.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV7.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV8.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV9.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CGTN.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/东南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/东方卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/云南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/内蒙古卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-12: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/凤凰卫视中文台.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-14: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/凤凰卫视资讯台.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-14: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/北京卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/吉林卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/四川卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/天津卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/安徽卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/山东卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/山西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/广东卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/广西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/江苏卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/江西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/河南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/浙江卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/湖南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/甘肃卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/贵州卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/辽宁卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/重庆卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/陕西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/青海卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/黑龙江卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-12: ordinal not in range(128)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/500px-BBC_One_logo_2021.svg.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    }
+  ],
+  "logo_checks": [
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://i.imgur.com/7sJLzKi.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV1.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV12.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV13.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV14.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV15.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV16.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV17.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV2.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV3.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV4.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV5+.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV5.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV6.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV7.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV8.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV9.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CGTN.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/东南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/东方卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/云南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/内蒙古卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-12: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/凤凰卫视中文台.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-14: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/凤凰卫视资讯台.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-14: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/北京卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/吉林卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/四川卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/天津卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/安徽卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/山东卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/山西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/广东卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/广西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/江苏卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/江西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/河南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/浙江卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/湖南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/甘肃卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/贵州卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/辽宁卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/重庆卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/陕西卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/青海卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/黑龙江卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-12: ordinal not in range(128)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png",
+      "ok": true,
+      "status": 206,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/500px-BBC_One_logo_2021.svg.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 主订阅：`https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u`
 备用订阅：`https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u`
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 16:17:20**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 17:04:44**。
 
 频道范围：CCTV、全国主要卫视、港澳台和国际主流频道。频道目录在 `config/channel_catalog.json`；目录外的频道不会进入主播放列表。每个频道使用统一的 `tvg-id` 和单一台标；无可用台标时暂不发布该频道。收录所有通过筛查的不同 HTTP(S) 地址，并优先排列不同上游。
 
@@ -15,7 +15,7 @@ EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`�
 
 | 来源 | 订阅地址 | 文件更新时间（北京时间） |
 | --- | --- | --- |
-| hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2026-12-15 15:09:59 |
+| hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2026-12-15 17:02:50 |
 | vbskycn/iptv（IPv4） | [M3U](https://live.zbds.top/tv/iptv4.m3u) · [备用](https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u) | 2026-12-15 12:10:24 |
 | zwc456baby/iptv_alive | [M3U](https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u) | 2026-12-15 04:41:44 |
 | suxuang/myIPTV（IPv4） | [M3U](https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u) · [备用](https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u) | 2026-12-10 09:16:25 |
@@ -30,6 +30,6 @@ EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`�
 | Guovin/TV | [M3U](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
 | iptv-org 中国 | [M3U](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-12-08 08:10:59 |
 | iptv-org 台湾 | [M3U](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-12-07 08:12:45 |
-| iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2026-12-15 08:13:21 |
 | Free-TV/IPTV | [M3U](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | 2026-11-29 13:13:28 |
+| iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2026-12-15 08:13:21 |
 | YanG-1989/m3u | [M3U](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
