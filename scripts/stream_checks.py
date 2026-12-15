@@ -57,18 +57,20 @@ def media_probe(request_bytes, url, timeout, depth=0):
     return latency, int(statistics.median(speeds)), True
 
 
-def verify_cctv_watermark(item, timeout, user_agent):
-    """Require the decoded picture's CCTV watermark to match a CCTV label."""
+def _ocr_key(value):
+    return re.sub(r"[^A-Z0-9+\u3400-\u9fff]", "", value.upper())
+
+
+def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=None):
+    """Compare the on-screen station mark with this row's channel identity."""
     match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
-    if not match:
-        return "not_required", ""
-    number, suffix = match.groups()
-    channel_id = "CCTV" + number + (suffix or "").upper()
+    number, suffix = match.groups() if match else (None, None)
+    channel_id = "CCTV" + number + (suffix or "").upper() if match else ""
     url = item.url.split("|", 1)[0]
     try:
         hints_path = Path(__file__).resolve().parents[1] / "config" / "channel_identity_hints.json"
         hints = json.loads(hints_path.read_text(encoding="utf-8"))
-        verified_urls = hints.get("manually_verified_cctv_urls", {}).get(channel_id, [])
+        verified_urls = hints.get("manually_verified_cctv_urls", {}).get(channel_id, []) if channel_id else []
     except (OSError, json.JSONDecodeError, AttributeError):
         verified_urls = []
     manually_verified = url in verified_urls
@@ -122,14 +124,38 @@ def verify_cctv_watermark(item, timeout, user_agent):
         return "unreadable", "CCTV watermark OCR failed"
 
     ocr_text = (recognized.stdout or b"").decode("utf-8", errors="replace").upper()
-    text = re.sub(r"[^A-Z0-9+]", "", ocr_text)
-    actual = re.search(r"CCTV(\d{1,2})(\+|K)?", text)
+    text = _ocr_key(ocr_text)
     expected_suffix = (suffix or "").upper()
+    actual = re.search(r"CCTV(\d{1,2})(PLUS|P|K|\+)?", text)
     if actual:
         actual_suffix = (actual.group(2) or "").upper()
-        if actual.group(1) != number or actual_suffix != expected_suffix:
+        equivalent_suffixes = {expected_suffix}
+        if expected_suffix == "+":
+            equivalent_suffixes.update({"PLUS", "P"})
+        if not match or actual.group(1) != number or actual_suffix not in equivalent_suffixes:
             return "mismatch", f"picture watermark says CCTV-{actual.group(1)}{actual_suffix}"
         return "matched", "picture watermark matches channel label"
+
+    if not match:
+        expected = {_ocr_key(x) for x in (item.name, item.tvg_id) if x}
+        expected.discard("")
+        expected_seen = any(token in text for token in expected if len(token) >= 3)
+        other_seen = []
+        for channel, labels in (known_channel_labels or {}).items():
+            if channel == item.key:
+                continue
+            for label in labels:
+                token = _ocr_key(label)
+                min_length = 3 if re.search(r"[\u3400-\u9fff]", token) else 5
+                if len(token) >= min_length and token in text:
+                    other_seen.append(label)
+                    break
+        if other_seen and not expected_seen:
+            return "mismatch", f"picture identifies another channel: {other_seen[0]}"
+        if expected_seen:
+            return "matched", "picture watermark matches channel label"
+        excerpt = re.sub(r"\s+", " ", ocr_text).strip()[:48]
+        return "unreadable", f"no channel watermark was recognized (OCR: {excerpt or 'empty'})"
 
     chinese_markers = {
         "1": "综合", "2": "财经", "3": "综艺", "4": "中文国际",
@@ -147,7 +173,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
     return "unreadable", f"no CCTV watermark was recognized (OCR: {excerpt or 'empty'})"
 
 
-def decode_video(item, timeout, user_agent):
+def decode_video(item, timeout, user_agent, known_channel_labels=None):
     """Probe video metadata and retry HLS decoding with more tolerant settings."""
     item.video_ok = False
     item.video_probe_status = "not_run"
@@ -259,10 +285,10 @@ def decode_video(item, timeout, user_agent):
             if decoded.returncode == 0 and frames and max(frames) >= 1:
                 item.video_ok = True
                 item.video_probe_status = "passed_retry" if profile["reconnect"] else "passed"
-                status, reason = verify_cctv_watermark(item, timeout, user_agent)
+                status, reason = verify_channel_watermark(item, timeout, user_agent, known_channel_labels)
                 item.content_identity_status = status
                 item.content_identity_reason = reason
-                if status != "matched" and status != "not_required":
+                if status == "mismatch":
                     item.identity_reason = reason
                 return item
             last_decode_failure = failure_kind(decoded.stderr, "no_video_frames" if not frames else "ffmpeg_decode_failed")

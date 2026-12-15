@@ -605,8 +605,8 @@ def basic_probe(item: Candidate, timeout: int) -> Candidate:
     return item
 
 
-def ffprobe(item: Candidate, timeout: int) -> Candidate:
-    return decode_video(item, timeout, USER_AGENT)
+def ffprobe(item: Candidate, timeout: int, known_channel_labels=None) -> Candidate:
+    return decode_video(item, timeout, USER_AGENT, known_channel_labels)
 
 
 def history_score(item: Candidate, history: dict) -> float:
@@ -635,6 +635,8 @@ def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool
     if require_video:
         if not item.video_ok:
             return False
+        if item.content_identity_status == "mismatch":
+            return False
         if re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I) and item.content_identity_status != "matched":
             return False
         if item.width < int(config["minimum_video_width"]) or item.height < int(config["minimum_video_height"]):
@@ -659,6 +661,13 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         "legacy snapshot": 10,
     }
     identity_verified = [item for item in items if not item.identity_reason]
+    visual_labels: dict[str, set[str]] = {}
+    for item in items:
+        if item.key:
+            visual_labels.setdefault(item.key, set()).update(
+                label for label in (item.name, item.tvg_id) if label
+            )
+    visual_labels = {key: sorted(labels) for key, labels in visual_labels.items()}
     for item in identity_verified:
         groups.setdefault(item.key, []).append(item)
     capped = []
@@ -706,10 +715,13 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
                     item.content_identity_status = "matched"
                     item.content_identity_reason = "source URL is manually verified for this CCTV channel"
                     return item
-        validation_values = values[:8] if requires_visual_identity else values
+        # Check a bounded set for every channel, not only CCTV. This gives
+        # the OCR identity check a chance to reject clearly mislabeled rows
+        # without letting large source registries make the job unbounded.
+        validation_values = values[:8]
         decoded = select_decoded(
             validation_values,
-            lambda candidate: (ffprobe(candidate, timeout), basic_probe(candidate, timeout)),
+            lambda candidate: (ffprobe(candidate, timeout, visual_labels), basic_probe(candidate, timeout)),
             lambda candidate: quality_ok(candidate, config, history, require_video=True),
             lambda candidate: history_score(candidate, history),
         )
@@ -722,7 +734,8 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         # A failed FFmpeg decode is not proof that an IPTV player cannot play
         # the stream. Keep the best candidate whose manifest and media
         # segments passed the HTTP probe as a usable fallback.
-        return decoded or (values[0] if values else None)
+        fallback = next((item for item in values if item.content_identity_status != "mismatch"), None)
+        return decoded or fallback
 
     selected = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
@@ -880,7 +893,11 @@ def playlist_sort_key(item: Candidate):
             return (rank, number, plus_rank, suffix_rank, folded(item.name))
     return (rank, 100, 0, 0, folded(item.name))
 
-def report_for(items: list[Candidate], candidates: int, node: str, disabled: list[Candidate] | None = None) -> dict:
+def report_for(
+    items: list[Candidate], candidates: int, node: str,
+    disabled: list[Candidate] | None = None,
+    identity_rejected: list[Candidate] | None = None,
+) -> dict:
     return {
         "version": 1,
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -889,6 +906,11 @@ def report_for(items: list[Candidate], candidates: int, node: str, disabled: lis
         "channel_count": len(items),
         "disabled_channel_count": len(disabled or []),
         "disabled_channels": [x.name for x in (disabled or [])],
+        "identity_rejected_count": len(identity_rejected or []),
+        "identity_rejected": [
+            {"channel": x.name, "source": x.source, "url": x.url, "reason": x.identity_reason or x.content_identity_reason}
+            for x in (identity_rejected or [])
+        ],
         "channels": [dataclasses.asdict(item) for item in items]
     }
 
@@ -919,6 +941,8 @@ def merge_fresh_probe_reports(
                 and current_suxuang_urls is not None
                 and item.url not in current_suxuang_urls
             ):
+                continue
+            if item.content_identity_status == "mismatch":
                 continue
             if item.name.upper().startswith("CCTV") and item.content_identity_status != "matched":
                 continue
@@ -972,7 +996,11 @@ def main() -> int:
         item.group = canonical_group(item)
     selected.sort(key=playlist_sort_key)
     disabled_channels.sort(key=playlist_sort_key)
-    report = report_for(selected, len(candidates), args.node, disabled_channels)
+    identity_rejected = [
+        item for item in candidates
+        if item.identity_reason or item.content_identity_status == "mismatch"
+    ]
+    report = report_for(selected, len(candidates), args.node, disabled_channels, identity_rejected)
     if args.probe_only:
         atomic_json(ROOT / args.probe_only, report)
         print(f"probe-only channels={len(selected)}")
@@ -983,7 +1011,8 @@ def main() -> int:
     selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
     selected = [
         item for item in selected
-        if not item.name.upper().startswith("CCTV") or item.content_identity_status == "matched"
+        if item.content_identity_status != "mismatch"
+        and (not item.name.upper().startswith("CCTV") or item.content_identity_status == "matched")
     ]
     identity_verified_urls = {
         (item.key, item.url.split("|", 1)[0])
@@ -1008,9 +1037,11 @@ def main() -> int:
     for item in candidates:
         if not item.key or (item.key, item.url.split("|", 1)[0]) in selected_identities:
             continue
-        if item.identity_reason:
-            item.reason = f"identity check: {item.identity_reason}"
-        elif item.url not in probe_status:
+        if item.identity_reason or item.content_identity_status == "mismatch":
+            # Wrong-channel records are removed from the playlist entirely;
+            # retaining them as commented alternatives still invites use.
+            continue
+        if item.url not in probe_status:
             item.reason = "not probed (candidate limit)"
         elif not probe_status[item.url]:
             item.reason = "probe failed"
@@ -1034,11 +1065,18 @@ def main() -> int:
         return 2
     update_history(history_doc, probed, int(config["history_retention_days"]))
     atomic_json(ROOT / "data" / "history.json", history_doc)
-    atomic_json(ROOT / "reports" / "latest.json", report_for(selected, len(candidates), args.node, disabled_channels))
+    identity_rejected = [
+        item for item in candidates
+        if item.identity_reason or item.content_identity_status == "mismatch"
+    ]
+    atomic_json(
+        ROOT / "reports" / "latest.json",
+        report_for(selected, len(candidates), args.node, disabled_channels, identity_rejected),
+    )
     write_playlists(ROOT, selected, playlist_disabled, playlist_sort_key)
     print(
         f"published_channels={len(selected)} disabled_candidates={len(playlist_disabled)} "
-        f"disabled_channels={len(disabled_channels)}"
+        f"disabled_channels={len(disabled_channels)} identity_rejected={len(identity_rejected)}"
     )
     return 0
 
