@@ -134,6 +134,22 @@ UPSTREAMS = [
         "schedule": "每日 08:00（北京时间）",
     },
     {
+        "name": "Free-TV/IPTV",
+        "kind": "github_commit",
+        "repo": "Free-TV/IPTV",
+        "path": "playlist.m3u8",
+        "ref": "master",
+        "urls": ["https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"],
+    },
+    {
+        "name": "iptv-org 港澳及国际精选频道",
+        "kind": "github_commit",
+        "repo": "iptv-org/iptv",
+        "path": "streams/us.m3u",
+        "ref": "master",
+        "urls": ["https://github.com/iptv-org/iptv/tree/master/streams"],
+    },
+    {
         "name": "YanG-1989/m3u",
         "kind": "github_commit",
         "repo": "YanG-1989/m3u",
@@ -290,7 +306,7 @@ def render_subscription_table(readme: str) -> str:
     for source in UPSTREAMS:
         addresses = source.get("urls") or [source.get("url", "")]
         links = " · ".join(
-            f"[{('备用' if index else 'TXT' if address.lower().split('?', 1)[0].endswith('.txt') else 'M3U')}]({address})"
+            f"[{('备用' if index else '频道列表' if '/tree/' in address else 'TXT' if address.lower().split('?', 1)[0].endswith('.txt') else 'M3U')}]({address})"
             for index, address in enumerate(addresses)
             if address
         )

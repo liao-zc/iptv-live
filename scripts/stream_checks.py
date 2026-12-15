@@ -1,6 +1,7 @@
 """Balanced candidate sampling and media-based playback checks."""
 
 import collections
+import math
 import json
 import re
 import shutil
@@ -9,6 +10,21 @@ import subprocess
 import tempfile
 import urllib.parse
 from pathlib import Path
+
+
+def ffmpeg_headers(headers):
+    return "".join(
+        f"{key}: {value}\r\n"
+        for key, value in (headers or {}).items()
+        if key.casefold() != "user-agent"
+    )
+
+
+def add_ffmpeg_headers(options, headers):
+    value = ffmpeg_headers(headers)
+    if value:
+        position = options.index("-i") if "-i" in options else len(options)
+        options[position:position] = ["-headers", value]
 
 
 def balanced_candidates(values, limit):
@@ -61,7 +77,7 @@ def _ocr_key(value):
     return re.sub(r"[^A-Z0-9+\u3400-\u9fff]", "", value.upper())
 
 
-def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=None):
+def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=None, headers=None):
     """Compare the on-screen station mark with this row's channel identity."""
     match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
     number, suffix = match.groups() if match else (None, None)
@@ -99,6 +115,7 @@ def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=Non
         "-map", "[logos]",
         "-f", "image2pipe", "-vcodec", "png", "pipe:1",
     ]
+    add_ffmpeg_headers(command, headers)
     try:
         frame = subprocess.run(command, capture_output=True, timeout=frame_timeout, check=False)
     except (OSError, subprocess.TimeoutExpired):
@@ -181,13 +198,93 @@ def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=Non
     return "unreadable", f"no CCTV watermark was recognized (OCR: {excerpt or 'empty'})"
 
 
-def decode_video(item, timeout, user_agent, known_channel_labels=None):
+def detect_placeholder(url, timeout, user_agent, headers=None):
+    """Reject only strong, repeatable evidence of a slate or looping ad card."""
+    path = urllib.parse.unquote(urllib.parse.urlsplit(url).path).casefold()
+    if re.search(r"(?:^|[/_.-])(?:no[-_]?signal|test[-_]?card|placeholder|advertisement|commercial)(?:$|[/_.-])", path):
+        return "confirmed_placeholder", "URL path explicitly identifies a test, advert or no-signal stream"
+    ffmpeg = shutil.which("ffmpeg")
+    tesseract = shutil.which("tesseract")
+    if not ffmpeg:
+        return "unavailable", "FFmpeg unavailable for placeholder scan"
+    command = [
+        ffmpeg, "-hide_banner", "-loglevel", "error", "-rw_timeout",
+        str(max(timeout, 10) * 1_000_000), "-user_agent", user_agent,
+        "-i", url, "-t", "3", "-vf", "fps=1,scale=48:27:flags=area,format=gray",
+        "-an", "-f", "rawvideo", "-pix_fmt", "gray", "pipe:1",
+    ]
+    add_ffmpeg_headers(command, headers)
+    try:
+        sampled = subprocess.run(command, capture_output=True, timeout=max(timeout + 4, 12), check=False)
+    except (OSError, subprocess.TimeoutExpired):
+        return "unavailable", "could not sample multiple video frames"
+    frame_size = 48 * 27
+    frames = [sampled.stdout[i:i + frame_size] for i in range(0, len(sampled.stdout), frame_size)
+              if len(sampled.stdout[i:i + frame_size]) == frame_size]
+    if sampled.returncode != 0 or len(frames) < 3:
+        return "unavailable", "fewer than three frames available for placeholder scan"
+
+    def stats(frame):
+        values = list(frame)
+        mean = sum(values) / len(values)
+        variance = sum((value - mean) ** 2 for value in values) / len(values)
+        return mean, math.sqrt(variance)
+
+    frame_stats = [stats(frame) for frame in frames]
+    if len(frame_stats) >= 2 and all(mean < 9 and deviation < 7 for mean, deviation in frame_stats):
+        return "confirmed_placeholder", "multiple near-black frames indicate a no-signal slate"
+
+    repeated = 0
+    for first, second in zip(frames, frames[1:]):
+        difference = sum(abs(a - b) for a, b in zip(first, second)) / frame_size
+        if difference < 0.7:
+            repeated += 1
+    if repeated < 1 or not tesseract:
+        return "clear", "no strong static placeholder evidence"
+
+    # A repeated image alone can be a normal static camera shot. Require a
+    # recognized broadcast error/ad-slate phrase before rejecting it.
+    image_command = [
+        ffmpeg, "-hide_banner", "-loglevel", "error", "-rw_timeout",
+        str(max(timeout, 10) * 1_000_000), "-user_agent", user_agent,
+        "-i", url, "-frames:v", "1", "-vf", "scale=iw*2:ih*2", "-f", "image2pipe",
+        "-vcodec", "png", "pipe:1",
+    ]
+    add_ffmpeg_headers(image_command, headers)
+    try:
+        image = subprocess.run(image_command, capture_output=True, timeout=max(timeout + 4, 12), check=False)
+        if image.returncode != 0 or not image.stdout:
+            return "clear", "repeated image without readable slate text"
+        text = subprocess.run(
+            [tesseract, "stdin", "stdout", "-l", "chi_sim+eng", "--psm", "11"],
+            input=image.stdout, capture_output=True, timeout=max(timeout, 10), check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return "clear", "repeated image but text check was unavailable"
+    recognized = re.sub(r"\s+", "", (text.stdout or b"").decode("utf-8", errors="replace")).casefold()
+    slate_phrases = (
+        "无信号", "暂无信号", "信号中断", "无节目", "节目已结束", "频道暂时中断",
+        "正在维护", "稍后回来", "敬请期待", "广告倒计时", "广告时间", "广告招商",
+        "扫码关注", "扫描二维码", "请扫码观看", "下载客户端",
+        "no signal", "no programme", "no program", "technical difficulties", "back shortly",
+    )
+    normalized_phrases = [re.sub(r"\s+", "", phrase).casefold() for phrase in slate_phrases]
+    matched = next((phrase for phrase, normalized in zip(slate_phrases, normalized_phrases)
+                    if normalized in recognized), None)
+    if matched:
+        return "confirmed_placeholder", f"repeated frame contains placeholder text: {matched}"
+    return "clear", "repeated image lacks a recognized placeholder message"
+
+
+def decode_video(item, timeout, user_agent, known_channel_labels=None, headers=None):
     """Probe video metadata and retry HLS decoding with more tolerant settings."""
     item.video_ok = False
     item.video_probe_status = "not_run"
     item.video_probe_attempts = 0
     item.content_identity_status = "not_checked"
     item.content_identity_reason = ""
+    item.placeholder_status = "not_checked"
+    item.placeholder_reason = ""
     probe = shutil.which("ffprobe")
     decoder = shutil.which("ffmpeg")
     if not probe or not decoder:
@@ -221,6 +318,7 @@ def decode_video(item, timeout, user_agent, known_channel_labels=None):
             "-probesize", profile["probe_size"],
             "-analyzeduration", profile["analyze_duration"],
         ]
+        add_ffmpeg_headers(options, headers)
         if profile["reconnect"]:
             options.extend([
                 "-reconnect", "1",
@@ -293,9 +391,10 @@ def decode_video(item, timeout, user_agent, known_channel_labels=None):
             if decoded.returncode == 0 and frames and max(frames) >= 1:
                 item.video_ok = True
                 item.video_probe_status = "passed_retry" if profile["reconnect"] else "passed"
-                status, reason = verify_channel_watermark(item, timeout, user_agent, known_channel_labels)
+                status, reason = verify_channel_watermark(item, timeout, user_agent, known_channel_labels, headers)
                 item.content_identity_status = status
                 item.content_identity_reason = reason
+                item.placeholder_status, item.placeholder_reason = detect_placeholder(url, timeout, user_agent, headers)
                 if status == "mismatch":
                     item.identity_reason = reason
                 return item

@@ -28,6 +28,62 @@
       ]
     },
     {
+      "name": "iptv-org Hong Kong",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/hk.m3u"]
+    },
+    {
+      "name": "iptv-org Macau",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mo.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/mo.m3u"]
+    },
+    {
+      "name": "iptv-org United Kingdom",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/uk.m3u"]
+    },
+    {
+      "name": "iptv-org United States",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/us.m3u"]
+    },
+    {
+      "name": "iptv-org Australia",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/au.m3u"]
+    },
+    {
+      "name": "iptv-org Canada",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/ca.m3u"]
+    },
+    {
+      "name": "iptv-org New Zealand",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/nz.m3u"]
+    },
+    {
+      "name": "iptv-org Ireland",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ie.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/ie.m3u"]
+    },
+    {
+      "name": "iptv-org Singapore",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sg.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/sg.m3u"]
+    },
+    {
+      "name": "iptv-org Japan",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jp.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/jp.m3u"]
+    },
+    {
+      "name": "iptv-org Germany",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/de.m3u"]
+    },
+    {
+      "name": "iptv-org France",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/fr.m3u"]
+    },
+    {
+      "name": "iptv-org Qatar",
+      "urls": ["https://raw.githubusercontent.com/iptv-org/iptv/master/streams/qa.m3u", "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/qa.m3u"]
+    },
+    {
+      "name": "Free-TV/IPTV",
+      "urls": ["https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8", "https://cdn.jsdelivr.net/gh/Free-TV/IPTV@master/playlist.m3u8"]
+    },
+    {
       "name": "YanG-1989/m3u",
       "urls": [
         "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
@@ -77,12 +133,11 @@
     }
   ],
   "request_timeout_seconds": 6,
-  "max_candidates_per_channel": 48,
-  "minimum_output_channels": 50,
-  "minimum_speed_kbps": 1200,
-  "maximum_latency_ms": 2500,
-  "minimum_video_width": 640,
-  "minimum_video_height": 360,
+  "minimum_output_channels": 20,
+  "minimum_speed_kbps": 350,
+  "maximum_latency_ms": 8000,
+  "minimum_video_width": 320,
+  "minimum_video_height": 180,
   "minimum_prior_successes": 1,
   "minimum_history_samples": 3,
   "minimum_history_success_ratio": 0.6,

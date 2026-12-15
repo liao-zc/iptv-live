@@ -3,7 +3,13 @@
 主订阅：`https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u`
 备用订阅：`https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u`
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 15:22:27**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 16:17:20**。
+
+频道范围：CCTV、全国主要卫视、港澳台和国际主流频道。频道目录在 `config/channel_catalog.json`；目录外的频道不会进入主播放列表。每个频道使用统一的 `tvg-id` 和单一台标；无可用台标时暂不发布该频道。收录所有通过筛查的不同 HTTP(S) 地址，并优先排列不同上游。
+
+EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`、`https://assets.livednow.com/epg.xml`。播放列表按历史成功率、延迟和实测速率排序，并包含 VLC 网络缓存提示；定时检查会探测 HLS 媒体、解码画面，并过滤确认的黑屏、无信号和带占位提示的循环画面。
+
+每次更新会生成 `reports/epg-coverage.json`，列出有节目单和缺少节目单的频道。
 
 ## 其他直播源订阅入口：
 
@@ -24,4 +30,6 @@
 | Guovin/TV | [M3U](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
 | iptv-org 中国 | [M3U](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-12-08 08:10:59 |
 | iptv-org 台湾 | [M3U](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 2026-12-07 08:12:45 |
+| iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2026-12-15 08:13:21 |
+| Free-TV/IPTV | [M3U](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | 2026-11-29 13:13:28 |
 | YanG-1989/m3u | [M3U](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |

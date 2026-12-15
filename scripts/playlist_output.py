@@ -6,7 +6,8 @@ def attr(value):
 
 
 def write_one(target, items, disabled, sort_key):
-    lines = ['#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml.gz,https://assets.livednow.com/epg.xml"']
+    epg_urls = "https://live.fanmingming.cn/e.xml,https://epg.112114.xyz/pp.xml.gz,https://assets.livednow.com/epg.xml"
+    lines = [f'#EXTM3U x-tvg-url="{epg_urls}" url-tvg="{epg_urls}"']
     if disabled:
         lines.extend(["", "# Disabled candidates are retried automatically every run."])
 
@@ -16,10 +17,11 @@ def write_one(target, items, disabled, sort_key):
     records.sort(key=lambda record: (sort_key(record[0]), record[1], record[0].source, record[0].url))
     used_active_urls = set()
     for item, is_disabled in records:
-        if not is_disabled and item.url in used_active_urls:
+        marker = (item.url, tuple(sorted(item.headers.items())))
+        if not is_disabled and marker in used_active_urls:
             continue
         if not is_disabled:
-            used_active_urls.add(item.url)
+            used_active_urls.add(marker)
 
         prefix = "#DISABLED-EXTINF" if is_disabled else "#EXTINF"
         info = f'{prefix}:-1 tvg-id="{attr(item.tvg_id or item.name)}" tvg-name="{attr(item.name)}"'
@@ -32,15 +34,22 @@ def write_one(target, items, disabled, sort_key):
             lines.extend([
                 f'# APTV-DISABLED channel="{attr(item.name)}" source="{attr(item.source)}" identity-sources="{attr(supporting_sources)}" reason="{attr(reason)}"',
                 info,
-                f'#DISABLED-URL:{item.url}',
             ])
+            for key, value in item.headers.items():
+                option = "http-user-agent" if key.casefold() == "user-agent" else "http-referrer"
+                lines.append(f"#EXTVLCOPT:{option}={value}")
+            lines.append(f'#DISABLED-URL:{item.url}')
         else:
             supporting_sources = ",".join(item.supporting_sources)
             lines.extend([
                 f'# APTV-SOURCE name="{attr(item.source)}" identity-sources="{attr(supporting_sources)}"',
+                "#EXTVLCOPT:network-caching=5000",
                 info,
-                item.url,
             ])
+            for key, value in item.headers.items():
+                option = "http-user-agent" if key.casefold() == "user-agent" else "http-referrer"
+                lines.append(f"#EXTVLCOPT:{option}={value}")
+            lines.append(item.url)
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(target.suffix + ".tmp")
     temporary.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
@@ -49,11 +58,14 @@ def write_one(target, items, disabled, sort_key):
 
 def write_playlists(root, selected, disabled, sort_key):
     adult_group = "成人频道"
-    public_excluded_groups = {adult_group, "鍦版柟棰戦亾", "\u5176\u4ed6\u9891\u9053"}
+    public_excluded_groups = {adult_group, "地方频道", "其他频道"}
     adult_selected = [item for item in selected if item.group == adult_group]
     adult_disabled = [item for item in disabled if item.group == adult_group]
     # Adult and local channel records belong outside the public playlist.
     public_selected = [item for item in selected if item.group not in public_excluded_groups]
     public_disabled = [item for item in disabled if item.group not in public_excluded_groups]
     write_one(root / "IPTV_ALL.m3u", public_selected, public_disabled, sort_key)
-    write_one(root / "IPTV_ADULT.m3u", adult_selected, adult_disabled, sort_key)
+    # Adult-channel discovery is intentionally separate. An empty result from
+    # the public catalog must never erase a previously maintained adult list.
+    if adult_selected or adult_disabled:
+        write_one(root / "IPTV_ADULT.m3u", adult_selected, adult_disabled, sort_key)

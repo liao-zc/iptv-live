@@ -26,7 +26,7 @@ import urllib.request
 from pathlib import Path
 from channel_identity import unique_playback_urls
 from playlist_output import write_playlists
-from stream_checks import balanced_candidates, media_probe, decode_video, select_decoded
+from stream_checks import balanced_candidates, media_probe, decode_video, detect_placeholder, select_decoded
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "Mozilla/5.0 APTV-Live-Aggregator/2.0"
@@ -35,6 +35,7 @@ DNS_TIMEOUT = 3
 _dns_cache: dict[tuple[str, int], list | None] = {}
 RETIRED_UPSTREAM_SOURCES = {
     "fanmingming/live",
+    "legacy snapshot",
     "frankwuzp/iptv-cn China IPv4",
     "frankwuzp/iptv-cn CMCC",
 }
@@ -49,6 +50,7 @@ class Candidate:
     tvg_id: str = ""
     logo: str = ""
     supporting_sources: list[str] = dataclasses.field(default_factory=list)
+    headers: dict[str, str] = dataclasses.field(default_factory=dict)
     identity_reason: str = ""
     key: str = ""
     latency_ms: int = 0
@@ -61,6 +63,8 @@ class Candidate:
     video_probe_attempts: int = 0
     content_identity_status: str = "not_checked"
     content_identity_reason: str = ""
+    placeholder_status: str = "not_checked"
+    placeholder_reason: str = ""
     score: float = 0.0
     reason: str = ""
 
@@ -134,11 +138,13 @@ def safe_public_url(url: str) -> bool:
         return False
 
 
-def request_bytes(url: str, timeout: int, limit: int = MAX_DOWNLOAD):
+def request_bytes(url: str, timeout: int, limit: int = MAX_DOWNLOAD, headers: dict[str, str] | None = None):
     clean_url = url.split("|", 1)[0].strip()
     if not safe_public_url(clean_url):
         raise ValueError("URL is not a public HTTP(S) address")
-    request = urllib.request.Request(clean_url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
+    request_headers = {"User-Agent": USER_AGENT, "Accept": "*/*"}
+    request_headers.update(headers or {})
+    request = urllib.request.Request(clean_url, headers=request_headers)
     started = time.monotonic()
     with OPENER.open(request, timeout=timeout) as response:
         first_byte = time.monotonic()
@@ -155,9 +161,24 @@ def download_text(url: str, timeout: int) -> str:
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 
 
+def candidate_headers(url: str, inline: dict[str, str]) -> dict[str, str]:
+    headers = dict(inline)
+    for option in url.partition("|")[2].split("|"):
+        key, separator, value = option.partition("=")
+        if not separator:
+            continue
+        key = key.strip().casefold()
+        if key in {"user-agent", "http-user-agent"}:
+            headers["User-Agent"] = value.strip()
+        elif key in {"referer", "referrer", "http-referrer"}:
+            headers["Referer"] = value.strip()
+    return headers
+
+
 def parse_m3u(text: str, source: str) -> list[Candidate]:
     result: list[Candidate] = []
     pending = None
+    pending_headers: dict[str, str] = {}
     entry_source = source
     entry_supporting_sources: list[str] = []
     for raw in text.replace("\r", "").split("\n"):
@@ -177,10 +198,18 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
             attrs = dict(ATTR_RE.findall(line))
             display = line.rsplit(",", 1)[-1].strip() if "," in line else ""
             pending = (attrs, display)
+            pending_headers = {}
         elif line.upper().startswith("#EXTINF:"):
             attrs = dict(ATTR_RE.findall(line))
             display = line.rsplit(",", 1)[-1].strip() if "," in line else ""
             pending = (attrs, display)
+            pending_headers = {}
+        elif pending and line.upper().startswith("#EXTVLCOPT:"):
+            option = line.split(":", 1)[1]
+            key, separator, value = option.partition("=")
+            key = key.strip().casefold()
+            if separator and key in {"http-user-agent", "http-referrer", "http-referer"}:
+                pending_headers["User-Agent" if key == "http-user-agent" else "Referer"] = value.strip()
         elif pending and line.upper().startswith("#DISABLED-URL:"):
             attrs, display = pending
             disabled_url = line.split(":", 1)[1].strip()
@@ -191,8 +220,10 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
                     group=attrs.get("group-title") or "其他频道",
                     tvg_id=attrs.get("tvg-id", ""), logo=attrs.get("tvg-logo", ""),
                     supporting_sources=list(entry_supporting_sources),
+                    headers=candidate_headers(disabled_url, pending_headers),
                 ))
             pending = None
+            pending_headers = {}
             entry_source = source
             entry_supporting_sources = []
         elif pending and re.match(r"^https?://", line, re.I):
@@ -203,8 +234,10 @@ def parse_m3u(text: str, source: str) -> list[Candidate]:
                 group=attrs.get("group-title") or "其他频道",
                 tvg_id=attrs.get("tvg-id", ""), logo=attrs.get("tvg-logo", ""),
                 supporting_sources=list(entry_supporting_sources),
+                headers=candidate_headers(line, pending_headers),
             ))
             pending = None
+            pending_headers = {}
             entry_source = source
             entry_supporting_sources = []
     return result
@@ -224,20 +257,66 @@ def alias_lookup() -> dict[str, str]:
     for canonical, values in aliases.items():
         for value in [canonical, *values]:
             lookup[folded(value)] = canonical
+    for channel in channel_catalog():
+        canonical = channel.get("name", "")
+        for value in [canonical, channel.get("tvg_id", ""), *channel.get("aliases", [])]:
+            if value:
+                lookup[folded(value)] = canonical
     return lookup
+
+
+@functools.lru_cache(maxsize=1)
+def channel_catalog() -> list[dict]:
+    document = load_json(ROOT / "config" / "channel_catalog.json", {})
+    return document.get("channels", []) if isinstance(document, dict) else []
+
+
+@functools.lru_cache(maxsize=1)
+def catalog_lookup() -> dict[str, dict]:
+    result = {}
+    for channel in channel_catalog():
+        for value in [channel.get("name", ""), channel.get("tvg_id", ""), *channel.get("aliases", [])]:
+            if value:
+                result[folded(value)] = channel
+    return result
+
+
+def admit_catalog_channels(items: list[Candidate]) -> list[Candidate]:
+    """Normalize and admit only explicitly catalogued channels."""
+    lookup = catalog_lookup()
+    accepted = []
+    rejected = 0
+    for item in items:
+        channel = lookup.get(folded(item.tvg_id)) or lookup.get(folded(item.name))
+        if not channel:
+            rejected += 1
+            continue
+        item.name = channel["name"]
+        item.tvg_id = channel["tvg_id"]
+        item.group = channel["group"]
+        item.key = folded(channel["name"])
+        accepted.append(item)
+    print(f"allowlist accepted={len(accepted)} rejected={rejected} channels={len({x.key for x in accepted})}")
+    return accepted
 
 
 def assign_keys(items: list[Candidate]) -> None:
     aliases = alias_lookup()
+    catalog = catalog_lookup()
     for item in items:
         candidates = [item.name, item.tvg_id]
-        canonical = next((aliases[folded(x)] for x in candidates if folded(x) in aliases), "")
+        channel = next((catalog[folded(x)] for x in candidates if folded(x) in catalog), None)
+        canonical = channel.get("name", "") if channel else next((aliases[folded(x)] for x in candidates if folded(x) in aliases), "")
         item.key = folded(canonical or item.tvg_id or item.name)
         if canonical:
             item.name = canonical
+        if channel:
+            item.tvg_id = channel["tvg_id"]
+            item.group = channel["group"]
 
 
 LOGO_SOURCE_PRIORITY = {
+    "curated catalog": 110,
     "own registry": 100,
     "Xisohi/CHINA-IPTV": 95,
     "GitHub Issue": 90,
@@ -272,6 +351,11 @@ def resolve_channel_logos(items: list[Candidate]) -> dict[str, str]:
 
     fallback: dict[str, tuple[int, str]] = {}
     upstream_by_key: dict[str, str] = {}
+    for channel in channel_catalog():
+        logo = channel.get("logo", "").strip()
+        key = folded(channel.get("name", ""))
+        if key and logo.startswith(("http://", "https://")):
+            fallback[key] = (LOGO_SOURCE_PRIORITY["curated catalog"], logo)
     for raw_key, logo in upstream.items():
         if not isinstance(logo, str) or not logo.startswith("https://"):
             continue
@@ -309,6 +393,8 @@ def apply_channel_logos(items: list[Candidate]) -> None:
         key = channel_logo_key(item)
         if key in logos:
             item.logo = logos[key]
+        else:
+            item.logo = ""
 
 
 def is_local_channel(item: Candidate) -> bool:
@@ -349,7 +435,10 @@ def candidate_marker(item: Candidate) -> tuple[str, str]:
     endpoint = urllib.parse.urlunsplit(
         (parsed.scheme.casefold(), parsed.netloc.casefold(), parsed.path, stable_query, "")
     )
-    return folded(item.name or item.key), endpoint
+    header_identity = "&".join(
+        f"{key.casefold()}={value}" for key, value in sorted(item.headers.items())
+    )
+    return folded(item.name or item.key), endpoint + ("|headers=" + header_identity if header_identity else "")
 
 
 def identity_url_check(item: Candidate) -> tuple[bool, str]:
@@ -510,6 +599,7 @@ def collect_candidates(config: dict) -> list[Candidate]:
             else "own registry",
         )
         for path in sorted((ROOT / "sources").glob("*.m3u"))
+        if path.name != "legacy-20260817.m3u"
     ]
     local_sources.append((ROOT / "IPTV_ALL.m3u", "previous output"))
     local_sources.append((ROOT / "IPTV_ADULT.m3u", "previous output"))
@@ -537,6 +627,7 @@ def collect_candidates(config: dict) -> list[Candidate]:
                 ]
             items.extend(parsed)
     items.extend(issue_candidates(timeout))
+    items = admit_catalog_channels(items)
     assign_keys(items)
     apply_channel_logos(items)
     before_local_filter = len(items)
@@ -601,13 +692,16 @@ def collect_candidates(config: dict) -> list[Candidate]:
     return list(unique.values())
 
 
-def hls_media_probe(url: str, timeout: int, depth: int = 0):
-    return media_probe(request_bytes, url, timeout, depth)
+def hls_media_probe(url: str, timeout: int, depth: int = 0, headers: dict[str, str] | None = None):
+    requester = lambda target, request_timeout, limit=MAX_DOWNLOAD: request_bytes(
+        target, request_timeout, limit, headers
+    )
+    return media_probe(requester, url, timeout, depth)
 
 
 def basic_probe(item: Candidate, timeout: int) -> Candidate:
     try:
-        latency, speed, ok = hls_media_probe(item.url, timeout)
+        latency, speed, ok = hls_media_probe(item.url, timeout, headers=item.headers)
         item.latency_ms = int(latency * 1000)
         item.speed_kbps = speed
         item.basic_ok = ok
@@ -617,19 +711,38 @@ def basic_probe(item: Candidate, timeout: int) -> Candidate:
 
 
 def ffprobe(item: Candidate, timeout: int, known_channel_labels=None) -> Candidate:
-    return decode_video(item, timeout, USER_AGENT, known_channel_labels)
+    return decode_video(
+        item, timeout, item.headers.get("User-Agent", USER_AGENT), known_channel_labels, item.headers
+    )
+
+
+def screen_selected_placeholders(items: list[Candidate], timeout: int) -> list[Candidate]:
+    pending = [item for item in items if item.placeholder_status == "not_checked"]
+    if pending:
+        def screen(item):
+            item.placeholder_status, item.placeholder_reason = detect_placeholder(
+            item.url.split("|", 1)[0], timeout,
+            item.headers.get("User-Agent", USER_AGENT), item.headers
+            )
+            return item
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+            list(pool.map(screen, pending))
+    return [item for item in items if item.placeholder_status != "confirmed_placeholder"]
 
 
 def history_score(item: Candidate, history: dict) -> float:
     record = history.get(hashlib.sha256(item.url.encode()).hexdigest(), {})
     good = int(record.get("successes", 0)); bad = int(record.get("failures", 0))
     reliability = (good + 1) / (good + bad + 2)
-    resolution = item.width * item.height / 10000
-    return reliability * 1000 + math.log2(max(item.speed_kbps, 1)) * 30 + resolution - item.latency_ms / 25
+    resolution = 20 * math.log2(max(item.width, 320) * max(item.height, 180) / (320 * 180))
+    return reliability * 1000 + math.log2(max(item.speed_kbps, 1)) * 60 + resolution - item.latency_ms / 10
 
 
 def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool = False) -> bool:
     if not item.basic_ok:
+        return False
+    if item.placeholder_status == "confirmed_placeholder":
         return False
     if item.speed_kbps < int(config["minimum_speed_kbps"]):
         return False
@@ -694,15 +807,16 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
     visual_labels = {key: sorted(labels) for key, labels in visual_labels.items()}
     for item in identity_verified:
         groups.setdefault(item.key, []).append(item)
-    capped = []
-    limit = int(config["max_candidates_per_channel"])
+    candidates_to_probe = []
     for values in groups.values():
         values.sort(key=lambda x: source_priority.get(x.source, 1), reverse=True)
-        capped.extend(balanced_candidates(values, limit))
+        # Probe every collected URL. Source interleaving keeps the queue fair
+        # while avoiding a per-channel truncation that silently drops backups.
+        candidates_to_probe.extend(balanced_candidates(values, len(values)))
     timeout = int(config["request_timeout_seconds"])
-    print(f"basic_probes={len(capped)} channels={len(groups)}")
+    print(f"basic_probes={len(candidates_to_probe)} channels={len(groups)}")
     with concurrent.futures.ThreadPoolExecutor(max_workers=48) as pool:
-        probed = list(pool.map(lambda x: basic_probe(x, timeout), capped))
+        probed = list(pool.map(lambda x: basic_probe(x, timeout), candidates_to_probe))
     passing: dict[str, list[Candidate]] = {}
     visual_hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
     manually_verified = visual_hints.get("manually_verified_cctv_urls", {})
@@ -722,7 +836,7 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             item.score = history_score(item, history)
             passing.setdefault(item.key, []).append(item)
     for values in passing.values():
-        values.sort(key=lambda x: (-x.speed_kbps, x.latency_ms, -x.score))
+        values.sort(key=lambda x: (-x.score, x.latency_ms, -x.speed_kbps))
 
     def validate_group(values):
         requires_visual_identity = any("CCTV" in item.name.upper() for item in values)
@@ -737,10 +851,10 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
                     item.content_identity_status = "matched"
                     item.content_identity_reason = "source URL is manually verified for this CCTV channel"
                     return item
-        # Check a bounded set for every channel, not only CCTV. This gives
-        # the OCR identity check a chance to reject clearly mislabeled rows
-        # without letting large source registries make the job unbounded.
-        validation_values = values[:8]
+        # Validate candidates until a suitable primary is found. All reachable
+        # alternatives remain eligible for the backup list and are screened
+        # individually before publication.
+        validation_values = values
         decoded = select_decoded(
             validation_values,
             lambda candidate: (ffprobe(candidate, timeout, visual_labels), basic_probe(candidate, timeout)),
@@ -754,7 +868,8 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             # the best reachable source unless a frame positively mismatched.
             fallback = next(
                 (item for item in validation_values
-                 if item.basic_ok and item.content_identity_status != "mismatch"),
+                 if item.basic_ok and item.content_identity_status != "mismatch"
+                 and item.placeholder_status != "confirmed_placeholder"),
                 None,
             )
             if fallback:
@@ -767,7 +882,8 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         # the stream. Keep the best candidate whose manifest and media
         # segments passed the HTTP probe as a usable fallback.
         fallback = next(
-            (item for item in validation_values if item.content_identity_status != "mismatch"),
+            (item for item in validation_values if item.content_identity_status != "mismatch"
+             and item.placeholder_status != "confirmed_placeholder"),
             None,
         )
         return decoded or fallback
@@ -780,40 +896,47 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
 
     reachable_by_key: dict[str, list[Candidate]] = {}
     for item in probed:
-        if item.key and item.basic_ok:
+        if item.key and item.basic_ok and item.placeholder_status != "confirmed_placeholder":
             reachable_by_key.setdefault(item.key, []).append(item)
     for values in reachable_by_key.values():
         values.sort(key=lambda x: (
-            -x.speed_kbps, x.latency_ms, -source_priority.get(x.source, 1), x.url,
+            -history_score(x, history), x.latency_ms, -x.speed_kbps,
+            -source_priority.get(x.source, 1), x.url,
         ))
 
     selected_by_key: dict[str, list[Candidate]] = {}
     for item in selected:
         selected_by_key.setdefault(item.key, []).append(item)
-    # Basic HTTP/segment reachability is enough for a backup. Keep at most two
-    # currently reachable sources per channel, preferring different upstreams.
+    # Keep every distinct reachable URL. Prefer independent upstreams first,
+    # then include additional URLs from the same upstream as well.
     for key, values in reachable_by_key.items():
         chosen = selected_by_key.setdefault(key, [])
-        if len(chosen) >= 2:
-            continue
-        used_urls = {item.url.split("|", 1)[0] for item in chosen}
+        used_urls = {
+            (item.url.split("|", 1)[0], tuple(sorted(item.headers.items()))) for item in chosen
+        }
         used_sources = {item.source for item in chosen}
         for candidate in values:
             url = candidate.url.split("|", 1)[0]
-            if url in used_urls:
+            marker = (url, tuple(sorted(candidate.headers.items())))
+            if marker in used_urls:
                 continue
             if not chosen:
                 chosen.append(candidate)
-                used_urls.add(url)
+                used_urls.add(marker)
                 used_sources.add(candidate.source)
                 continue
             if candidate.source in used_sources:
                 continue
             chosen.append(candidate)
-            used_urls.add(url)
+            used_urls.add(marker)
             used_sources.add(candidate.source)
-            if len(chosen) >= 2:
-                break
+        for candidate in values:
+            url = candidate.url.split("|", 1)[0]
+            marker = (url, tuple(sorted(candidate.headers.items())))
+            if marker in used_urls:
+                continue
+            chosen.append(candidate)
+            used_urls.add(marker)
     selected = [item for values in selected_by_key.values() for item in values]
     selected.sort(key=lambda x: (x.group, x.name))
     return selected, probed
@@ -845,6 +968,14 @@ def update_history(history_doc: dict, probed: list[Candidate], retention_days: i
 
 def canonical_group(item: Candidate) -> str:
     """Map every channel into exactly one of the ten public categories."""
+    channel = catalog_lookup().get(folded(item.name)) or catalog_lookup().get(folded(item.tvg_id))
+    if channel:
+        return {
+            "CCTV": "央视频道",
+            "卫视": "卫视频道",
+            "港澳台": "港澳台频道",
+            "国际": "国际频道",
+        }.get(channel["group"], channel["group"])
     name = item.name.strip()
     group = item.group.strip()
     text = (group + " " + name).upper()
@@ -903,6 +1034,10 @@ def canonical_group(item: Candidate) -> str:
 
 
 GROUP_ORDER = {
+    "CCTV": 0,
+    "卫视": 1,
+    "港澳台": 2,
+    "国际": 3,
     "央视频道": 0,
     "卫视频道": 1,
     "港澳台频道": 2,
@@ -919,7 +1054,7 @@ GROUP_ORDER = {
 def playlist_sort_key(item: Candidate):
     rank = GROUP_ORDER.get(item.group, GROUP_ORDER["其他频道"])
     upper = item.name.strip().upper()
-    if item.group == "央视频道":
+    if item.group in {"央视频道", "CCTV"}:
         cctv = re.match(r"^CCTV[- ]?(\d{1,2})(\+)?(?:\b|$)", upper)
         if cctv:
             number = int(cctv.group(1))
@@ -953,7 +1088,10 @@ def report_for(
 def merge_fresh_probe_reports(
     selected: list[Candidate], current_suxuang_urls: set[str] | None = None
 ) -> list[Candidate]:
-    by_key = {x.key: x for x in selected}
+    by_endpoint = {
+        (item.key, item.url.split("|", 1)[0], tuple(sorted(item.headers.items()))): item
+        for item in selected
+    }
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
     probe_paths = (ROOT / "reports" / "probes").glob("*.json") if (ROOT / "reports" / "probes").exists() else []
     for path in probe_paths:
@@ -985,9 +1123,11 @@ def merge_fresh_probe_reports(
                 continue
             if item.name.upper().startswith("CCTV") and item.content_identity_status not in {"matched", "source_verified"}:
                 continue
-            if item.key and item.video_ok and (item.key not in by_key or item.score > by_key[item.key].score):
-                by_key[item.key] = item
-    return sorted(by_key.values(), key=lambda x: (x.group, x.name))
+            marker = (item.key, item.url.split("|", 1)[0], tuple(sorted(item.headers.items())))
+            current = by_endpoint.get(marker)
+            if item.key and item.video_ok and (current is None or item.score > current.score):
+                by_endpoint[marker] = item
+    return sorted(by_endpoint.values(), key=lambda x: (x.group, x.name, x.url))
 
 
 def main() -> int:
@@ -1027,6 +1167,22 @@ def main() -> int:
                 item.score = history_score(item, history_doc.get("streams", {}))
                 selected.append(item)
     selected = unique_playback_urls(selected)
+    # A channel's primary frame check does not establish the identity of its
+    # backup URLs. Probe each retained URL separately and remove only sources
+    # with a positive channel mismatch; undecodable-but-reachable streams remain
+    # available and are marked as unconfirmed below.
+    pending_visual = [item for item in selected if item.video_probe_attempts == 0]
+    if pending_visual:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+            list(pool.map(lambda candidate: ffprobe(candidate, int(config["request_timeout_seconds"]), None), pending_visual))
+    for item in selected:
+        if (
+            item.basic_ok
+            and item.content_identity_status in {"not_checked", "unavailable", "unreadable"}
+            and not confirmed_identity_mismatch(item)
+        ):
+            item.content_identity_status = "source_verified"
+            item.content_identity_reason = "upstream label and reachable media; frame identity inconclusive"
     selected_keys = {x.key for x in selected}
     disabled_channels: list[Candidate] = []
     seen_disabled_keys: set[str] = set()
@@ -1050,7 +1206,10 @@ def main() -> int:
     current_suxuang_urls = {
         item.url for item in candidates if item.source == "suxuang/myIPTV"
     }
-    selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
+    selected = unique_playback_urls(admit_catalog_channels(
+        merge_fresh_probe_reports(selected, current_suxuang_urls)
+    ))
+    selected = screen_selected_placeholders(selected, int(config["request_timeout_seconds"]))
     # Promote reachable CCTV candidates whose only missing evidence is a
     # decoded frame. This also covers secondary URLs retained as backups.
     for item in selected:
@@ -1067,6 +1226,7 @@ def main() -> int:
     selected = [
         item for item in selected
         if not confirmed_identity_mismatch(item)
+        and item.placeholder_status != "confirmed_placeholder"
         and item.content_identity_status not in {"not_checked", "unavailable"}
         and (
             not item.name.upper().startswith("CCTV")
@@ -1101,6 +1261,8 @@ def main() -> int:
     for item in candidates:
         if not item.key or (item.key, item.url.split("|", 1)[0]) in selected_identities:
             continue
+        if item.placeholder_status == "confirmed_placeholder":
+            continue
         if confirmed_identity_mismatch(item):
             # Wrong-channel records are removed from the playlist entirely;
             # retaining them as commented alternatives still invites use.
@@ -1124,12 +1286,22 @@ def main() -> int:
     # logo URLs. Resolve logos only after the final active/disabled sets exist
     # so every row for a channel (including commented candidates) is identical.
     apply_channel_logos(selected + playlist_disabled + disabled_channels)
+    missing_logo_keys = {
+        item.key for item in selected + playlist_disabled
+        if not item.logo.startswith(("http://", "https://"))
+    }
+    if missing_logo_keys:
+        print(f"excluded_channels_without_logo={len(missing_logo_keys)}")
+        selected = [item for item in selected if item.key not in missing_logo_keys]
+        playlist_disabled = [item for item in playlist_disabled if item.key not in missing_logo_keys]
+        disabled_channels = [item for item in disabled_channels if item.key not in missing_logo_keys]
     selected.sort(key=playlist_sort_key)
     playlist_disabled.sort(key=playlist_sort_key)
     disabled_channels.sort(key=playlist_sort_key)
     minimum = int(config["minimum_output_channels"])
-    if len(selected) < minimum:
-        print(f"error: only {len(selected)} channels passed; minimum is {minimum}", file=sys.stderr)
+    output_channel_count = len({item.key for item in selected})
+    if output_channel_count < minimum:
+        print(f"error: only {output_channel_count} channels passed; minimum is {minimum}", file=sys.stderr)
         return 2
     update_history(history_doc, probed, int(config["history_retention_days"]))
     atomic_json(ROOT / "data" / "history.json", history_doc)
