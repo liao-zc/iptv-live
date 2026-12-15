@@ -1,16 +1,16 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml.gz,https://assets.livednow.com/epg.xml"
 
 # Disabled candidates are retried automatically every run.
-# APTV-DISABLED channel="CCTV-1" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-1" source="Guovin/TV" identity-sources="Guovin/TV" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="央视频道",CCTV-1
 #DISABLED-URL:http://198.204.228.26/live/cctv1hd.m3u8
-# APTV-DISABLED channel="CCTV-1" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-1" source="Guovin/TV" identity-sources="Guovin/TV" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="央视频道",CCTV-1
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
-# APTV-DISABLED channel="CCTV-1" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-1" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="央视频道",CCTV-1
 #DISABLED-URL:http://173.208.212.130:8181/720p/cctv1.m3u8
-# APTV-DISABLED channel="CCTV-1" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-1" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="央视频道",CCTV-1
 #DISABLED-URL:http://204.12.221.218:8181/3m1080p/cctv1.m3u8
 # APTV-DISABLED channel="CCTV-1" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
@@ -76,13 +76,13 @@
 # APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="央视频道",CCTV-2
 #DISABLED-URL:http://107.150.60.122/live/cctv2hd.m3u8
-# APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="央视频道",CCTV-2
 #DISABLED-URL:http://192.151.150.154/live/cctv2hd.m3u8
 # APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="央视频道",CCTV-2
 #DISABLED-URL:http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-# APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,iptv-org China" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://live.fanmingming.cn/tv/CCTV2.png" group-title="央视频道",CCTV-2
 #DISABLED-URL:http://74.91.26.218:82/live/cctv2hd.m3u8
 # APTV-DISABLED channel="CCTV-2" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
@@ -205,7 +205,7 @@
 # APTV-DISABLED channel="CCTV-4" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="央视频道",CCTV-4
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
-# APTV-DISABLED channel="CCTV-4" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-4" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="央视频道",CCTV-4
 #DISABLED-URL:http://107.150.60.122/live/cctv4hd.m3u8
 # APTV-DISABLED channel="CCTV-4" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: same endpoint is listed for conflicting channel identities (CCTV4, CCTV4ASIACNSD)"
@@ -268,7 +268,7 @@
 # APTV-DISABLED channel="CCTV-4 Asia (720p)" source="iptv-org China" identity-sources="iptv-org China" reason="identity check: same endpoint is listed for conflicting channel identities (CCTV4, CCTV4ASIACNSD)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 Asia (720p)" group-title="央视频道",CCTV-4 Asia (720p)
 #DISABLED-URL:http://74.91.26.218:82/live/cctv4hd.m3u8
-# APTV-DISABLED channel="CCTV-4 Europe" source="iptv-org China" identity-sources="iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: 二征订 六 OHO BEY 7 EEE < 7 + OX BIN KIT =)"
+# APTV-DISABLED channel="CCTV-4 Europe" source="iptv-org China" identity-sources="iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 Europe" group-title="央视频道",CCTV-4 Europe
 #DISABLED-URL:https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 # APTV-DISABLED channel="CCTV-5" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -343,7 +343,7 @@
 # APTV-DISABLED channel="CCTV-5+" source="Guovin/TV" identity-sources="Guovin/TV,vbskycn/iptv" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="央视频道",CCTV-5+
 #DISABLED-URL:http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-# APTV-DISABLED channel="CCTV-5+" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-5+" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="央视频道",CCTV-5+
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 # APTV-DISABLED channel="CCTV-5+" source="Guovin/TV" identity-sources="Guovin/TV,iptv-org China" reason="probe failed"
@@ -394,7 +394,7 @@
 # APTV-DISABLED channel="CCTV-5+" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="6" tvg-name="CCTV-5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png" group-title="央视频道",CCTV-5+
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv5phd8m/8000000/mnf.m3u8
-# APTV-DISABLED channel="CCTV-6" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-6" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: —&quot;S)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="央视频道",CCTV-6
 #DISABLED-URL:http://198.204.228.26/live/cctv6hd.m3u8
 # APTV-DISABLED channel="CCTV-6" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,iptv-org China" reason="identity check: CCTV watermark OCR timed out"
@@ -406,7 +406,7 @@
 # APTV-DISABLED channel="CCTV-6" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,iptv-org China" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="央视频道",CCTV-6
 #DISABLED-URL:http://69.30.245.50/live/cctv6.m3u8
-# APTV-DISABLED channel="CCTV-6" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: <A IED)"
+# APTV-DISABLED channel="CCTV-6" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://live.fanmingming.cn/tv/CCTV6.png" group-title="央视频道",CCTV-6
 #DISABLED-URL:http://74.91.26.218:82/live/cctv6hd.m3u8
 # APTV-DISABLED channel="CCTV-6" source="Xisohi/CHINA-IPTV" identity-sources="Xisohi/CHINA-IPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -520,10 +520,10 @@
 # APTV-DISABLED channel="CCTV-7" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="8" tvg-name="CCTV-7" tvg-logo="https://live.fanmingming.cn/tv/CCTV7.png" group-title="央视频道",CCTV-7
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv7hd8m/8000000/mnf.m3u8
-# APTV-DISABLED channel="CCTV-8" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-8" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png" group-title="央视频道",CCTV-8
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
-# APTV-DISABLED channel="CCTV-8" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-8" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png" group-title="央视频道",CCTV-8
 #DISABLED-URL:http://173.208.212.130:8181/720p/cctv8.m3u8
 # APTV-DISABLED channel="CCTV-8" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
@@ -595,7 +595,7 @@
 # APTV-DISABLED channel="CCTV-9" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png" group-title="央视频道",CCTV-9
 #DISABLED-URL:http://192.151.150.154/live/cctv9hd.m3u8
-# APTV-DISABLED channel="CCTV-9" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-9" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png" group-title="央视频道",CCTV-9
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 # APTV-DISABLED channel="CCTV-9" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
@@ -676,10 +676,10 @@
 # APTV-DISABLED channel="CCTV-10" source="Guovin/TV" identity-sources="Guovin/TV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="央视频道",CCTV-10
 #DISABLED-URL:http://bztv.tvbus.cc:8081/cdnlive/cctv10.m3u8
-# APTV-DISABLED channel="CCTV-10" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-10" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="央视频道",CCTV-10
 #DISABLED-URL:http://204.12.221.218:8181/3m1080p/cctv10.m3u8
-# APTV-DISABLED channel="CCTV-10" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-10" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="央视频道",CCTV-10
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 # APTV-DISABLED channel="CCTV-10" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,iptv-org China" reason="identity check: CCTV watermark OCR timed out"
@@ -727,16 +727,16 @@
 # APTV-DISABLED channel="CCTV-10" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="11" tvg-name="CCTV-10" tvg-logo="https://live.fanmingming.cn/tv/CCTV10.png" group-title="央视频道",CCTV-10
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv10hd8m/8000000/mnf.m3u8
-# APTV-DISABLED channel="CCTV-10 (576i)" source="iptv-org China" identity-sources="iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: TAM)"
+# APTV-DISABLED channel="CCTV-10 (576i)" source="iptv-org China" identity-sources="iptv-org China" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10 (576i)" group-title="央视频道",CCTV-10 (576i)
 #DISABLED-URL:https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-# APTV-DISABLED channel="CCTV-11" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-11" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="央视频道",CCTV-11
 #DISABLED-URL:http://198.204.228.26/live/cctv11hd.m3u8
 # APTV-DISABLED channel="CCTV-11" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="央视频道",CCTV-11
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
-# APTV-DISABLED channel="CCTV-11" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-11" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://live.fanmingming.cn/tv/CCTV11.png" group-title="央视频道",CCTV-11
 #DISABLED-URL:http://204.12.221.218:8181/3m1080p/cctv11.m3u8
 # APTV-DISABLED channel="CCTV-11" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
@@ -928,10 +928,10 @@
 # APTV-DISABLED channel="CCTV13 540" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CCTV13 540" tvg-name="CCTV13 540" group-title="央视频道",CCTV13 540
 #DISABLED-URL:http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225617/index.m3u8
-# APTV-DISABLED channel="CCTV-14" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-14" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://live.fanmingming.cn/tv/CCTV14.png" group-title="央视频道",CCTV-14
 #DISABLED-URL:http://198.204.228.26/live/cctv14hd.m3u8
-# APTV-DISABLED channel="CCTV-14" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-14" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://live.fanmingming.cn/tv/CCTV14.png" group-title="央视频道",CCTV-14
 #DISABLED-URL:http://204.12.221.218:8181/3m1080p/cctv14.m3u8
 # APTV-DISABLED channel="CCTV-14" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
@@ -985,7 +985,7 @@
 # APTV-DISABLED channel="CCTV-14" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="15" tvg-name="CCTV-14" tvg-logo="https://live.fanmingming.cn/tv/CCTV14.png" group-title="央视频道",CCTV-14
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctvsehd8m/8000000/mnf.m3u8
-# APTV-DISABLED channel="CCTV-15" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-15" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="央视频道",CCTV-15
 #DISABLED-URL:http://198.204.228.26/live/cctv15hd.m3u8
 # APTV-DISABLED channel="CCTV-15" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -997,7 +997,7 @@
 # APTV-DISABLED channel="CCTV-15" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="央视频道",CCTV-15
 #DISABLED-URL:https://www.freetv.top/migu/673168223.m3u8?migutoken=4e8d5766579c6bef231494cabd07e5b49d965804790214280c9791e4c331fd90311cb62ea43d3a1899229bfa57be4afe5a567b32a6b78153fc9a9801e28a39435e078b48c211e71d6083519be4
-# APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="央视频道",CCTV-15
 #DISABLED-URL:http://204.12.221.218:8181/3m1080p/cctv15.m3u8
 # APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
@@ -1006,7 +1006,7 @@
 # APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="央视频道",CCTV-15
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
-# APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: €€TV/15) SS)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://live.fanmingming.cn/tv/CCTV15.png" group-title="央视频道",CCTV-15
 #DISABLED-URL:http://74.91.26.218:82/live/cctv15hd.m3u8
 # APTV-DISABLED channel="CCTV-15" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
@@ -1075,7 +1075,7 @@
 # APTV-DISABLED channel="CCTV-16" source="Guovin/TV" identity-sources="Guovin/TV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="央视频道",CCTV-16
 #DISABLED-URL:http://207.56.13.146:81/cdnlive/cctv16.m3u8
-# APTV-DISABLED channel="CCTV-16" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
+# APTV-DISABLED channel="CCTV-16" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="央视频道",CCTV-16
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 # APTV-DISABLED channel="CCTV-16" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -1153,10 +1153,10 @@
 # APTV-DISABLED channel="CCTV-16" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="17" tvg-name="CCTV-16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="央视频道",CCTV-16
 #DISABLED-URL:http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227510/index.m3u8
-# APTV-DISABLED channel="CCTV-17" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-17" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="央视频道",CCTV-17
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-# APTV-DISABLED channel="CCTV-17" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: CCTV watermark OCR timed out"
+# APTV-DISABLED channel="CCTV-17" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://live.fanmingming.cn/tv/CCTV17.png" group-title="央视频道",CCTV-17
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
 # APTV-DISABLED channel="CCTV-17" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: empty)"
@@ -1258,7 +1258,7 @@
 # APTV-DISABLED channel="CCTV8K" source="Xisohi/CHINA-IPTV" identity-sources="Xisohi/CHINA-IPTV,zzzzzhy/CHINA-IPTV unicast" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CCTV8K" tvg-name="CCTV8K" tvg-logo="https://live.fanmingming.cn/tv/CCTV8K.png" group-title="央视频道",CCTV8K
 #DISABLED-URL:http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
-# APTV-DISABLED channel="CCTV-8K (1080p)" source="iptv-org China" identity-sources="iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: EGG 8K， = |)"
+# APTV-DISABLED channel="CCTV-8K (1080p)" source="iptv-org China" identity-sources="iptv-org China" reason="identity check: no CCTV watermark was recognized (OCR: GE EEE TA)"
 #DISABLED-EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-name="CCTV-8K (1080p)" tvg-logo="https://live.fanmingming.cn/tv/CCTV8K.png" group-title="央视频道",CCTV-8K (1080p)
 #DISABLED-URL:http://192.151.150.154/live/cctv8k.m3u8
 # APTV-DISABLED channel="CCTV8K" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -1410,13 +1410,13 @@
 #DISABLED-URL:https://zby.130519.xyz/PLTV/11/224/3221226153/index.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CETV1.png" group-title="央视频道",CETV-1
-http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
+http://198.204.228.26/live/cetv1hd.m3u8
 # APTV-DISABLED channel="CETV-1" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CETV1.png" group-title="央视频道",CETV-1
 #DISABLED-URL:http://120.76.248.139/live/bfgd/4200000135.m3u8
 # APTV-DISABLED channel="CETV-1" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CETV1.png" group-title="央视频道",CETV-1
-#DISABLED-URL:http://198.204.228.26/live/cetv1hd.m3u8
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 # APTV-DISABLED channel="CETV-1" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CETV1.png" group-title="央视频道",CETV-1
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
@@ -1503,13 +1503,13 @@ http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cetv2hd4mc/4000000/mnf.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" tvg-logo="https://live.fanmingming.cn/tv/CETV3.png" group-title="央视频道",CETV-3
-http://107.150.60.122/live/cetv3.m3u8
+http://198.204.228.26/live/cetv3.m3u8
 # APTV-SOURCE name="iptv-org China" identity-sources="iptv-org China"
 #EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="CETV-3" tvg-logo="https://live.fanmingming.cn/tv/CETV3.png" group-title="央视频道",CETV-3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 # APTV-DISABLED channel="CETV-3" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" tvg-logo="https://live.fanmingming.cn/tv/CETV3.png" group-title="央视频道",CETV-3
-#DISABLED-URL:http://198.204.228.26/live/cetv3.m3u8
+#DISABLED-URL:http://107.150.60.122/live/cetv3.m3u8
 # APTV-DISABLED channel="CETV-3" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,zzzzzhy/CHINA-IPTV unicast" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" tvg-logo="https://live.fanmingming.cn/tv/CETV3.png" group-title="央视频道",CETV-3
 #DISABLED-URL:http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226577/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EhE2Z89HKgsQOlN9opVn1iw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNN03yUnk4zBVk1bynPPL3hZ%2CEND
@@ -1567,9 +1567,9 @@ http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 # APTV-DISABLED channel="CGNT 新闻频道" source="hujingguang/ChinaIPTV" identity-sources="hujingguang/ChinaIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (CGTN, CGTNNEWS)"
 #DISABLED-EXTINF:-1 tvg-id="CGTN-News" tvg-name="CGNT 新闻频道" group-title="央视频道",CGNT 新闻频道
 #DISABLED-URL:https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-# APTV-SOURCE name="vbskycn/iptv" identity-sources="iptv-org China,suxuang/myIPTV,vbskycn/iptv"
+# APTV-SOURCE name="vbskycn/iptv" identity-sources="suxuang/myIPTV,vbskycn/iptv"
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN
-https://0472.org/hls/cgtn.m3u8
+http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 # APTV-DISABLED channel="CGTN" source="Xisohi/CHINA-IPTV" identity-sources="Xisohi/CHINA-IPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN
 #DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001058/index.m3u8
@@ -1597,9 +1597,9 @@ https://0472.org/hls/cgtn.m3u8
 # APTV-DISABLED channel="CGTN" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (CGTN, CGTNNEWS)"
 #DISABLED-EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN
 #DISABLED-URL:https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-# APTV-DISABLED channel="CGTN" source="vbskycn/iptv" identity-sources="suxuang/myIPTV,vbskycn/iptv" reason="not selected (slower or lower rank)"
+# APTV-DISABLED channel="CGTN" source="vbskycn/iptv" identity-sources="iptv-org China,suxuang/myIPTV,vbskycn/iptv" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN
-#DISABLED-URL:http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#DISABLED-URL:https://0472.org/hls/cgtn.m3u8
 # APTV-DISABLED channel="CGTN" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="25" tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN
 #DISABLED-URL:http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000148
@@ -1950,13 +1950,13 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dszn
 #DISABLED-URL:http://t.061899.xyz/tl/tl.php?id=qhws
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.cn/tv/风云音乐.png" group-title="央视频道",风云音乐
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 # APTV-DISABLED channel="风云音乐" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.cn/tv/风云音乐.png" group-title="央视频道",风云音乐
 #DISABLED-URL:http://207.56.13.146:81/cdnlive/fyyy.m3u8
 # APTV-DISABLED channel="风云音乐" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.cn/tv/风云音乐.png" group-title="央视频道",风云音乐
-#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
 # APTV-DISABLED channel="风云音乐" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.cn/tv/风云音乐.png" group-title="央视频道",风云音乐
 #DISABLED-URL:https://hls-gateway.vpstv.net/streams/708858.m3u8
@@ -2071,18 +2071,18 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 # APTV-DISABLED channel="东南卫视" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="96" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.cn/tv/东南卫视.png" group-title="卫视频道",东南卫视
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/dnwshd8m/8000000/mnf.m3u8
-# APTV-SOURCE name="Guovin/TV" identity-sources="Guovin/TV"
+# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视频道",东方卫视
-http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+# APTV-DISABLED channel="东方卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="not selected (slower or lower rank)"
+#DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视频道",东方卫视
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
 # APTV-DISABLED channel="东方卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视频道",东方卫视
 #DISABLED-URL:https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
 # APTV-DISABLED channel="东方卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视频道",东方卫视
 #DISABLED-URL:http://107.150.60.122/live/dfwshd.m3u8
-# APTV-DISABLED channel="东方卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视频道",东方卫视
-#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 # APTV-DISABLED channel="东方卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视频道",东方卫视
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
@@ -2329,9 +2329,9 @@ http://120.76.248.139/live/bfgd/4200000122.m3u8
 # APTV-DISABLED channel="农林卫视" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="261" tvg-name="农林卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/农林卫视.png" group-title="卫视频道",农林卫视
 #DISABLED-URL:http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225696/1/index.m3u8?fmt=ts2hls
-# APTV-SOURCE name="Guovin/TV" identity-sources="Guovin/TV"
+# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视频道",北京卫视
-http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
 # APTV-DISABLED channel="北京卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视频道",北京卫视
 #DISABLED-URL:http://104.152.209.49:8181/720p/bjws.m3u8
@@ -2341,9 +2341,9 @@ http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 # APTV-DISABLED channel="北京卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视频道",北京卫视
 #DISABLED-URL:http://120.76.248.139/live/bfgd/4200000083.m3u8
-# APTV-DISABLED channel="北京卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
+# APTV-DISABLED channel="北京卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视频道",北京卫视
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 # APTV-DISABLED channel="北京卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视频道",北京卫视
 #DISABLED-URL:http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226900/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EcYPi33WFyhvd6SjmqUKhJg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -2549,7 +2549,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 #DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.cn/tv/四川卫视.png" group-title="卫视频道",四川卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=四川卫视
 # APTV-DISABLED channel="四川卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
-#DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.cn/tv/四川卫视.png" group-title="卫视频道",四川卫视
+#DISABLED-EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.cn/tv/四川卫视.png" group-title="卫视频道",四川卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=四川卫视4K
 # APTV-DISABLED channel="四川卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.cn/tv/四川卫视.png" group-title="卫视频道",四川卫视
@@ -2583,7 +2583,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 #DISABLED-URL:http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227427/index.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://live.fanmingming.cn/tv/大湾区卫视.png" group-title="卫视频道",大湾区卫视
-http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
 # APTV-DISABLED channel="大湾区卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://live.fanmingming.cn/tv/大湾区卫视.png" group-title="卫视频道",大湾区卫视
 #DISABLED-URL:http://107.150.60.122/live/nfws.m3u8
@@ -2595,7 +2595,7 @@ http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
 #DISABLED-URL:http://154.12.37.196:5555/tvbox/公众号好享生活小助手/接口获取/代理.php?id=http://38.75.136.137:82/live1/jsb1.m3u8?id=gdgj&usign=
 # APTV-DISABLED channel="大湾区卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://live.fanmingming.cn/tv/大湾区卫视.png" group-title="卫视频道",大湾区卫视
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
 # APTV-DISABLED channel="大湾区卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://live.fanmingming.cn/tv/大湾区卫视.png" group-title="卫视频道",大湾区卫视
 #DISABLED-URL:https://ysp.lml1971.ccwu.cc/gd_dawanquweishi_haiwai/playlist.m3u8
@@ -2948,7 +2948,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
 #DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视频道",山东卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=山东卫视
 # APTV-DISABLED channel="山东卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
-#DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视频道",山东卫视
+#DISABLED-EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视频道",山东卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=山东卫视4K
 # APTV-DISABLED channel="山东卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视频道",山东卫视
@@ -3098,7 +3098,7 @@ http://107.150.60.122/live/gdwshd.m3u8
 #DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="卫视频道",广东卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=广东卫视
 # APTV-DISABLED channel="广东卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
-#DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="卫视频道",广东卫视
+#DISABLED-EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="卫视频道",广东卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=广东卫视4K
 # APTV-DISABLED channel="广东卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="卫视频道",广东卫视
@@ -3207,10 +3207,10 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
 #DISABLED-URL:http://otttv.bj.chinamobile.com/PLTV/88888888/224/3221227027/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EkHMvBpWz4rccMxNvSRekpQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://live.fanmingming.cn/tv/延边卫视.png" group-title="卫视频道",延边卫视
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
+https://srs.iyb983.cn/video/CYS/index.m3u8
 # APTV-DISABLED channel="延边卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://live.fanmingming.cn/tv/延边卫视.png" group-title="卫视频道",延边卫视
-#DISABLED-URL:https://srs.iyb983.cn/video/CYS/index.m3u8
+#DISABLED-URL:https://srs.iyb983.cn:443/video/CYS/index.m3u8
 # APTV-DISABLED channel="延边卫视" source="Xisohi/CHINA-IPTV" identity-sources="Xisohi/CHINA-IPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://live.fanmingming.cn/tv/延边卫视.png" group-title="卫视频道",延边卫视
 #DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001470/index.m3u8
@@ -3244,9 +3244,9 @@ https://srs.iyb983.cn:443/video/CYS/index.m3u8
 # APTV-DISABLED channel="新疆兵团卫视" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="110" tvg-name="新疆兵团卫视" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆兵团卫视
 #DISABLED-URL:http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000071/index.m3u8
-# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,vbskycn/iptv"
+# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
-https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
 # APTV-DISABLED channel="新疆卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
 #DISABLED-URL:http://107.150.60.122/live/xjws.m3u8
@@ -3270,13 +3270,13 @@ https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471
 #DISABLED-URL:http://goo.bkpcp.top/mg/xjws
 # APTV-DISABLED channel="新疆卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
-# APTV-DISABLED channel="新疆卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
-#DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
 #DISABLED-URL:http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226460/index.m3u8
 # APTV-DISABLED channel="新疆卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
 #DISABLED-URL:http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ExAUu61iVvo_xYbANWJhgXw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+# APTV-DISABLED channel="新疆卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,vbskycn/iptv" reason="FFmpeg invalid_media_data"
+#DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
+#DISABLED-URL:https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 # APTV-DISABLED channel="新疆卫视" source="Xisohi/CHINA-IPTV" identity-sources="Xisohi/CHINA-IPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视频道",新疆卫视
 #DISABLED-URL:http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001065/index.m3u8
@@ -3673,9 +3673,12 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
 # APTV-DISABLED channel="河南卫视" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: URL contains a channel token for 湖南卫视, not 河南卫视"
 #DISABLED-EXTINF:-1 tvg-id="100" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="卫视频道",河南卫视
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/hnwshd8m/8000000/mnf.m3u8
-# APTV-SOURCE name="Guovin/TV" identity-sources="Guovin/TV"
+# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
-http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+# APTV-DISABLED channel="浙江卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="not selected (slower or lower rank)"
+#DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 # APTV-DISABLED channel="浙江卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 #DISABLED-URL:http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
@@ -3685,9 +3688,6 @@ http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 # APTV-DISABLED channel="浙江卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 #DISABLED-URL:http://107.150.60.122/live/zjwshd.m3u8
-# APTV-DISABLED channel="浙江卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
 # APTV-DISABLED channel="浙江卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 #DISABLED-URL:http://iptv.huuc.edu.cn/hls/zjhd.m3u8
@@ -3779,7 +3779,7 @@ http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 #DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=浙江卫视
 # APTV-DISABLED channel="浙江卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
-#DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
+#DISABLED-EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=浙江卫视4K
 # APTV-DISABLED channel="浙江卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
@@ -3879,7 +3879,7 @@ http://120.76.248.139/live/bfgd/4200000473.m3u8
 #DISABLED-URL:http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227198/index.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
-http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+http://107.150.60.122/live/szwshd.m3u8
 # APTV-DISABLED channel="深圳卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
 #DISABLED-URL:http://120.76.248.139/live/bfgd/4200000100.m3u8
@@ -3892,12 +3892,12 @@ http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 # APTV-DISABLED channel="深圳卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
 #DISABLED-URL:https://smart.pendy.dpdns.org/Smart.php?id=shenzhen
-# APTV-DISABLED channel="深圳卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
-#DISABLED-URL:http://107.150.60.122/live/szwshd.m3u8
 # APTV-DISABLED channel="深圳卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
 #DISABLED-URL:http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
+# APTV-DISABLED channel="深圳卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
+#DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 # APTV-DISABLED channel="深圳卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
@@ -3999,13 +3999,13 @@ http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 #DISABLED-URL:http://tvgslb.hn.chinamobile.com:8089/180000001002/32025061216044934209640975946187/main.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
+http://107.150.60.122/live/hbwshd.m3u8
 # APTV-DISABLED channel="湖北卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 #DISABLED-URL:http://120.76.248.139/live/bfgd/4200000102.m3u8
 # APTV-DISABLED channel="湖北卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
-#DISABLED-URL:http://107.150.60.122/live/hbwshd.m3u8
+#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
 # APTV-DISABLED channel="湖北卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,zzzzzhy/CHINA-IPTV unicast" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 #DISABLED-URL:http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226952/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EREB40lnZnCEwjRy7LZuhIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -4042,15 +4042,15 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
 # APTV-DISABLED channel="湖北卫视" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="85" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 #DISABLED-URL:http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/hubeiws8m/8000000/mnf.m3u8
-# APTV-SOURCE name="Guovin/TV" identity-sources="Guovin/TV"
+# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
-http://107.150.60.122/live/hnwshd.m3u8
+http://74.91.26.218:82/live/hnwshd.m3u8
+# APTV-DISABLED channel="湖南卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="not selected (slower or lower rank)"
+#DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
+#DISABLED-URL:http://107.150.60.122/live/hnwshd.m3u8
 # APTV-DISABLED channel="湖南卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
-# APTV-DISABLED channel="湖南卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
-#DISABLED-URL:http://74.91.26.218:82/live/hnwshd.m3u8
 # APTV-DISABLED channel="湖南卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,vbskycn/iptv" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 #DISABLED-URL:http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
@@ -4081,7 +4081,7 @@ http://107.150.60.122/live/hnwshd.m3u8
 # APTV-DISABLED channel="湖南卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 #DISABLED-URL:http://112.27.235.94:8000/hls/31/index.m3u8
-# APTV-DISABLED channel="湖南卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="not selected (slower or lower rank)"
+# APTV-DISABLED channel="湖南卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 #DISABLED-URL:http://8.138.7.223/tv/api.php?id=hnws4k
 # APTV-DISABLED channel="湖南卫视" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -4113,13 +4113,13 @@ http://107.150.60.122/live/hnwshd.m3u8
 #DISABLED-URL:http://iptv.4666888.xyz/iptv2A.php?id=19
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
+http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
 # APTV-DISABLED channel="甘肃卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
 #DISABLED-URL:http://120.76.248.139/live/bfgd/4200000119.m3u8
 # APTV-DISABLED channel="甘肃卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
-#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 # APTV-DISABLED channel="甘肃卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
 #DISABLED-URL:http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
@@ -4317,7 +4317,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 #DISABLED-URL:http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000012/index.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.cn/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
+http://204.12.221.218:8181/3m1080p/lnws.m3u8
 # APTV-DISABLED channel="辽宁卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.cn/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
 #DISABLED-URL:http://198.204.228.26/live/lnwshd.m3u8
@@ -4329,7 +4329,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
 #DISABLED-URL:http://107.150.60.122/live/lnwshd.m3u8
 # APTV-DISABLED channel="辽宁卫视" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.cn/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
-#DISABLED-URL:http://204.12.221.218:8181/3m1080p/lnws.m3u8
+#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
 # APTV-DISABLED channel="辽宁卫视" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.cn/tv/辽宁卫视.png" group-title="卫视频道",辽宁卫视
 #DISABLED-URL:http://iptv.huuc.edu.cn/hls/lnhd.m3u8
@@ -4892,7 +4892,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 #DISABLED-EXTINF:-1 tvg-id="KPop" tvg-name="KPop" tvg-logo="https://i.imgur.com/k4fhcPl.png" group-title="港澳台频道",KPop
 #DISABLED-URL:https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8
 # APTV-DISABLED channel="mnews" source="hujingguang/ChinaIPTV" identity-sources="hujingguang/ChinaIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
-#DISABLED-EXTINF:-1 tvg-id="mnews" tvg-name="mnews" tvg-logo="https://i.ytimg.com/vi/5n0y6b0Q25o/hqdefault_live.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;rs=AOn4CLCXIMr1Cb8PO2vs9ZtapIAlSro4cw" group-title="港澳台频道",mnews
+#DISABLED-EXTINF:-1 tvg-id="mnews" tvg-name="mnews" tvg-logo="https://i.ytimg.com/vi/5n0y6b0Q25o/hqdefault_live.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;rs=AOn4CLCXIMr1Cb8PO2vs9ZtapIAlSro4cw" group-title="港澳台频道",mnews
 #DISABLED-URL:https://ythls.armelin.one/channel/UC4LjkybVKXCDlneVXlKAbmw.m3u8
 # APTV-DISABLED channel="Momo 1" source="hujingguang/ChinaIPTV" identity-sources="hujingguang/ChinaIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="Momo 1" tvg-name="Momo 1" tvg-logo="https://i.imgur.com/k4fhcPl.png" group-title="港澳台频道",Momo 1
@@ -5004,7 +5004,7 @@ http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 #DISABLED-URL:http://210.210.155.37/dr9445/h/h21/index.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,suxuang/myIPTV"
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="Viutv" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="港澳台频道",Viutv
-http://r.jdshipin.com/TcKr2
+http://r.jdshipin.com/vSJvl
 # APTV-DISABLED channel="Viutv" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="ViuTV" tvg-name="Viutv" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="港澳台频道",Viutv
 #DISABLED-URL:http://smt.1678520.xyz/smt3.2.3.php?id=viu1_twn
@@ -5016,7 +5016,7 @@ http://r.jdshipin.com/TcKr2
 #DISABLED-URL:http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 # APTV-DISABLED channel="Viutv" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg no_video_stream"
 #DISABLED-EXTINF:-1 tvg-id="ViuTV" tvg-name="Viutv" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="港澳台频道",Viutv
-#DISABLED-URL:http://r.jdshipin.com/vSJvl
+#DISABLED-URL:http://r.jdshipin.com/TcKr2
 # APTV-DISABLED channel="Viutv" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="ViuTV" tvg-name="Viutv" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png" group-title="港澳台频道",Viutv
 #DISABLED-URL:https://10.fast.hidns.vip/163189/viu/
@@ -5541,20 +5541,20 @@ http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 #DISABLED-URL:http://r.jdshipin.com/sXuuD
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV"
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
-http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
+http://r.jdshipin.com/ZQ4kN
 # APTV-DISABLED channel="明珠台" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
 #DISABLED-URL:https://hls-gateway.vpstv.net/streams/476936.m3u8
 # APTV-DISABLED channel="明珠台" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
 #DISABLED-URL:http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
+# APTV-DISABLED channel="明珠台" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg no_video_stream"
+#DISABLED-EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
+#DISABLED-URL:http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
 # APTV-DISABLED channel="明珠台" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
 #DISABLED-URL:http://php.jdshipin.com:8880/smt.php?id=pearl_twn
-# APTV-DISABLED channel="明珠台" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg invalid_media_data"
-#DISABLED-EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
-#DISABLED-URL:http://r.jdshipin.com/ZQ4kN
-# APTV-DISABLED channel="明珠台" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg no_video_stream"
+# APTV-DISABLED channel="明珠台" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api,suxuang/myIPTV" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台频道",明珠台
 #DISABLED-URL:http://r.jdshipin.com/jUx8K
 # APTV-DISABLED channel="明珠台" source="legacy snapshot" identity-sources="legacy snapshot" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -5742,13 +5742,13 @@ http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
 #DISABLED-URL:http://metatvpro.xyz:25461/W1045/4329/54
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,suxuang/myIPTV"
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台频道",翡翠台
-http://r.jdshipin.com/n90gt
+http://r.jdshipin.com/GeWKr
 # APTV-DISABLED channel="翡翠台" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg no_video_stream"
 #DISABLED-EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台频道",翡翠台
 #DISABLED-URL:http://r.jdshipin.com/62WM7
 # APTV-DISABLED channel="翡翠台" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg invalid_media_data"
 #DISABLED-EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台频道",翡翠台
-#DISABLED-URL:http://r.jdshipin.com/GeWKr
+#DISABLED-URL:http://r.jdshipin.com/n90gt
 # APTV-DISABLED channel="翡翠台" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,suxuang/myIPTV" reason="FFmpeg invalid_media_data"
 #DISABLED-EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台频道",翡翠台
 #DISABLED-URL:http://r.jdshipin.com/qClQf
@@ -5917,67 +5917,70 @@ http://r.jdshipin.com/n90gt
 # APTV-DISABLED channel="AMATEUR ALLURE" source="legacy snapshot" identity-sources="legacy snapshot" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="AMATEUR ALLURE" tvg-name="AMATEUR ALLURE" tvg-logo="https://epg.iill.top/logo/NSFW.png" group-title="国际频道",AMATEUR ALLURE
 #DISABLED-URL:http://15110166167.com:80/241258546/v952z7581m/260483
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+#DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
+#DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;amp;Flix HD" tvg-name="&amp;amp;amp;Flix HD" group-title="国际频道",&amp;amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
-# APTV-DISABLED channel="&amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;amp;Flix HD" tvg-name="&amp;amp;Flix HD" group-title="国际频道",&amp;Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
 # APTV-DISABLED channel="Ana Julia" source="legacy snapshot" identity-sources="legacy snapshot" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -6364,7 +6367,7 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/ch
 # APTV-DISABLED channel="FIT18" source="legacy snapshot" identity-sources="legacy snapshot" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="FIT18" tvg-name="FIT18" tvg-logo="https://epg.iill.top/logo/NSFW.png" group-title="国际频道",FIT18
 #DISABLED-URL:http://15110166167.com:80/241258546/v952z7581m/260425
-# APTV-DISABLED channel="&amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
+# APTV-DISABLED channel="&amp;Flix HD" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: same endpoint is listed for conflicting channel identities (AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPAMPFLIX, AMPAMPAMPAMPFLIX, AMPAMPAMPFLIX, AMPAMPFLIX, AMPFLIX, FLIX)"
 #DISABLED-EXTINF:-1 tvg-id="&amp;Flix HD" tvg-name="&amp;Flix HD" group-title="国际频道",&Flix HD
 #DISABLED-URL:http://89.187.177.137:8081/&FLIX/index.m3u8
 # APTV-DISABLED channel="Food" source="legacy snapshot" identity-sources="legacy snapshot" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
@@ -8331,13 +8334,13 @@ https://ls.qingting.fm/live/4972/64k.m3u8
 #DISABLED-URL:http://tvgslb.hn.chinamobile.com:8089/180000001002/00000001000000000010000000040365/main.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="体育频道",天津体育
-http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
 # APTV-DISABLED channel="天津体育" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="体育频道",天津体育
 #DISABLED-URL:http://154.12.37.196:5555/tvbox/公众号好享生活小助手/接口获取/代理.php?id=http://38.75.136.137:82/live1/jsb1.m3u8?id=tjtv5&usign=
 # APTV-DISABLED channel="天津体育" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="体育频道",天津体育
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://live.fanmingming.cn/tv/央视台球.png" group-title="体育频道",央视台球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
@@ -8845,9 +8848,9 @@ http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 # APTV-DISABLED channel="CCTV风云剧场" source="zzzzzhy/CHINA-IPTV unicast" identity-sources="zzzzzhy/CHINA-IPTV unicast" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="139" tvg-name="CCTV风云剧场" tvg-logo="https://cdn.jsdelivr.net/gh/xisohi/CHINA-IPTV@main/logo/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="经典剧场",CCTV风云剧场
 #DISABLED-URL:http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227736/index.m3u8
-# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,zzzzzhy/CHINA-IPTV unicast"
+# APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
-http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
+http://198.204.228.26/live/chcdz.m3u8
 # APTV-DISABLED channel="CHC动作电影" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
 #DISABLED-URL:http://z.b.bkpcp.top/m.php?id=dzdy
@@ -8857,9 +8860,9 @@ http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 # APTV-DISABLED channel="CHC动作电影" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
 #DISABLED-URL:http://192.151.150.154/live/chcdz.m3u8
-# APTV-DISABLED channel="CHC动作电影" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
+# APTV-DISABLED channel="CHC动作电影" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,zzzzzhy/CHINA-IPTV unicast" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
-#DISABLED-URL:http://198.204.228.26/live/chcdz.m3u8
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 # APTV-DISABLED channel="CHC动作电影" source="Guovin/iptv-api" identity-sources="Guovin/iptv-api" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcdz
@@ -8870,7 +8873,7 @@ http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 #DISABLED-EXTINF:-1 tvg-id="CHC3" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
 #DISABLED-URL:http://115.60.241.249:2000/rtp/225.1.4.208:1261
 # APTV-DISABLED channel="CHC动作电影" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="probe failed"
-#DISABLED-EXTINF:-1 tvg-id="CHC3" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
+#DISABLED-EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
 #DISABLED-URL:http://101.35.240.114:88/live.php?id=CHC动作电影
 # APTV-DISABLED channel="CHC动作电影" source="suxuang/myIPTV" identity-sources="suxuang/myIPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CHC3" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="经典剧场",CHC动作电影
@@ -8886,19 +8889,19 @@ http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 #DISABLED-URL:http://120.210.193.151:8006/120000001002/XMTdzdy/1.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
-http://192.151.150.154/live/chcjt.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 # APTV-DISABLED channel="CHC家庭影院" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
 #DISABLED-URL:http://107.150.60.122/live/chcjt.m3u8
+# APTV-DISABLED channel="CHC家庭影院" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
+#DISABLED-EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
+#DISABLED-URL:http://192.151.150.154/live/chcjt.m3u8
 # APTV-DISABLED channel="CHC家庭影院" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
 #DISABLED-URL:http://198.204.228.26/live/chcjt.m3u8
 # APTV-DISABLED channel="CHC家庭影院" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api,zzzzzhy/CHINA-IPTV unicast" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
 #DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
-# APTV-DISABLED channel="CHC家庭影院" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
-#DISABLED-EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 # APTV-DISABLED channel="CHC家庭影院" source="Xisohi/CHINA-IPTV" identity-sources="Xisohi/CHINA-IPTV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.cn/tv/CHC家庭影院.png" group-title="经典剧场",CHC家庭影院
 #DISABLED-URL:http://10.223.3.189/PLTV/88888888/224/3221226067/409872687.smil/index.m3u8?fmt=ts2hls&rrsip=10.223.5.36&zoneoffset=480&servicetype=2&icpid=shlt&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EAz4WXmRUyh2SE3QnRN1UJw%7EGBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI%7EExtInfo24S_eFPZ-q3aI4rQpB83xQ%3A20250510113236%2C120574%2C139.227.17.230%2C20250510113236%2CUmai%3ACHAN%2F6000105%40BESTV.SMG.SMG%2C120574%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C409872687%2CEND&VIP=null
@@ -9372,10 +9375,10 @@ https://live.metshop.top/huya/21059581
 #DISABLED-URL:http://182.243.161.98:30080/01000200/01000000000000000000000001827005/index.m3u8?zoneoffset=0&servicetype=1&icpid=&tenantId=8601&AuthInfo=0%2FvYk4gB%2FOX2OK05hBrLr%2Bx2rloWnwgvr%2Bn7%2FA0KRern09jp5c5upmEJ7ScrExKLRj5PelljVKmn%2BHsQpodkWQ%3D%3D
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/怀旧剧场.png" group-title="经典剧场",怀旧剧场
-http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc
 # APTV-DISABLED channel="怀旧剧场" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/怀旧剧场.png" group-title="经典剧场",怀旧剧场
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 # APTV-DISABLED channel="怀旧剧场" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="probe failed"
 #DISABLED-EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/怀旧剧场.png" group-title="经典剧场",怀旧剧场
 #DISABLED-URL:https://hls-gateway.vpstv.net/streams/708853.m3u8
@@ -9454,9 +9457,9 @@ https://live.metshop.top/huya/30080233
 # APTV-DISABLED channel="星空卫视" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="星空卫视" tvg-name="星空卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/星空卫视.png" group-title="经典剧场",星空卫视
 #DISABLED-URL:https://stream1.freetv.fun/xing-kong-wei-shi-4.ctv
-# APTV-SOURCE name="vbskycn/iptv" identity-sources="suxuang/myIPTV,vbskycn/iptv"
-#EXTINF:-1 tvg-id="末日电影合集" tvg-name="末日电影合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="经典剧场",末日电影合集
-https://live.metshop.top/yy/1354889019
+# APTV-DISABLED channel="末日电影合集" source="vbskycn/iptv" identity-sources="suxuang/myIPTV,vbskycn/iptv" reason="probe failed"
+#DISABLED-EXTINF:-1 tvg-id="末日电影合集" tvg-name="末日电影合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="经典剧场",末日电影合集
+#DISABLED-URL:https://live.metshop.top/yy/1354889019
 # APTV-SOURCE name="vbskycn/iptv" identity-sources="suxuang/myIPTV,vbskycn/iptv"
 #EXTINF:-1 tvg-id="李连杰电影" tvg-name="李连杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="经典剧场",李连杰电影
 https://live.metshop.top/huya/11342390
@@ -9975,13 +9978,13 @@ https://live.metshop.top/huya/26355790
 #DISABLED-URL:https://live.ottiptv.cc/huya/26355790
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://live.fanmingming.cn/tv/第一剧场.png" group-title="经典剧场",第一剧场
-http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 # APTV-DISABLED channel="第一剧场" source="Guovin/TV" identity-sources="Guovin/TV" reason="identity check: channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 #DISABLED-EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://live.fanmingming.cn/tv/第一剧场.png" group-title="经典剧场",第一剧场
 #DISABLED-URL:http://107.150.60.122/live/dyjc.m3u8
 # APTV-DISABLED channel="第一剧场" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://live.fanmingming.cn/tv/第一剧场.png" group-title="经典剧场",第一剧场
-#DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 # APTV-DISABLED channel="第一剧场" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="FFmpeg invalid_media_data"
 #DISABLED-EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="https://live.fanmingming.cn/tv/第一剧场.png" group-title="经典剧场",第一剧场
 #DISABLED-URL:https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -10275,10 +10278,10 @@ https://live.metshop.top/huya/29465857
 #DISABLED-URL:http://ott.mobaibox.com/PLTV/4/224/3221228776/index.m3u8
 # APTV-SOURCE name="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api"
 #EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://live.fanmingming.cn/tv/风云剧场.png" group-title="经典剧场",风云剧场
-http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+http://173.208.212.130:8181/720p/fyjc.m3u8
 # APTV-DISABLED channel="风云剧场" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://live.fanmingming.cn/tv/风云剧场.png" group-title="经典剧场",风云剧场
-#DISABLED-URL:http://173.208.212.130:8181/720p/fyjc.m3u8
+#DISABLED-URL:http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 # APTV-DISABLED channel="风云剧场" source="Guovin/iptv-api" identity-sources="Guovin/TV,Guovin/iptv-api" reason="not selected (slower or lower rank)"
 #DISABLED-EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="https://live.fanmingming.cn/tv/风云剧场.png" group-title="经典剧场",风云剧场
 #DISABLED-URL:http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
