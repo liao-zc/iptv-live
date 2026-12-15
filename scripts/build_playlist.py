@@ -947,6 +947,10 @@ def merge_fresh_probe_reports(
                 continue
             if item.content_identity_status == "mismatch":
                 continue
+            # Do not let reports created before visual checking was enabled
+            # reintroduce an unchecked source into the current playlist.
+            if item.content_identity_status in {"not_checked", "not_required", "unavailable"}:
+                continue
             if item.name.upper().startswith("CCTV") and item.content_identity_status != "matched":
                 continue
             if item.key and item.video_ok and (item.key not in by_key or item.score > by_key[item.key].score):
