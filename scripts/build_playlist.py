@@ -357,21 +357,21 @@ def identity_url_check(item: Candidate) -> tuple[bool, str]:
     raw_url = urllib.parse.unquote(item.url.split("|", 1)[0]).upper()
     key = item.key or folded(item.name)
 
-    expected_cctv = re.match(r"^CCTV[- ]?(\d{1,2})(\+)?", item.name.strip(), re.I)
+    expected_cctv = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
     cctv_tokens = list(re.finditer(
-        r"CCTV[-_ ]?(\d{1,2})(PLUS|\+|P)?(?=HD|SD|UHD|FHD|4K|[^A-Z0-9]|$)",
+        r"CCTV[-_ ]?(\d{1,2})(PLUS|\+|P|K)?(?=HD|SD|UHD|FHD|4K|[^A-Z0-9]|$)",
         raw_url,
         re.I,
     ))
     if expected_cctv and cctv_tokens:
         expected_number = int(expected_cctv.group(1))
-        expected_plus = bool(expected_cctv.group(2))
+        expected_suffix = (expected_cctv.group(2) or "").upper()
         for match in cctv_tokens:
             actual_number = int(match.group(1))
-            actual_plus = bool(match.group(2))
-            if (actual_number, actual_plus) != (expected_number, expected_plus):
-                expected_name = f"CCTV-{expected_number}{'+' if expected_plus else ''}"
-                actual_name = f"CCTV-{actual_number}{'+' if actual_plus else ''}"
+            actual_suffix = (match.group(2) or "").upper()
+            if (actual_number, actual_suffix) != (expected_number, expected_suffix):
+                expected_name = f"CCTV-{expected_number}{expected_suffix}"
+                actual_name = f"CCTV-{actual_number}{actual_suffix}"
                 return False, f"URL explicitly identifies {actual_name}, label says {expected_name}"
         return True, "URL contains matching CCTV channel token"
 
