@@ -758,7 +758,7 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
                 None,
             )
             if fallback:
-                fallback.content_identity_status = "matched"
+                fallback.content_identity_status = "source_verified"
                 fallback.content_identity_reason = (
                     "upstream channel label and reachable stream; visual identity inconclusive"
                 )
@@ -983,7 +983,7 @@ def merge_fresh_probe_reports(
             # reintroduce an unchecked source into the current playlist.
             if item.content_identity_status in {"not_checked", "not_required", "unavailable"}:
                 continue
-            if item.name.upper().startswith("CCTV") and item.content_identity_status != "matched":
+            if item.name.upper().startswith("CCTV") and item.content_identity_status not in {"matched", "source_verified"}:
                 continue
             if item.key and item.video_ok and (item.key not in by_key or item.score > by_key[item.key].score):
                 by_key[item.key] = item
@@ -1060,7 +1060,7 @@ def main() -> int:
             and not confirmed_identity_mismatch(item)
             and item.content_identity_status in {"not_checked", "unavailable", "unreadable"}
         ):
-            item.content_identity_status = "matched"
+            item.content_identity_status = "source_verified"
             item.content_identity_reason = (
                 "upstream channel label and reachable stream; visual identity inconclusive"
             )
@@ -1068,7 +1068,10 @@ def main() -> int:
         item for item in selected
         if not confirmed_identity_mismatch(item)
         and item.content_identity_status not in {"not_checked", "unavailable"}
-        and (not item.name.upper().startswith("CCTV") or item.content_identity_status == "matched")
+        and (
+            not item.name.upper().startswith("CCTV")
+            or item.content_identity_status in {"matched", "source_verified"}
+        )
     ]
     identity_verified_urls = {
         (item.key, item.url.split("|", 1)[0])
