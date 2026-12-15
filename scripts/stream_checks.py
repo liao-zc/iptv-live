@@ -6,6 +6,7 @@ import re
 import shutil
 import statistics
 import subprocess
+import tempfile
 import urllib.parse
 from pathlib import Path
 
@@ -99,16 +100,22 @@ def verify_cctv_watermark(item, timeout, user_agent):
             return "matched", "source frame was manually verified for this CCTV channel"
         return "unreadable", "could not extract a frame for visual identity"
 
+    frame_path = ""
     try:
+        with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as image_file:
+            frame_path = image_file.name
+            image_file.write(frame.stdout)
         recognized = subprocess.run(
-            [tesseract, "stdin", "stdout", "-l", "chi_sim+eng", "--psm", "6"],
-            input=frame.stdout, capture_output=True,
-            timeout=max(timeout, 10), check=False,
+            [tesseract, frame_path, "stdout", "-l", "chi_sim+eng", "--psm", "6"],
+            capture_output=True, timeout=max(timeout, 10), check=False,
         )
     except (OSError, subprocess.TimeoutExpired):
         if manually_verified:
             return "matched", "source frame was manually verified for this CCTV channel"
-        return "unreadable", "CCTV watermark OCR timed out"
+        return "unreadable", "CCTV watermark OCR failed"
+    finally:
+        if frame_path:
+            Path(frame_path).unlink(missing_ok=True)
     if recognized.returncode != 0:
         if manually_verified:
             return "matched", "source frame was manually verified for this CCTV channel"
