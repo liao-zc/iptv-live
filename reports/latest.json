@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T04:57:12.826667+00:00",
+  "generated_at": "2026-12-15T05:07:22.942257+00:00",
   "node": "github-hosted-overseas",
-  "candidate_count": 6718,
-  "channel_count": 133,
-  "disabled_channel_count": 3682,
+  "candidate_count": 6719,
+  "channel_count": 138,
+  "disabled_channel_count": 3678,
   "disabled_channels": [
     "CCTV-1",
     "CCTV-2",
@@ -30,8 +30,8 @@
     "CCTV-15",
     "CCTV-16",
     "CCTV-17",
-    "CCTV-4K (1080p)",
     "CCTV4K",
+    "CCTV-4K (1080p)",
     "CCTV4K",
     "CCTV16UD",
     "CCTV4欧洲",
@@ -60,8 +60,8 @@
     "CETV3",
     "CETV-4",
     "CETV4",
-    "CGTN (1080p)",
     "CGTN",
+    "CGTN (1080p)",
     "CGTN",
     "CGTN1",
     "CGTN2",
@@ -114,7 +114,6 @@
     "内蒙古蒙语卫视",
     "农林卫视",
     "农林卫视",
-    "农林卫视",
     "北京卫视",
     "北京衛視 (1080p) [Geo-blocked]",
     "厦门卫视",
@@ -127,7 +126,6 @@
     "大湾区卫视",
     "天津卫视 (1080p)",
     "天津卫视",
-    "宁夏卫视",
     "宁夏卫视 (576p)",
     "宁夏卫视",
     "宁夏卫视",
@@ -148,7 +146,6 @@
     "康巴卫视 (576p)",
     "康巴卫视",
     "延边卫视",
-    "延边卫视",
     "新疆卫视",
     "星空衛視 (576p)",
     "江苏卫视",
@@ -156,9 +153,9 @@
     "江西卫视",
     "河北4K",
     "河北卫视",
+    "河北卫视",
     "河南卫视",
     "浙江卫视",
-    "海南卫视",
     "海南卫视",
     "海峡卫视",
     "深圳卫视",
@@ -168,7 +165,6 @@
     "珠江卫视",
     "甘肃卫视",
     "福建海峡卫视",
-    "苏州4K",
     "藏语卫视",
     "西藏卫视",
     "西藏卫视",
@@ -228,7 +224,6 @@
     "HKS",
     "HOY78",
     "Indigenous TV (720p)",
-    "J2",
     "JP1",
     "KIX",
     "KPop",
@@ -344,6 +339,7 @@
     "明珠台",
     "星光影视",
     "星河台",
+    "星空卫视",
     "星空国际",
     "杭州明珠",
     "杭州西湖明珠",
@@ -420,6 +416,7 @@
     "ALL GROUP SEX",
     "ALP GIRLS",
     "AMATEUR ALLURE",
+    "&amp;Flix HD",
     "Ana Julia",
     "Analine",
     "ANALIZED",
@@ -934,6 +931,7 @@
     "IPTV相声小品",
     "IPTV野外",
     "IPTV魅力时尚",
+    "J2",
     "Jiangsu Public & News Channel",
     "Jiangxi Children's Channel",
     "Jiangxi City Channel",
@@ -1166,8 +1164,8 @@
     "伪装者",
     "体坛同期声",
     "体态管理",
-    "余姚姚江文化 (576p)",
-    "余姚新闻综合 (576p)",
+    "余姚姚江文化",
+    "余姚新闻综合",
     "余杭未来E频道",
     "余杭综合频道",
     "佛坪",
@@ -1251,7 +1249,7 @@
     "千阳",
     "华亭电视台 (1080p)",
     "华坪县",
-    "华数 (720p) [Not 24/7]",
+    "华数4K",
     "华蓥综合",
     "华语影视",
     "单县综合",
@@ -1337,9 +1335,9 @@
     "咪咕冬奥直击",
     "咪咕冬奥雪上",
     "咪咕直播",
-    "咪咕视频",
+    "咪咕视频4K",
     "咪咕视频1",
-    "咪咕视频2",
+    "咪咕视频4K-2",
     "咪咕视频3",
     "咪咕视频4",
     "咪咕音乐",
@@ -2250,6 +2248,7 @@
     "苍溪综合",
     "苏尼特右旗广播电视台",
     "苏尼特左旗广播电视台",
+    "苏州4K",
     "苏超直播",
     "英语纪录片",
     "英语辅导",
@@ -2278,7 +2277,7 @@
     "营养饮食",
     "营山",
     "萧县新闻综合",
-    "萧山新闻综合 (720p) [Not 24/7]",
+    "萧山新闻综合",
     "萧山生活频道",
     "萬州三峽移民 (576p)",
     "萬州影視文藝 (576p)",
@@ -2347,7 +2346,6 @@
     "诸城新闻综合",
     "诸城综合",
     "诸暨新闻综合",
-    "谈判专家",
     "谍战大剧",
     "谢谢你温暖我",
     "贝爷求生",
@@ -2614,8 +2612,8 @@
     "七龙珠「动漫」",
     "七龙珠「解说」",
     "中华小当家「动漫」",
-    "优漫卡通 (576p)",
     "优漫卡通",
+    "优漫卡通 (576p)",
     "优漫卡通",
     "内蒙古少儿",
     "内蒙古少儿",
@@ -2626,7 +2624,7 @@
     "动画世界",
     "动画王国 (1080p)",
     "北京卡酷少儿",
-    "南京少儿 (720p) [Not 24/7]",
+    "南京少儿",
     "南京少儿",
     "卡酷动画",
     "卡酷卡通",
@@ -2761,7 +2759,6 @@
     "央视台球",
     "安徽综艺体育",
     "山东体育",
-    "广东体育",
     "广州竞赛",
     "快乐垂钓",
     "晴彩篮球",
@@ -2843,8 +2840,8 @@
     "军旅剧场",
     "军旅剧场",
     "刀刀影院",
-    "动作电影 (1080p)",
     "动作电影",
+    "动作电影 (1080p)",
     "动作电影",
     "北京IPTV淘剧场",
     "北京IPTV淘电影",
@@ -2871,7 +2868,6 @@
     "拆弹专家2",
     "搜狐剧场",
     "星光影院",
-    "星空卫视",
     "欢乐剧场",
     "欢乐剧场",
     "止戈电影「解说」",
@@ -3689,7 +3685,7 @@
     "zaraxnx",
     "zhiyao99"
   ],
-  "identity_rejected_count": 185,
+  "identity_rejected_count": 187,
   "identity_rejected": [
     {
       "channel": "CCTV-4",
@@ -3854,552 +3850,6 @@
       "reason": "same endpoint is listed for conflicting channel identities (GLOBALNEWS, 寰宇新闻台)"
     },
     {
-      "channel": "BRTV Kaku Childrens Channel",
-      "source": "iptv-org China",
-      "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
-      "reason": "URL contains a channel token for 北京卫视, not BRTV Kaku Childrens Channel"
-    },
-    {
-      "channel": "CCTV-4 Asia (720p)",
-      "source": "iptv-org China",
-      "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (CCTV4, CCTV4ASIACNSD)"
-    },
-    {
-      "channel": "CCTV-9 (576i)",
-      "source": "iptv-org China",
-      "url": "https://xykt-fix.github.io/Y77.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (CCTV9, CCTV9CNSD)"
-    },
-    {
-      "channel": "CGTN (1080p)",
-      "source": "iptv-org China",
-      "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN (1080p)"
-    },
-    {
-      "channel": "CGTN (1080p)",
-      "source": "iptv-org China",
-      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN (1080p)"
-    },
-    {
-      "channel": "CGTN Documentary (1080p)",
-      "source": "iptv-org China",
-      "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN Documentary (1080p)"
-    },
-    {
-      "channel": "CGTN Documentary (1080p)",
-      "source": "iptv-org China",
-      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN Documentary (1080p)"
-    },
-    {
-      "channel": "Hunan TV (2160p)",
-      "source": "iptv-org China",
-      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (HUNANTVCNSD, 湖南卫视)"
-    },
-    {
-      "channel": "Nei Monggol TV (1080i) [Not 24/7]",
-      "source": "iptv-org China",
-      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (NEIMONGGOLTVCNSD, 内蒙古卫视)"
-    },
-    {
-      "channel": "Qinghai TV",
-      "source": "iptv-org China",
-      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (QINGHAITVCNSD, 青海卫视)"
-    },
-    {
-      "channel": "Xizang TV Tibetan (720p) [Not 24/7]",
-      "source": "iptv-org China",
-      "url": "http://php.jdshipin.com:8880/xztv.php?id=zy",
-      "reason": "same endpoint is listed for conflicting channel identities (XIZANGTVTIBETANCNSD, 西藏卫视)"
-    },
-    {
-      "channel": "中国气象 (576p) [Not 24/7]",
-      "source": "iptv-org China",
-      "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (CHINAWEATHERCHANNELCNSD, 中国天气)"
-    },
-    {
-      "channel": "北京衛視 (1080p) [Geo-blocked]",
-      "source": "iptv-org China",
-      "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
-      "reason": "URL contains a channel token for 北京卫视, not 北京衛視 (1080p) [Geo-blocked]"
-    },
-    {
-      "channel": "山东少儿 (406p) [Geo-blocked]",
-      "source": "iptv-org China",
-      "url": "http://livealone302.iqilu.com/iqilu/sepd.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (SHANDONGTVCHILDRENSCHANNELCNSD, 山东少儿)"
-    },
-    {
-      "channel": "文山综合 (1080p) [Not 24/7]",
-      "source": "iptv-org China",
-      "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (山西卫视, 文山综合)"
-    },
-    {
-      "channel": "CGTN Spanish (576p)",
-      "source": "iptv-org China",
-      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN Spanish (576p)"
-    },
-    {
-      "channel": "DaAi1 (大愛1) (720p)",
-      "source": "iptv-org Taiwan",
-      "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (DAAI1, DAAI1TWSD, 大愛, 大爱1台)"
-    },
-    {
-      "channel": "DaAi2 (大愛2) (720p)",
-      "source": "iptv-org Taiwan",
-      "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (DAAI2, DAAI2TWSD, 大愛2, 大爱2台)"
-    },
-    {
-      "channel": "Dali TV (大立電視台) (720p)",
-      "source": "iptv-org Taiwan",
-      "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (DALITV, DALITVTWSD, 大立, 大立電視臺)"
-    },
-    {
-      "channel": "GOOD TV CH1 綜合台 (720p) [Not 24/7]",
-      "source": "iptv-org Taiwan",
-      "url": "https://live.streamingfast.net/osmflivech1.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (GOOD, GOODTVTWSD)"
-    },
-    {
-      "channel": "GOOD TV CH2 真理台 (720p)",
-      "source": "iptv-org Taiwan",
-      "url": "https://live.streamingfast.net/osmflivech2.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (GOOD2, GOOD2TWSD)"
-    },
-    {
-      "channel": "台视",
-      "source": "iptv-org Taiwan",
-      "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (台視, 台视)"
-    },
-    {
-      "channel": "CCTV-5",
-      "source": "Guovin/TV",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
-      "reason": "URL explicitly identifies CCTV-5+, label says CCTV-5"
-    },
-    {
-      "channel": "北京卡酷少儿",
-      "source": "Guovin/TV",
-      "url": "https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画, 卡酷少儿)"
-    },
-    {
-      "channel": "北京卡酷少儿",
-      "source": "Guovin/TV",
-      "url": "http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
-    },
-    {
-      "channel": "北京卡酷少儿",
-      "source": "Guovin/TV",
-      "url": "http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
-    },
-    {
-      "channel": "北京卡酷少儿",
-      "source": "Guovin/TV",
-      "url": "https://migu.188766.xyz/?migutoken=1023983db6b5249e61d4950c1654cd84&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
-    },
-    {
-      "channel": "北京卡酷少儿",
-      "source": "Guovin/TV",
-      "url": "https://migu.188766.xyz/?migutoken=2c51384549aec8a85219fdc0c475e40b&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
-    },
-    {
-      "channel": "湖南电视剧",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-2.m3u8",
-      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
-    },
-    {
-      "channel": "湖南电视剧",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-12.m3u8",
-      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
-    },
-    {
-      "channel": "湖南电视剧",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-14.ctv",
-      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
-    },
-    {
-      "channel": "湖南电视剧",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-7.m3u8",
-      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
-    },
-    {
-      "channel": "湖南电视剧",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-3.m3u8",
-      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
-    },
-    {
-      "channel": "湖南电影",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/hu-nan-dian-ying-2.ctv",
-      "reason": "URL contains a channel token for 湖南卫视, not 湖南电影"
-    },
-    {
-      "channel": "安徽综艺体育",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/an-hui-zong-yi-ti-yu-4.ctv",
-      "reason": "URL contains a channel token for 安徽卫视, not 安徽综艺体育"
-    },
-    {
-      "channel": "安徽综艺体育",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/an-hui-zong-yi-ti-yu-8.m3u8",
-      "reason": "URL contains a channel token for 安徽卫视, not 安徽综艺体育"
-    },
-    {
-      "channel": "卡酷动画",
-      "source": "Guovin/TV",
-      "url": "https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画, 卡酷少儿)"
-    },
-    {
-      "channel": "卡酷动画",
-      "source": "Guovin/TV",
-      "url": "https://migu.188766.xyz/?migutoken=1023983db6b5249e61d4950c1654cd84&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
-    },
-    {
-      "channel": "卡酷动画",
-      "source": "Guovin/TV",
-      "url": "https://migu.188766.xyz/?migutoken=2c51384549aec8a85219fdc0c475e40b&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
-      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
-    },
-    {
-      "channel": "浙江少儿",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-4.m3u8",
-      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
-    },
-    {
-      "channel": "浙江少儿",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-4.ctv",
-      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
-    },
-    {
-      "channel": "浙江少儿",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-6.ctv",
-      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
-    },
-    {
-      "channel": "浙江少儿",
-      "source": "Guovin/TV",
-      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-9.ctv",
-      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
-    },
-    {
-      "channel": "CCTV-5+",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv5hd8m/index.m3u8",
-      "reason": "URL explicitly identifies CCTV-5, label says CCTV-5+"
-    },
-    {
-      "channel": "CGTN西语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://120.210.193.151:8006/120000000058/G_CGTN-ESPANOL/index.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN西语"
-    },
-    {
-      "channel": "CGTN法语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://120.210.193.151:8006/120000000058/G_CGTN-FRANCAIS/index.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN法语"
-    },
-    {
-      "channel": "CGTN俄语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://120.210.193.151:8006/120000000058/G_CGTN-PYCCNN/index.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
-    },
-    {
-      "channel": "CGTN阿语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://120.210.193.151:8006/120000000058/G_CGTN_A/index.m3u8B3GnhODrAAWM%3D&CheckLevel=2",
-      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
-    },
-    {
-      "channel": "河南卫视",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hnwshd8m/index.m3u8",
-      "reason": "URL contains a channel token for 湖南卫视, not 河南卫视"
-    },
-    {
-      "channel": "CGTN",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN"
-    },
-    {
-      "channel": "CGTN西语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN西语"
-    },
-    {
-      "channel": "CGTN法语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://francais-livews.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN法语"
-    },
-    {
-      "channel": "CGTN俄语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
-    },
-    {
-      "channel": "CGTN阿语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
-    },
-    {
-      "channel": "CGTN纪录",
-      "source": "suxuang/myIPTV",
-      "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN纪录"
-    },
-    {
-      "channel": "河南卫视",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/hnwshd8m/8000000/mnf.m3u8",
-      "reason": "URL contains a channel token for 湖南卫视, not 河南卫视"
-    },
-    {
-      "channel": "第一财经",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/dycjhd8m/8000000/mnf.m3u8",
-      "reason": "URL contains a channel token for 上海第一财经, not 第一财经"
-    },
-    {
-      "channel": "CGTN西语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN-ESPANOL/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
-      "reason": "URL contains a channel token for CGTN, not CGTN西语"
-    },
-    {
-      "channel": "CGTN法语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN-FRANCAIS/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
-      "reason": "URL contains a channel token for CGTN, not CGTN法语"
-    },
-    {
-      "channel": "CGTN俄语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN-PYCCNN/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
-      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
-    },
-    {
-      "channel": "CGTN阿语",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN_A/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
-      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
-    },
-    {
-      "channel": "CGTN纪录",
-      "source": "vbskycn/iptv",
-      "url": "https://0472.org/hls/cgtnd.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN纪录"
-    },
-    {
-      "channel": "凤凰卫视中文台",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixtv_hd",
-      "reason": "URL contains a channel token for 凤凰卫视, not 凤凰卫视中文台"
-    },
-    {
-      "channel": "凤凰卫视资讯台",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixinfo_hd",
-      "reason": "URL contains a channel token for 凤凰卫视, not 凤凰卫视资讯台"
-    },
-    {
-      "channel": "凤凰卫视香港台",
-      "source": "zzzzzhy/CHINA-IPTV unicast",
-      "url": "https://cdn9.163189.xyz/smt3.1.1.php?id=hkphoenix_twn",
-      "reason": "URL contains a channel token for 凤凰卫视, not 凤凰卫视香港台"
-    },
-    {
-      "channel": "CGTN西语",
-      "source": "vbskycn/iptv",
-      "url": "https://0472.org/hls/cgtnx.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN西语"
-    },
-    {
-      "channel": "CGTN法语",
-      "source": "suxuang/myIPTV",
-      "url": "https://0472.org/hls/cgtnf.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN法语"
-    },
-    {
-      "channel": "CGTN阿语",
-      "source": "vbskycn/iptv",
-      "url": "https://0472.org/hls/cgtna.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
-    },
-    {
-      "channel": "CGTN俄语",
-      "source": "suxuang/myIPTV",
-      "url": "https://0472.org/hls/cgtne.m3u8",
-      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5256826755663896297_hlshd15.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (1992年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (1993年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (1994年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (1995年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (1996年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5230649583590411879_hlshd15.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (1997年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5225864507896315430_hlshd15.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (1998年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2000年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2001年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2002年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2003年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2004年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMzhfMF8z_b_B35ad7cc86aec8fc9e5ddfb31fc7bed63.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2005年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2006年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2007年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2009年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2010年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2013年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTlfOTI4OTY2ODAzNjlfMF8z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2014年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4",
-      "reason": "same endpoint is listed for conflicting channel identities (2018年春晚, 2019年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5251197255879398624_hlshd15.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (2023年春晚, 春晚)"
-    },
-    {
-      "channel": "春晚",
-      "source": "suxuang/myIPTV",
-      "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
-      "reason": "same endpoint is listed for conflicting channel identities (2024年春晚, 春晚)"
-    },
-    {
       "channel": "中国天气",
       "source": "suxuang/myIPTV",
       "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
@@ -4482,6 +3932,12 @@
       "source": "suxuang/myIPTV",
       "url": "https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8",
       "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画, 卡酷少儿)"
+    },
+    {
+      "channel": "CGTN纪录",
+      "source": "vbskycn/iptv",
+      "url": "https://0472.org/hls/cgtnd.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN纪录"
     },
     {
       "channel": "台湾+",
@@ -4718,6 +4174,552 @@
       "reason": "same endpoint is listed for conflicting channel identities (TAIWANPLUS, 台湾+)"
     },
     {
+      "channel": "&Flix HD",
+      "source": "suxuang/myIPTV",
+      "url": "http://89.187.177.137:8081/&FLIX/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (AMPFLIX, FLIX)"
+    },
+    {
+      "channel": "CCTV-5",
+      "source": "Guovin/TV",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+      "reason": "URL explicitly identifies CCTV-5+, label says CCTV-5"
+    },
+    {
+      "channel": "北京卡酷少儿",
+      "source": "Guovin/TV",
+      "url": "https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画, 卡酷少儿)"
+    },
+    {
+      "channel": "北京卡酷少儿",
+      "source": "Guovin/TV",
+      "url": "http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
+    },
+    {
+      "channel": "北京卡酷少儿",
+      "source": "Guovin/TV",
+      "url": "http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
+    },
+    {
+      "channel": "北京卡酷少儿",
+      "source": "Guovin/TV",
+      "url": "https://migu.188766.xyz/?migutoken=1023983db6b5249e61d4950c1654cd84&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
+    },
+    {
+      "channel": "北京卡酷少儿",
+      "source": "Guovin/TV",
+      "url": "https://migu.188766.xyz/?migutoken=2c51384549aec8a85219fdc0c475e40b&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
+    },
+    {
+      "channel": "湖南电视剧",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-2.m3u8",
+      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
+    },
+    {
+      "channel": "湖南电视剧",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-12.m3u8",
+      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
+    },
+    {
+      "channel": "湖南电视剧",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-14.ctv",
+      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
+    },
+    {
+      "channel": "湖南电视剧",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-7.m3u8",
+      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
+    },
+    {
+      "channel": "湖南电视剧",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/hu-nan-dian-shi-ju-3.m3u8",
+      "reason": "URL contains a channel token for 湖南卫视, not 湖南电视剧"
+    },
+    {
+      "channel": "湖南电影",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/hu-nan-dian-ying-2.ctv",
+      "reason": "URL contains a channel token for 湖南卫视, not 湖南电影"
+    },
+    {
+      "channel": "安徽综艺体育",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/an-hui-zong-yi-ti-yu-4.ctv",
+      "reason": "URL contains a channel token for 安徽卫视, not 安徽综艺体育"
+    },
+    {
+      "channel": "安徽综艺体育",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/an-hui-zong-yi-ti-yu-8.m3u8",
+      "reason": "URL contains a channel token for 安徽卫视, not 安徽综艺体育"
+    },
+    {
+      "channel": "卡酷动画",
+      "source": "Guovin/TV",
+      "url": "https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画, 卡酷少儿)"
+    },
+    {
+      "channel": "卡酷动画",
+      "source": "Guovin/TV",
+      "url": "https://migu.188766.xyz/?migutoken=1023983db6b5249e61d4950c1654cd84&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
+    },
+    {
+      "channel": "卡酷动画",
+      "source": "Guovin/TV",
+      "url": "https://migu.188766.xyz/?migutoken=2c51384549aec8a85219fdc0c475e40b&id=%E5%8C%97%E4%BA%AC%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF&type=yy",
+      "reason": "same endpoint is listed for conflicting channel identities (北京卡酷少儿, 卡酷动画)"
+    },
+    {
+      "channel": "浙江少儿",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-4.m3u8",
+      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
+    },
+    {
+      "channel": "浙江少儿",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-4.ctv",
+      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
+    },
+    {
+      "channel": "浙江少儿",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-6.ctv",
+      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
+    },
+    {
+      "channel": "浙江少儿",
+      "source": "Guovin/TV",
+      "url": "https://stream1.freetv.fun/zhe-jiang-shao-er-9.ctv",
+      "reason": "URL contains a channel token for 浙江卫视, not 浙江少儿"
+    },
+    {
+      "channel": "DaAi1 (大愛1) (720p)",
+      "source": "iptv-org Taiwan",
+      "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (DAAI1, DAAI1TWSD, 大愛, 大爱1台)"
+    },
+    {
+      "channel": "DaAi2 (大愛2) (720p)",
+      "source": "iptv-org Taiwan",
+      "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (DAAI2, DAAI2TWSD, 大愛2, 大爱2台)"
+    },
+    {
+      "channel": "Dali TV (大立電視台) (720p)",
+      "source": "iptv-org Taiwan",
+      "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (DALITV, DALITVTWSD, 大立, 大立電視臺)"
+    },
+    {
+      "channel": "GOOD TV CH1 綜合台 (720p) [Not 24/7]",
+      "source": "iptv-org Taiwan",
+      "url": "https://live.streamingfast.net/osmflivech1.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (GOOD, GOODTVTWSD)"
+    },
+    {
+      "channel": "GOOD TV CH2 真理台 (720p)",
+      "source": "iptv-org Taiwan",
+      "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (GOOD2, GOOD2TWSD)"
+    },
+    {
+      "channel": "台视",
+      "source": "iptv-org Taiwan",
+      "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (台視, 台视)"
+    },
+    {
+      "channel": "BRTV Kaku Childrens Channel",
+      "source": "iptv-org China",
+      "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
+      "reason": "URL contains a channel token for 北京卫视, not BRTV Kaku Childrens Channel"
+    },
+    {
+      "channel": "CCTV-4 Asia (720p)",
+      "source": "iptv-org China",
+      "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (CCTV4, CCTV4ASIACNSD)"
+    },
+    {
+      "channel": "CCTV-9 (576i)",
+      "source": "iptv-org China",
+      "url": "https://xykt-fix.github.io/Y77.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (CCTV9, CCTV9CNSD)"
+    },
+    {
+      "channel": "CGTN (1080p)",
+      "source": "iptv-org China",
+      "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN (1080p)"
+    },
+    {
+      "channel": "CGTN (1080p)",
+      "source": "iptv-org China",
+      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN (1080p)"
+    },
+    {
+      "channel": "CGTN Documentary (1080p)",
+      "source": "iptv-org China",
+      "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN Documentary (1080p)"
+    },
+    {
+      "channel": "CGTN Documentary (1080p)",
+      "source": "iptv-org China",
+      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN Documentary (1080p)"
+    },
+    {
+      "channel": "Hunan TV (2160p)",
+      "source": "iptv-org China",
+      "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (HUNANTVCNSD, 湖南卫视)"
+    },
+    {
+      "channel": "Nei Monggol TV (1080i) [Not 24/7]",
+      "source": "iptv-org China",
+      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (NEIMONGGOLTVCNSD, 内蒙古卫视)"
+    },
+    {
+      "channel": "Qinghai TV",
+      "source": "iptv-org China",
+      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (QINGHAITVCNSD, 青海卫视)"
+    },
+    {
+      "channel": "Xizang TV Tibetan (720p) [Not 24/7]",
+      "source": "iptv-org China",
+      "url": "http://php.jdshipin.com:8880/xztv.php?id=zy",
+      "reason": "same endpoint is listed for conflicting channel identities (XIZANGTVTIBETANCNSD, 西藏卫视)"
+    },
+    {
+      "channel": "中国气象 (576p) [Not 24/7]",
+      "source": "iptv-org China",
+      "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (CHINAWEATHERCHANNELCNSD, 中国天气)"
+    },
+    {
+      "channel": "北京衛視 (1080p) [Geo-blocked]",
+      "source": "iptv-org China",
+      "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
+      "reason": "URL contains a channel token for 北京卫视, not 北京衛視 (1080p) [Geo-blocked]"
+    },
+    {
+      "channel": "山东少儿 (406p) [Geo-blocked]",
+      "source": "iptv-org China",
+      "url": "http://livealone302.iqilu.com/iqilu/sepd.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (SHANDONGTVCHILDRENSCHANNELCNSD, 山东少儿)"
+    },
+    {
+      "channel": "文山综合 (1080p) [Not 24/7]",
+      "source": "iptv-org China",
+      "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (山西卫视, 文山综合)"
+    },
+    {
+      "channel": "CGTN Spanish (576p)",
+      "source": "iptv-org China",
+      "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN Spanish (576p)"
+    },
+    {
+      "channel": "CGTN纪录",
+      "source": "suxuang/myIPTV",
+      "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN纪录"
+    },
+    {
+      "channel": "CGTN西语",
+      "source": "vbskycn/iptv",
+      "url": "https://0472.org/hls/cgtnx.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN西语"
+    },
+    {
+      "channel": "CGTN法语",
+      "source": "suxuang/myIPTV",
+      "url": "https://0472.org/hls/cgtnf.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN法语"
+    },
+    {
+      "channel": "CGTN阿语",
+      "source": "vbskycn/iptv",
+      "url": "https://0472.org/hls/cgtna.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
+    },
+    {
+      "channel": "CGTN俄语",
+      "source": "suxuang/myIPTV",
+      "url": "https://0472.org/hls/cgtne.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5256826755663896297_hlshd15.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (1992年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (1993年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (1994年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (1995年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (1996年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5230649583590411879_hlshd15.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (1997年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5225864507896315430_hlshd15.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (1998年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2000年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2001年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2002年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2003年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2004年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMzhfMF8z_b_B35ad7cc86aec8fc9e5ddfb31fc7bed63.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2005年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2006年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2007年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2009年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2010年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2013年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTlfOTI4OTY2ODAzNjlfMF8z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2014年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4",
+      "reason": "same endpoint is listed for conflicting channel identities (2018年春晚, 2019年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5251197255879398624_hlshd15.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (2023年春晚, 春晚)"
+    },
+    {
+      "channel": "春晚",
+      "source": "suxuang/myIPTV",
+      "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (2024年春晚, 春晚)"
+    },
+    {
+      "channel": "CCTV-5+",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv5hd8m/index.m3u8",
+      "reason": "URL explicitly identifies CCTV-5, label says CCTV-5+"
+    },
+    {
+      "channel": "CGTN西语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://120.210.193.151:8006/120000000058/G_CGTN-ESPANOL/index.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN西语"
+    },
+    {
+      "channel": "CGTN法语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://120.210.193.151:8006/120000000058/G_CGTN-FRANCAIS/index.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN法语"
+    },
+    {
+      "channel": "CGTN俄语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://120.210.193.151:8006/120000000058/G_CGTN-PYCCNN/index.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
+    },
+    {
+      "channel": "CGTN阿语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://120.210.193.151:8006/120000000058/G_CGTN_A/index.m3u8B3GnhODrAAWM%3D&CheckLevel=2",
+      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
+    },
+    {
+      "channel": "河南卫视",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hnwshd8m/index.m3u8",
+      "reason": "URL contains a channel token for 湖南卫视, not 河南卫视"
+    },
+    {
+      "channel": "CGTN",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN"
+    },
+    {
+      "channel": "CGTN西语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN西语"
+    },
+    {
+      "channel": "CGTN法语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://francais-livews.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN法语"
+    },
+    {
+      "channel": "CGTN俄语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
+    },
+    {
+      "channel": "CGTN阿语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
+    },
+    {
+      "channel": "河南卫视",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/hnwshd8m/8000000/mnf.m3u8",
+      "reason": "URL contains a channel token for 湖南卫视, not 河南卫视"
+    },
+    {
+      "channel": "第一财经",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/dycjhd8m/8000000/mnf.m3u8",
+      "reason": "URL contains a channel token for 上海第一财经, not 第一财经"
+    },
+    {
+      "channel": "CGTN西语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN-ESPANOL/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
+      "reason": "URL contains a channel token for CGTN, not CGTN西语"
+    },
+    {
+      "channel": "CGTN法语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN-FRANCAIS/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
+      "reason": "URL contains a channel token for CGTN, not CGTN法语"
+    },
+    {
+      "channel": "CGTN俄语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN-PYCCNN/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
+      "reason": "URL contains a channel token for CGTN, not CGTN俄语"
+    },
+    {
+      "channel": "CGTN阿语",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "http://10.255.127.35:6060/gitv_live/G_CGTN_A/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2",
+      "reason": "URL contains a channel token for CGTN, not CGTN阿语"
+    },
+    {
+      "channel": "凤凰卫视中文台",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixtv_hd",
+      "reason": "URL contains a channel token for 凤凰卫视, not 凤凰卫视中文台"
+    },
+    {
+      "channel": "凤凰卫视资讯台",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixinfo_hd",
+      "reason": "URL contains a channel token for 凤凰卫视, not 凤凰卫视资讯台"
+    },
+    {
+      "channel": "凤凰卫视香港台",
+      "source": "zzzzzhy/CHINA-IPTV unicast",
+      "url": "https://cdn9.163189.xyz/smt3.1.1.php?id=hkphoenix_twn",
+      "reason": "URL contains a channel token for 凤凰卫视, not 凤凰卫视香港台"
+    },
+    {
       "channel": "支持作者",
       "source": "vbskycn/iptv",
       "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4",
@@ -4800,12 +4802,18 @@
       "source": "legacy snapshot",
       "url": "http://cdn.adultiptv.net/pov.m3u8",
       "reason": "same endpoint is listed for conflicting channel identities (PORNSTAR, POV)"
+    },
+    {
+      "channel": "&amp;Flix HD",
+      "source": "suxuang/myIPTV",
+      "url": "http://89.187.177.137:8081/&FLIX/index.m3u8",
+      "reason": "same endpoint is listed for conflicting channel identities (AMPFLIX, FLIX)"
     }
   ],
   "channels": [
     {
       "name": "CETV-1",
-      "url": "http://198.204.228.26/live/cetv1hd.m3u8",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub",
       "source": "Guovin/iptv-api",
       "group": "央视频道",
       "tvg_id": "CETV-1",
@@ -4816,8 +4824,8 @@
       ],
       "identity_reason": "",
       "key": "CETV1",
-      "latency_ms": 88,
-      "speed_kbps": 51557,
+      "latency_ms": 134,
+      "speed_kbps": 15603,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -4826,7 +4834,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1670.8039010495904,
+      "score": 1615.7792985188228,
       "reason": ""
     },
     {
@@ -4841,17 +4849,17 @@
       ],
       "identity_reason": "",
       "key": "CETV3CNSD",
-      "latency_ms": 128,
-      "speed_kbps": 38256,
+      "latency_ms": 119,
+      "speed_kbps": 15721,
       "width": 720,
       "height": 576,
       "basic_ok": true,
       "video_ok": true,
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
-      "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1377.6693370567334,
+      "content_identity_status": "matched",
+      "content_identity_reason": "picture watermark matches channel label",
+      "score": 1343.8130499505114,
       "reason": ""
     },
     {
@@ -4867,8 +4875,8 @@
       ],
       "identity_reason": "",
       "key": "CETV3",
-      "latency_ms": 94,
-      "speed_kbps": 50707,
+      "latency_ms": 198,
+      "speed_kbps": 15620,
       "width": 720,
       "height": 576,
       "basic_ok": true,
@@ -4877,12 +4885,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1296.7323758409152,
+      "score": 1242.0396197752743,
       "reason": ""
     },
     {
       "name": "兵器科技",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs",
       "source": "Guovin/iptv-api",
       "group": "央视频道",
       "tvg_id": "兵器科技",
@@ -4893,8 +4901,8 @@
       ],
       "identity_reason": "",
       "key": "兵器科技",
-      "latency_ms": 118,
-      "speed_kbps": 68804,
+      "latency_ms": 1120,
+      "speed_kbps": 13261,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -4903,12 +4911,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1680.7673647488693,
+      "score": 1569.433548609082,
       "reason": ""
     },
     {
       "name": "女性时尚",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
       "source": "Guovin/iptv-api",
       "group": "央视频道",
       "tvg_id": "女性时尚",
@@ -4919,8 +4927,8 @@
       ],
       "identity_reason": "",
       "key": "女性时尚",
-      "latency_ms": 109,
-      "speed_kbps": 50937,
+      "latency_ms": 143,
+      "speed_kbps": 15045,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -4929,7 +4937,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1669.4402712747203,
+      "score": 1613.976384652846,
       "reason": ""
     },
     {
@@ -4945,8 +4953,8 @@
       ],
       "identity_reason": "",
       "key": "电视指南",
-      "latency_ms": 122,
-      "speed_kbps": 47108,
+      "latency_ms": 301,
+      "speed_kbps": 15015,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -4955,12 +4963,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1656.7750087555355,
+      "score": 1600.1539839932443,
       "reason": ""
     },
     {
       "name": "风云音乐",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
       "source": "Guovin/iptv-api",
       "group": "央视频道",
       "tvg_id": "风云音乐",
@@ -4971,8 +4979,8 @@
       ],
       "identity_reason": "",
       "key": "风云音乐",
-      "latency_ms": 116,
-      "speed_kbps": 51803,
+      "latency_ms": 134,
+      "speed_kbps": 15547,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -4981,12 +4989,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1668.5636610234126,
+      "score": 1617.0814513656212,
       "reason": ""
     },
     {
       "name": "东南卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd",
+      "url": "http://107.150.60.122/live/dnwshd.m3u8",
       "source": "Guovin/iptv-api",
       "group": "卫视频道",
       "tvg_id": "东南卫视",
@@ -4997,8 +5005,8 @@
       ],
       "identity_reason": "",
       "key": "东南卫视",
-      "latency_ms": 1090,
-      "speed_kbps": 46817,
+      "latency_ms": 220,
+      "speed_kbps": 15651,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5007,7 +5015,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1626.5498262088308,
+      "score": 1612.6055066286924,
       "reason": ""
     },
     {
@@ -5023,8 +5031,8 @@
       ],
       "identity_reason": "",
       "key": "云南卫视",
-      "latency_ms": 117,
-      "speed_kbps": 52705,
+      "latency_ms": 306,
+      "speed_kbps": 15583,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5033,7 +5041,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1669.2707865493446,
+      "score": 1608.9770515775715,
       "reason": ""
     },
     {
@@ -5049,8 +5057,8 @@
       ],
       "identity_reason": "",
       "key": "内蒙古卫视",
-      "latency_ms": 85,
-      "speed_kbps": 47601,
+      "latency_ms": 208,
+      "speed_kbps": 15336,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5059,7 +5067,33 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1663.4721916742965,
+      "score": 1609.5389324083446,
+      "reason": ""
+    },
+    {
+      "name": "农林卫视",
+      "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8",
+      "source": "vbskycn/iptv",
+      "group": "卫视频道",
+      "tvg_id": "农林卫视",
+      "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/农林卫视.png",
+      "supporting_sources": [
+        "suxuang/myIPTV",
+        "vbskycn/iptv"
+      ],
+      "identity_reason": "",
+      "key": "农林卫视",
+      "latency_ms": 401,
+      "speed_kbps": 4495,
+      "width": 720,
+      "height": 576,
+      "basic_ok": true,
+      "video_ok": true,
+      "video_probe_status": "passed",
+      "video_probe_attempts": 2,
+      "content_identity_status": "unreadable",
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1056.121828678721,
       "reason": ""
     },
     {
@@ -5075,8 +5109,8 @@
       ],
       "identity_reason": "",
       "key": "厦门卫视",
-      "latency_ms": 75,
-      "speed_kbps": 47495,
+      "latency_ms": 198,
+      "speed_kbps": 15349,
       "width": 720,
       "height": 576,
       "basic_ok": true,
@@ -5085,12 +5119,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1499.2316008831162,
+      "score": 1445.429698118038,
       "reason": ""
     },
     {
       "name": "四川卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
       "source": "Guovin/iptv-api",
       "group": "卫视频道",
       "tvg_id": "四川卫视",
@@ -5101,8 +5135,8 @@
       ],
       "identity_reason": "",
       "key": "四川卫视",
-      "latency_ms": 134,
-      "speed_kbps": 46175,
+      "latency_ms": 309,
+      "speed_kbps": 15036,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5111,7 +5145,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1658.6142775478181,
+      "score": 1604.661479444999,
       "reason": ""
     },
     {
@@ -5127,8 +5161,8 @@
       ],
       "identity_reason": "",
       "key": "大湾区卫视",
-      "latency_ms": 130,
-      "speed_kbps": 46760,
+      "latency_ms": 1145,
+      "speed_kbps": 15607,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5137,7 +5171,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1663.5708394417218,
+      "score": 1575.4836588641667,
       "reason": ""
     },
     {
@@ -5153,8 +5187,8 @@
       ],
       "identity_reason": "",
       "key": "天津卫视",
-      "latency_ms": 112,
-      "speed_kbps": 75843,
+      "latency_ms": 308,
+      "speed_kbps": 25681,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5162,8 +5196,34 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1681.2442926569984,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1626.545392951329,
+      "reason": ""
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8",
+      "source": "vbskycn/iptv",
+      "group": "卫视频道",
+      "tvg_id": "宁夏卫视",
+      "logo": "https://live.fanmingming.cn/tv/宁夏卫视.png",
+      "supporting_sources": [
+        "suxuang/myIPTV",
+        "vbskycn/iptv"
+      ],
+      "identity_reason": "",
+      "key": "宁夏卫视",
+      "latency_ms": 410,
+      "speed_kbps": 4439,
+      "width": 720,
+      "height": 576,
+      "basic_ok": true,
+      "video_ok": true,
+      "video_probe_status": "passed",
+      "video_probe_attempts": 2,
+      "content_identity_status": "unreadable",
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1085.5222667694497,
       "reason": ""
     },
     {
@@ -5179,8 +5239,8 @@
       ],
       "identity_reason": "",
       "key": "山东卫视",
-      "latency_ms": 136,
-      "speed_kbps": 34543,
+      "latency_ms": 313,
+      "speed_kbps": 24682,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5189,7 +5249,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1650.2243930621903,
+      "score": 1628.6016405075588,
       "reason": ""
     },
     {
@@ -5205,8 +5265,8 @@
       ],
       "identity_reason": "",
       "key": "山西卫视",
-      "latency_ms": 123,
-      "speed_kbps": 73708,
+      "latency_ms": 309,
+      "speed_kbps": 23721,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5215,7 +5275,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1679.568448086553,
+      "score": 1623.06929643345,
       "reason": ""
     },
     {
@@ -5231,8 +5291,8 @@
       ],
       "identity_reason": "",
       "key": "广西卫视",
-      "latency_ms": 130,
-      "speed_kbps": 83758,
+      "latency_ms": 319,
+      "speed_kbps": 25274,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5241,7 +5301,33 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1684.8206215113394,
+      "score": 1625.4139718512317,
+      "reason": ""
+    },
+    {
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "source": "Guovin/iptv-api",
+      "group": "卫视频道",
+      "tvg_id": "延边卫视",
+      "logo": "https://live.fanmingming.cn/tv/延边卫视.png",
+      "supporting_sources": [
+        "Guovin/TV",
+        "Guovin/iptv-api"
+      ],
+      "identity_reason": "",
+      "key": "延边卫视",
+      "latency_ms": 2383,
+      "speed_kbps": 1259,
+      "width": 1920,
+      "height": 1080,
+      "basic_ok": true,
+      "video_ok": true,
+      "video_probe_status": "passed",
+      "video_probe_attempts": 3,
+      "content_identity_status": "unreadable",
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1398.46532074018,
       "reason": ""
     },
     {
@@ -5257,8 +5343,8 @@
       ],
       "identity_reason": "",
       "key": "新疆卫视",
-      "latency_ms": 129,
-      "speed_kbps": 51897,
+      "latency_ms": 311,
+      "speed_kbps": 15097,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5267,7 +5353,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1665.4696059536138,
+      "score": 1604.7567116177852,
       "reason": ""
     },
     {
@@ -5283,8 +5369,8 @@
       ],
       "identity_reason": "",
       "key": "江西卫视",
-      "latency_ms": 122,
-      "speed_kbps": 42727,
+      "latency_ms": 308,
+      "speed_kbps": 8470,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5293,33 +5379,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1658.660772328261,
-      "reason": ""
-    },
-    {
-      "name": "河北卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
-      "source": "Guovin/iptv-api",
-      "group": "卫视频道",
-      "tvg_id": "河北卫视",
-      "logo": "https://live.fanmingming.cn/tv/河北卫视.png",
-      "supporting_sources": [
-        "Guovin/TV",
-        "Guovin/iptv-api"
-      ],
-      "identity_reason": "",
-      "key": "河北卫视",
-      "latency_ms": 126,
-      "speed_kbps": 52483,
-      "width": 1920,
-      "height": 1080,
-      "basic_ok": true,
-      "video_ok": true,
-      "video_probe_status": "passed",
-      "video_probe_attempts": 2,
-      "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1662.0967974728787,
+      "score": 1581.186374381554,
       "reason": ""
     },
     {
@@ -5335,8 +5395,8 @@
       ],
       "identity_reason": "",
       "key": "河南卫视",
-      "latency_ms": 111,
-      "speed_kbps": 72639,
+      "latency_ms": 316,
+      "speed_kbps": 24213,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5345,12 +5405,38 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1644.1638250913406,
+      "score": 1588.5036767155855,
+      "reason": ""
+    },
+    {
+      "name": "海南卫视",
+      "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+      "source": "Guovin/TV",
+      "group": "卫视频道",
+      "tvg_id": "海南卫视",
+      "logo": "https://live.fanmingming.cn/tv/海南卫视.png",
+      "supporting_sources": [
+        "Guovin/TV",
+        "suxuang/myIPTV"
+      ],
+      "identity_reason": "",
+      "key": "海南卫视",
+      "latency_ms": 400,
+      "speed_kbps": 4340,
+      "width": 1920,
+      "height": 1080,
+      "basic_ok": true,
+      "video_ok": true,
+      "video_probe_status": "passed",
+      "video_probe_attempts": 2,
+      "content_identity_status": "unreadable",
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1158.8872108701835,
       "reason": ""
     },
     {
       "name": "深圳卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
       "source": "Guovin/iptv-api",
       "group": "卫视频道",
       "tvg_id": "深圳卫视",
@@ -5361,8 +5447,8 @@
       ],
       "identity_reason": "",
       "key": "深圳卫视",
-      "latency_ms": 136,
-      "speed_kbps": 32129,
+      "latency_ms": 318,
+      "speed_kbps": 15102,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5371,12 +5457,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1645.4019313560038,
+      "score": 1607.1400501226892,
       "reason": ""
     },
     {
       "name": "湖北卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
+      "url": "http://107.150.60.122/live/hbwshd.m3u8",
       "source": "Guovin/iptv-api",
       "group": "卫视频道",
       "tvg_id": "湖北卫视",
@@ -5387,8 +5473,8 @@
       ],
       "identity_reason": "",
       "key": "湖北卫视",
-      "latency_ms": 1083,
-      "speed_kbps": 43710,
+      "latency_ms": 202,
+      "speed_kbps": 15184,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5397,12 +5483,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1623.8577528362919,
+      "score": 1612.0144183768584,
       "reason": ""
     },
     {
       "name": "甘肃卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
       "source": "Guovin/iptv-api",
       "group": "卫视频道",
       "tvg_id": "甘肃卫视",
@@ -5413,8 +5499,8 @@
       ],
       "identity_reason": "",
       "key": "甘肃卫视",
-      "latency_ms": 130,
-      "speed_kbps": 50867,
+      "latency_ms": 316,
+      "speed_kbps": 15632,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5423,7 +5509,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1667.214491857743,
+      "score": 1608.7129326252768,
       "reason": ""
     },
     {
@@ -5439,8 +5525,8 @@
       ],
       "identity_reason": "",
       "key": "西藏卫视",
-      "latency_ms": 410,
-      "speed_kbps": 4326,
+      "latency_ms": 1087,
+      "speed_kbps": 4039,
       "width": 720,
       "height": 576,
       "basic_ok": true,
@@ -5449,7 +5535,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1318.1524738337323,
+      "score": 1288.2610489579588,
       "reason": ""
     },
     {
@@ -5465,8 +5551,8 @@
       ],
       "identity_reason": "",
       "key": "贵州卫视",
-      "latency_ms": 78,
-      "speed_kbps": 51091,
+      "latency_ms": 209,
+      "speed_kbps": 14698,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5475,12 +5561,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1669.4846667586453,
+      "score": 1610.3264571527527,
       "reason": ""
     },
     {
       "name": "辽宁卫视",
-      "url": "http://107.150.60.122/live/lnwshd.m3u8",
+      "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
       "source": "Guovin/iptv-api",
       "group": "卫视频道",
       "tvg_id": "辽宁卫视",
@@ -5491,8 +5577,8 @@
       ],
       "identity_reason": "",
       "key": "辽宁卫视",
-      "latency_ms": 80,
-      "speed_kbps": 52503,
+      "latency_ms": 205,
+      "speed_kbps": 15520,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5501,7 +5587,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1669.2583274028868,
+      "score": 1614.166221489718,
       "reason": ""
     },
     {
@@ -5517,8 +5603,8 @@
       ],
       "identity_reason": "",
       "key": "重庆卫视",
-      "latency_ms": 135,
-      "speed_kbps": 73823,
+      "latency_ms": 318,
+      "speed_kbps": 24534,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5527,7 +5613,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1679.1559227040793,
+      "score": 1624.1678255798759,
       "reason": ""
     },
     {
@@ -5543,8 +5629,8 @@
       ],
       "identity_reason": "",
       "key": "陕西卫视",
-      "latency_ms": 1021,
-      "speed_kbps": 52055,
+      "latency_ms": 1086,
+      "speed_kbps": 10055,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5553,7 +5639,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1629.9211739803916,
+      "score": 1556.16624727949,
       "reason": ""
     },
     {
@@ -5569,8 +5655,8 @@
       ],
       "identity_reason": "",
       "key": "青海卫视",
-      "latency_ms": 123,
-      "speed_kbps": 78392,
+      "latency_ms": 360,
+      "speed_kbps": 25142,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5579,7 +5665,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1682.2350046962674,
+      "score": 1623.5473340609883,
       "reason": ""
     },
     {
@@ -5595,8 +5681,8 @@
       ],
       "identity_reason": "",
       "key": "黑龙江卫视",
-      "latency_ms": 137,
-      "speed_kbps": 80305,
+      "latency_ms": 314,
+      "speed_kbps": 24244,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5605,7 +5691,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1669.4559067308182,
+      "score": 1610.5681508361213,
       "reason": ""
     },
     {
@@ -5620,8 +5706,8 @@
       ],
       "identity_reason": "",
       "key": "SUPREMEMASTERTV",
-      "latency_ms": 452,
-      "speed_kbps": 20415,
+      "latency_ms": 61,
+      "speed_kbps": 263676,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -5630,7 +5716,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1453.6002584133755,
+      "score": 1581.1917142859481,
       "reason": ""
     },
     {
@@ -5646,8 +5732,8 @@
       ],
       "identity_reason": "",
       "key": "TVBSASIA",
-      "latency_ms": 414,
-      "speed_kbps": 13587,
+      "latency_ms": 45,
+      "speed_kbps": 74776,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5656,7 +5742,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1551.0425506040651,
+      "score": 1639.68132877011,
       "reason": ""
     },
     {
@@ -5673,8 +5759,8 @@
       ],
       "identity_reason": "",
       "key": "TVBS亚洲",
-      "latency_ms": 682,
-      "speed_kbps": 16703,
+      "latency_ms": 52,
+      "speed_kbps": 65841,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5683,7 +5769,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1590.6265229287862,
+      "score": 1675.2140183666156,
       "reason": ""
     },
     {
@@ -5699,8 +5785,8 @@
       ],
       "identity_reason": "",
       "key": "东森超视",
-      "latency_ms": 91,
-      "speed_kbps": 19296,
+      "latency_ms": 30,
+      "speed_kbps": 70792,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5709,7 +5795,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1588.3601074546152,
+      "score": 1647.114855467483,
       "reason": ""
     },
     {
@@ -5725,8 +5811,8 @@
       ],
       "identity_reason": "",
       "key": "凤凰中文",
-      "latency_ms": 464,
-      "speed_kbps": 1713,
+      "latency_ms": 406,
+      "speed_kbps": 1634,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -5735,7 +5821,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1387.535949749187,
+      "score": 1387.8813052344533,
       "reason": ""
     },
     {
@@ -5751,8 +5837,8 @@
       ],
       "identity_reason": "",
       "key": "凤凰资讯",
-      "latency_ms": 475,
-      "speed_kbps": 1316,
+      "latency_ms": 400,
+      "speed_kbps": 1349,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -5761,7 +5847,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1381.960700043333,
+      "score": 1386.0368508980991,
       "reason": ""
     },
     {
@@ -5777,8 +5863,8 @@
       ],
       "identity_reason": "",
       "key": "ARIRANG",
-      "latency_ms": 803,
-      "speed_kbps": 3679,
+      "latency_ms": 722,
+      "speed_kbps": 18250,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5787,7 +5873,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1522.4628575283764,
+      "score": 1595.0401571981552,
       "reason": ""
     },
     {
@@ -5802,8 +5888,8 @@
       ],
       "identity_reason": "",
       "key": "SPORTSGRID",
-      "latency_ms": 248,
-      "speed_kbps": 83782,
+      "latency_ms": 134,
+      "speed_kbps": 667553,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5811,8 +5897,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1679.9184071897052,
+      "content_identity_reason": "no channel watermark was recognized (OCR: TW)",
+      "score": 1774.3256044318803,
       "reason": ""
     },
     {
@@ -5828,8 +5914,8 @@
       ],
       "identity_reason": "",
       "key": "988",
-      "latency_ms": 326,
-      "speed_kbps": 106162,
+      "latency_ms": 431,
+      "speed_kbps": 145707,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5838,7 +5924,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1692.479846584757,
+      "score": 1701.9912927869652,
       "reason": ""
     },
     {
@@ -5853,8 +5939,8 @@
       ],
       "identity_reason": "",
       "key": "TRAVELXP",
-      "latency_ms": 203,
-      "speed_kbps": 63247,
+      "latency_ms": 25,
+      "speed_kbps": 1101900,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5862,8 +5948,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1664.114326363569,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1794.9567206354714,
       "reason": ""
     },
     {
@@ -5879,8 +5965,8 @@
       ],
       "identity_reason": "",
       "key": "WILDEARTH",
-      "latency_ms": 215,
-      "speed_kbps": 87129,
+      "latency_ms": 251,
+      "speed_kbps": 17816,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5889,7 +5975,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1685.651178330817,
+      "score": 1615.5265210830917,
       "reason": ""
     },
     {
@@ -5906,17 +5992,17 @@
       ],
       "identity_reason": "",
       "key": "之江纪录",
-      "latency_ms": 915,
-      "speed_kbps": 4837,
+      "latency_ms": 559,
+      "speed_kbps": 5685,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
       "video_ok": true,
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
-      "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1510.1423351369522,
+      "content_identity_status": "matched",
+      "content_identity_reason": "picture watermark matches channel label",
+      "score": 1531.4105612356104,
       "reason": ""
     },
     {
@@ -5932,8 +6018,8 @@
       ],
       "identity_reason": "",
       "key": "南国都市",
-      "latency_ms": 2353,
-      "speed_kbps": 4221,
+      "latency_ms": 984,
+      "speed_kbps": 4191,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -5942,7 +6028,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1443.2910734187308,
+      "score": 1498.6893338808884,
       "reason": ""
     },
     {
@@ -5958,8 +6044,8 @@
       ],
       "identity_reason": "",
       "key": "哆啦A梦",
-      "latency_ms": 423,
-      "speed_kbps": 43783,
+      "latency_ms": 519,
+      "speed_kbps": 21097,
       "width": 1280,
       "height": 960,
       "basic_ok": true,
@@ -5968,7 +6054,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1537.2524957165488,
+      "score": 1502.7594769383907,
       "reason": ""
     },
     {
@@ -5984,8 +6070,8 @@
       ],
       "identity_reason": "",
       "key": "喜羊羊与灰太狼",
-      "latency_ms": 415,
-      "speed_kbps": 43380,
+      "latency_ms": 470,
+      "speed_kbps": 22477,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -5993,8 +6079,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1506.4522729767893,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1476.741825850471,
       "reason": ""
     },
     {
@@ -6010,8 +6096,8 @@
       ],
       "identity_reason": "",
       "key": "灌篮高手",
-      "latency_ms": 1243,
-      "speed_kbps": 5826,
+      "latency_ms": 902,
+      "speed_kbps": 5985,
       "width": 960,
       "height": 720,
       "basic_ok": true,
@@ -6019,8 +6105,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1363.3986995842104,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1379.1510356518957,
       "reason": ""
     },
     {
@@ -6036,8 +6122,8 @@
       ],
       "identity_reason": "",
       "key": "笑看风云",
-      "latency_ms": 634,
-      "speed_kbps": 33877,
+      "latency_ms": 432,
+      "speed_kbps": 19998,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6046,26 +6132,50 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1602.1905550320578,
+      "score": 1588.404012781912,
+      "reason": ""
+    },
+    {
+      "name": "谈判专家",
+      "url": "https://live.metshop.top/yy/1382735560",
+      "source": "vbskycn/iptv",
+      "group": "其他频道",
+      "tvg_id": "谈判专家",
+      "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png",
+      "supporting_sources": [
+        "suxuang/myIPTV",
+        "vbskycn/iptv"
+      ],
+      "identity_reason": "",
+      "key": "谈判专家",
+      "latency_ms": 1502,
+      "speed_kbps": 5151,
+      "width": 1280,
+      "height": 720,
+      "basic_ok": true,
+      "video_ok": true,
+      "video_probe_status": "passed",
+      "video_probe_attempts": 2,
+      "content_identity_status": "unreadable",
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1341.3930441356383,
       "reason": ""
     },
     {
       "name": "中华小当家",
-      "url": "https://live.metshop.top/huya/11342413",
+      "url": "https://live.ottiptv.cc/huya/11342413",
       "source": "Guovin/iptv-api",
       "group": "动画频道",
       "tvg_id": "中华小当家",
       "logo": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/中华小当家.png",
       "supporting_sources": [
         "Guovin/TV",
-        "Guovin/iptv-api",
-        "suxuang/myIPTV",
-        "vbskycn/iptv"
+        "Guovin/iptv-api"
       ],
       "identity_reason": "",
       "key": "中华小当家",
-      "latency_ms": 960,
-      "speed_kbps": 31756,
+      "latency_ms": 436,
+      "speed_kbps": 22824,
       "width": 640,
       "height": 432,
       "basic_ok": true,
@@ -6074,7 +6184,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1378.5682135304949,
+      "score": 1434.696766017874,
       "reason": ""
     },
     {
@@ -6091,8 +6201,8 @@
       ],
       "identity_reason": "",
       "key": "浙江少儿",
-      "latency_ms": 996,
-      "speed_kbps": 4726,
+      "latency_ms": 713,
+      "speed_kbps": 5759,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6101,7 +6211,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1506.989191962113,
+      "score": 1526.9026849424563,
       "reason": ""
     },
     {
@@ -6117,8 +6227,8 @@
       ],
       "identity_reason": "",
       "key": "3",
-      "latency_ms": 1440,
-      "speed_kbps": 4080,
+      "latency_ms": 1538,
+      "speed_kbps": 5190,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6127,7 +6237,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1447.0906031057657,
+      "score": 1455.4795040912968,
       "reason": ""
     },
     {
@@ -6145,8 +6255,8 @@
       ],
       "identity_reason": "",
       "key": "海绵宝宝",
-      "latency_ms": 1202,
-      "speed_kbps": 953,
+      "latency_ms": 1145,
+      "speed_kbps": 1538,
       "width": 626,
       "height": 480,
       "basic_ok": true,
@@ -6154,27 +6264,25 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1138.533039812819,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1183.617561256673,
       "reason": ""
     },
     {
       "name": "猫和老鼠",
-      "url": "https://live.metshop.top/huya/11352879",
+      "url": "https://live.ottiptv.cc/huya/11352879",
       "source": "Guovin/iptv-api",
       "group": "动画频道",
       "tvg_id": "猫和老鼠",
       "logo": "https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png",
       "supporting_sources": [
         "Guovin/TV",
-        "Guovin/iptv-api",
-        "suxuang/myIPTV",
-        "vbskycn/iptv"
+        "Guovin/iptv-api"
       ],
       "identity_reason": "",
       "key": "猫和老鼠",
-      "latency_ms": 939,
-      "speed_kbps": 5708,
+      "latency_ms": 1319,
+      "speed_kbps": 5372,
       "width": 544,
       "height": 364,
       "basic_ok": true,
@@ -6183,7 +6291,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1216.0805507348957,
+      "score": 1332.2150844123207,
       "reason": ""
     },
     {
@@ -6199,8 +6307,8 @@
       ],
       "identity_reason": "",
       "key": "韩国EBS少儿",
-      "latency_ms": 968,
-      "speed_kbps": 5243,
+      "latency_ms": 693,
+      "speed_kbps": 5918,
       "width": 640,
       "height": 360,
       "basic_ok": true,
@@ -6208,13 +6316,13 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1323.7553049154906,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1340.9437891327873,
       "reason": ""
     },
     {
       "name": "天津体育",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5",
       "source": "Guovin/iptv-api",
       "group": "体育频道",
       "tvg_id": "天津体育",
@@ -6225,8 +6333,8 @@
       ],
       "identity_reason": "",
       "key": "天津体育",
-      "latency_ms": 133,
-      "speed_kbps": 42516,
+      "latency_ms": 308,
+      "speed_kbps": 15489,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6235,7 +6343,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1539.8810948502871,
+      "score": 1494.5878170333895,
       "reason": ""
     },
     {
@@ -6251,8 +6359,8 @@
       ],
       "identity_reason": "",
       "key": "央视台球",
-      "latency_ms": 129,
-      "speed_kbps": 47614,
+      "latency_ms": 137,
+      "speed_kbps": 15349,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6261,7 +6369,33 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1665.720426489064,
+      "score": 1616.4067047405547,
+      "reason": ""
+    },
+    {
+      "name": "广东体育",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub",
+      "source": "Guovin/iptv-api",
+      "group": "体育频道",
+      "tvg_id": "广东体育",
+      "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/广东体育.png",
+      "supporting_sources": [
+        "Guovin/TV",
+        "Guovin/iptv-api"
+      ],
+      "identity_reason": "",
+      "key": "广东体育",
+      "latency_ms": 127,
+      "speed_kbps": 15309,
+      "width": 1280,
+      "height": 720,
+      "basic_ok": true,
+      "video_ok": true,
+      "video_probe_status": "passed",
+      "video_probe_attempts": 2,
+      "content_identity_status": "unreadable",
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1323.4446208624524,
       "reason": ""
     },
     {
@@ -6277,8 +6411,8 @@
       ],
       "identity_reason": "",
       "key": "风云足球",
-      "latency_ms": 149,
-      "speed_kbps": 48683,
+      "latency_ms": 142,
+      "speed_kbps": 15423,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6287,7 +6421,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1664.5551337719198,
+      "score": 1615.0903639903697,
       "reason": ""
     },
     {
@@ -6303,8 +6437,8 @@
       ],
       "identity_reason": "",
       "key": "CHC动作电影",
-      "latency_ms": 80,
-      "speed_kbps": 14975,
+      "latency_ms": 202,
+      "speed_kbps": 15295,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6313,7 +6447,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1613.6367517421575,
+      "score": 1609.6806580370758,
       "reason": ""
     },
     {
@@ -6329,8 +6463,8 @@
       ],
       "identity_reason": "",
       "key": "CHC家庭影院",
-      "latency_ms": 80,
-      "speed_kbps": 15593,
+      "latency_ms": 216,
+      "speed_kbps": 15312,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6338,8 +6472,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1618.0395471649233,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1611.8177435008058,
       "reason": ""
     },
     {
@@ -6355,8 +6489,8 @@
       ],
       "identity_reason": "",
       "key": "仙剑奇侠传",
-      "latency_ms": 1275,
-      "speed_kbps": 5731,
+      "latency_ms": 1288,
+      "speed_kbps": 7074,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6365,7 +6499,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1478.6372484218246,
+      "score": 1487.3031373959357,
       "reason": ""
     },
     {
@@ -6381,8 +6515,8 @@
       ],
       "identity_reason": "",
       "key": "倚天屠龙记",
-      "latency_ms": 400,
-      "speed_kbps": 41778,
+      "latency_ms": 701,
+      "speed_kbps": 19289,
       "width": 640,
       "height": 480,
       "basic_ok": true,
@@ -6391,7 +6525,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1443.983674263604,
+      "score": 1399.4416916332177,
       "reason": ""
     },
     {
@@ -6407,8 +6541,8 @@
       ],
       "identity_reason": "",
       "key": "刑事侦缉档案",
-      "latency_ms": 784,
-      "speed_kbps": 38216,
+      "latency_ms": 483,
+      "speed_kbps": 19504,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6417,7 +6551,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1601.406674844138,
+      "score": 1585.2814420155762,
       "reason": ""
     },
     {
@@ -6433,8 +6567,8 @@
       ],
       "identity_reason": "",
       "key": "刘德华电影",
-      "latency_ms": 395,
-      "speed_kbps": 45601,
+      "latency_ms": 631,
+      "speed_kbps": 23456,
       "width": 1280,
       "height": 544,
       "basic_ok": true,
@@ -6443,7 +6577,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1486.8853352492513,
+      "score": 1449.619051340984,
       "reason": ""
     },
     {
@@ -6459,8 +6593,8 @@
       ],
       "identity_reason": "",
       "key": "创世纪",
-      "latency_ms": 567,
-      "speed_kbps": 36315,
+      "latency_ms": 675,
+      "speed_kbps": 19090,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6469,7 +6603,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1607.8783387882238,
+      "score": 1576.672854165709,
       "reason": ""
     },
     {
@@ -6485,8 +6619,8 @@
       ],
       "identity_reason": "",
       "key": "功夫电影",
-      "latency_ms": 416,
-      "speed_kbps": 37950,
+      "latency_ms": 535,
+      "speed_kbps": 20287,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6494,8 +6628,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1500.6243679557058,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1469.70500722586,
       "reason": ""
     },
     {
@@ -6511,8 +6645,8 @@
       ],
       "identity_reason": "",
       "key": "古天乐电影",
-      "latency_ms": 428,
-      "speed_kbps": 42425,
+      "latency_ms": 471,
+      "speed_kbps": 22514,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6521,7 +6655,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1504.968811179522,
+      "score": 1476.7730130593086,
       "reason": ""
     },
     {
@@ -6537,8 +6671,8 @@
       ],
       "identity_reason": "",
       "key": "周星驰电影",
-      "latency_ms": 423,
-      "speed_kbps": 38693,
+      "latency_ms": 434,
+      "speed_kbps": 23202,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6547,7 +6681,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1616.3835490917363,
+      "score": 1594.755816191089,
       "reason": ""
     },
     {
@@ -6563,8 +6697,8 @@
       ],
       "identity_reason": "",
       "key": "大唐双龙传",
-      "latency_ms": 649,
-      "speed_kbps": 39007,
+      "latency_ms": 736,
+      "speed_kbps": 19368,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6573,7 +6707,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1607.6933627665658,
+      "score": 1574.8585906169378,
       "reason": ""
     },
     {
@@ -6589,8 +6723,8 @@
       ],
       "identity_reason": "",
       "key": "大时代",
-      "latency_ms": 414,
-      "speed_kbps": 46761,
+      "latency_ms": 446,
+      "speed_kbps": 20382,
       "width": 1920,
       "height": 960,
       "basic_ok": true,
@@ -6599,7 +6733,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1601.9005448682942,
+      "score": 1565.6272098049803,
       "reason": ""
     },
     {
@@ -6615,8 +6749,8 @@
       ],
       "identity_reason": "",
       "key": "妙手仁心",
-      "latency_ms": 429,
-      "speed_kbps": 47121,
+      "latency_ms": 461,
+      "speed_kbps": 19931,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6625,7 +6759,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1624.6724760757954,
+      "score": 1587.0987639775954,
       "reason": ""
     },
     {
@@ -6641,8 +6775,8 @@
       ],
       "identity_reason": "",
       "key": "宇宙科幻合集",
-      "latency_ms": 645,
-      "speed_kbps": 32420,
+      "latency_ms": 732,
+      "speed_kbps": 19491,
       "width": 720,
       "height": 400,
       "basic_ok": true,
@@ -6650,8 +6784,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1421.2878941121471,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1396.7325844139968,
       "reason": ""
     },
     {
@@ -6667,8 +6801,8 @@
       ],
       "identity_reason": "",
       "key": "寻秦记",
-      "latency_ms": 424,
-      "speed_kbps": 35023,
+      "latency_ms": 663,
+      "speed_kbps": 19549,
       "width": 1024,
       "height": 768,
       "basic_ok": true,
@@ -6677,7 +6811,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1483.3136514094076,
+      "score": 1449.4643853985272,
       "reason": ""
     },
     {
@@ -6695,8 +6829,8 @@
       ],
       "identity_reason": "",
       "key": "封神榜",
-      "latency_ms": 866,
-      "speed_kbps": 43342,
+      "latency_ms": 721,
+      "speed_kbps": 22643,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6705,7 +6839,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1575.5023093155203,
+      "score": 1553.284960953956,
       "reason": ""
     },
     {
@@ -6723,8 +6857,8 @@
       ],
       "identity_reason": "",
       "key": "射雕英雄传",
-      "latency_ms": 385,
-      "speed_kbps": 46330,
+      "latency_ms": 852,
+      "speed_kbps": 22625,
       "width": 1274,
       "height": 670,
       "basic_ok": true,
@@ -6733,7 +6867,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1475.792842280154,
+      "score": 1426.175175194553,
       "reason": ""
     },
     {
@@ -6749,8 +6883,8 @@
       ],
       "identity_reason": "",
       "key": "强森电影",
-      "latency_ms": 450,
-      "speed_kbps": 37525,
+      "latency_ms": 485,
+      "speed_kbps": 21214,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6759,7 +6893,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1498.7769335418625,
+      "score": 1473.6388412881147,
       "reason": ""
     },
     {
@@ -6775,8 +6909,8 @@
       ],
       "identity_reason": "",
       "key": "怀旧剧场",
-      "latency_ms": 133,
-      "speed_kbps": 46658,
+      "latency_ms": 307,
+      "speed_kbps": 14157,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -6785,7 +6919,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1664.6825855138406,
+      "score": 1606.1078320832237,
       "reason": ""
     },
     {
@@ -6801,8 +6935,8 @@
       ],
       "identity_reason": "",
       "key": "怪兽电影",
-      "latency_ms": 412,
-      "speed_kbps": 42797,
+      "latency_ms": 430,
+      "speed_kbps": 23080,
       "width": 1280,
       "height": 694,
       "basic_ok": true,
@@ -6810,8 +6944,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1502.6586614744247,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1476.159637802955,
       "reason": ""
     },
     {
@@ -6827,8 +6961,8 @@
       ],
       "identity_reason": "",
       "key": "成龙电影",
-      "latency_ms": 663,
-      "speed_kbps": 45876,
+      "latency_ms": 465,
+      "speed_kbps": 24086,
       "width": 1024,
       "height": 576,
       "basic_ok": true,
@@ -6836,8 +6970,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1465.7759595666741,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1446.7565857683062,
       "reason": ""
     },
     {
@@ -6853,8 +6987,8 @@
       ],
       "identity_reason": "",
       "key": "战争电影",
-      "latency_ms": 398,
-      "speed_kbps": 41986,
+      "latency_ms": 559,
+      "speed_kbps": 20222,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6863,7 +6997,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1505.7186218677903,
+      "score": 1468.606111783161,
       "reason": ""
     },
     {
@@ -6879,8 +7013,8 @@
       ],
       "identity_reason": "",
       "key": "扫黄先锋",
-      "latency_ms": 604,
-      "speed_kbps": 41195,
+      "latency_ms": 495,
+      "speed_kbps": 20228,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6889,7 +7023,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1496.6554486595023,
+      "score": 1471.1789515907883,
       "reason": ""
     },
     {
@@ -6905,8 +7039,8 @@
       ],
       "identity_reason": "",
       "key": "新白娘子传奇",
-      "latency_ms": 1514,
-      "speed_kbps": 5641,
+      "latency_ms": 1127,
+      "speed_kbps": 6262,
       "width": 800,
       "height": 600,
       "basic_ok": true,
@@ -6915,7 +7049,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1324.568892806338,
+      "score": 1344.6208656700417,
       "reason": ""
     },
     {
@@ -6931,8 +7065,8 @@
       ],
       "identity_reason": "",
       "key": "无心法师",
-      "latency_ms": 435,
-      "speed_kbps": 37169,
+      "latency_ms": 617,
+      "speed_kbps": 19280,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6941,7 +7075,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1498.9643676140329,
+      "score": 1464.2214926304896,
       "reason": ""
     },
     {
@@ -6957,8 +7091,8 @@
       ],
       "identity_reason": "",
       "key": "末日电影合集",
-      "latency_ms": 1030,
-      "speed_kbps": 6188,
+      "latency_ms": 1652,
+      "speed_kbps": 6261,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6967,7 +7101,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1366.317724443471,
+      "score": 1343.8392609703694,
       "reason": ""
     },
     {
@@ -6983,8 +7117,8 @@
       ],
       "identity_reason": "",
       "key": "李连杰电影",
-      "latency_ms": 657,
-      "speed_kbps": 251,
+      "latency_ms": 441,
+      "speed_kbps": 22536,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -6993,7 +7127,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1379.5566867792581,
+      "score": 1478.0152851482176,
       "reason": ""
     },
     {
@@ -7009,8 +7143,8 @@
       ],
       "identity_reason": "",
       "key": "林正英电影",
-      "latency_ms": 646,
-      "speed_kbps": 46722,
+      "latency_ms": 397,
+      "speed_kbps": 23502,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7019,7 +7153,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1615.624432349531,
+      "score": 1596.7918471071266,
       "reason": ""
     },
     {
@@ -7035,8 +7169,8 @@
       ],
       "identity_reason": "",
       "key": "枪战电影",
-      "latency_ms": 421,
-      "speed_kbps": 40274,
+      "latency_ms": 493,
+      "speed_kbps": 19040,
       "width": 1280,
       "height": 692,
       "basic_ok": true,
@@ -7044,8 +7178,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1499.41283440792,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1465.0553454428289,
       "reason": ""
     },
     {
@@ -7061,8 +7195,8 @@
       ],
       "identity_reason": "",
       "key": "楚汉骄雄",
-      "latency_ms": 417,
-      "speed_kbps": 45712,
+      "latency_ms": 651,
+      "speed_kbps": 19900,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7071,7 +7205,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1623.8385596280912,
+      "score": 1579.4313940065208,
       "reason": ""
     },
     {
@@ -7087,8 +7221,8 @@
       ],
       "identity_reason": "",
       "key": "欢笑剧场",
-      "latency_ms": 123,
-      "speed_kbps": 47489,
+      "latency_ms": 128,
+      "speed_kbps": 15369,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7097,7 +7231,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1659.4082636041844,
+      "score": 1610.4017755306913,
       "reason": ""
     },
     {
@@ -7113,8 +7247,8 @@
       ],
       "identity_reason": "",
       "key": "武侠电影",
-      "latency_ms": 639,
-      "speed_kbps": 37957,
+      "latency_ms": 472,
+      "speed_kbps": 19356,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7123,7 +7257,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1491.7123505122406,
+      "score": 1470.1917664132736,
       "reason": ""
     },
     {
@@ -7139,8 +7273,8 @@
       ],
       "identity_reason": "",
       "key": "水浒传",
-      "latency_ms": 85,
-      "speed_kbps": 82191,
+      "latency_ms": 212,
+      "speed_kbps": 25020,
       "width": 1440,
       "height": 1080,
       "basic_ok": true,
@@ -7149,7 +7283,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1639.2682642710204,
+      "score": 1582.7148184490788,
       "reason": ""
     },
     {
@@ -7165,8 +7299,8 @@
       ],
       "identity_reason": "",
       "key": "沈腾电影",
-      "latency_ms": 423,
-      "speed_kbps": 53413,
+      "latency_ms": 450,
+      "speed_kbps": 23341,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7174,8 +7308,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1171.3870988983547,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1145.8409989055597,
       "reason": ""
     },
     {
@@ -7191,8 +7325,8 @@
       ],
       "identity_reason": "",
       "key": "法政先锋",
-      "latency_ms": 420,
-      "speed_kbps": 41362,
+      "latency_ms": 460,
+      "speed_kbps": 20488,
       "width": 1078,
       "height": 606,
       "basic_ok": true,
@@ -7200,8 +7334,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1477.3573497899577,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1446.2985158248937,
       "reason": ""
     },
     {
@@ -7217,8 +7351,8 @@
       ],
       "identity_reason": "",
       "key": "洗冤录",
-      "latency_ms": 391,
-      "speed_kbps": 36888,
+      "latency_ms": 447,
+      "speed_kbps": 19458,
       "width": 1920,
       "height": 1072,
       "basic_ok": true,
@@ -7227,7 +7361,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1614.0599185123579,
+      "score": 1585.0832439722785,
       "reason": ""
     },
     {
@@ -7243,8 +7377,8 @@
       ],
       "identity_reason": "",
       "key": "狄仁杰电影",
-      "latency_ms": 422,
-      "speed_kbps": 47772,
+      "latency_ms": 713,
+      "speed_kbps": 20071,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7252,8 +7386,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1510.3463297043752,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1462.1217160255762,
       "reason": ""
     },
     {
@@ -7269,8 +7403,8 @@
       ],
       "identity_reason": "",
       "key": "玄幻电影",
-      "latency_ms": 609,
-      "speed_kbps": 47577,
+      "latency_ms": 507,
+      "speed_kbps": 19225,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7279,7 +7413,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1502.6893005219886,
+      "score": 1468.4978490290664,
       "reason": ""
     },
     {
@@ -7295,8 +7429,8 @@
       ],
       "identity_reason": "",
       "key": "王晶电影",
-      "latency_ms": 650,
-      "speed_kbps": 39653,
+      "latency_ms": 490,
+      "speed_kbps": 22646,
       "width": 1280,
       "height": 676,
       "basic_ok": true,
@@ -7305,7 +7439,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1487.5322719581027,
+      "score": 1470.6340284991686,
       "reason": ""
     },
     {
@@ -7321,8 +7455,8 @@
       ],
       "identity_reason": "",
       "key": "甄子丹电影",
-      "latency_ms": 634,
-      "speed_kbps": 40426,
+      "latency_ms": 490,
+      "speed_kbps": 23177,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7331,7 +7465,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1609.8398752298801,
+      "score": 1592.469156220608,
       "reason": ""
     },
     {
@@ -7347,8 +7481,8 @@
       ],
       "identity_reason": "",
       "key": "笑傲江湖",
-      "latency_ms": 441,
-      "speed_kbps": 43185,
+      "latency_ms": 438,
+      "speed_kbps": 20331,
       "width": 720,
       "height": 540,
       "basic_ok": true,
@@ -7357,7 +7491,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1420.9524851670963,
+      "score": 1388.5549140496948,
       "reason": ""
     },
     {
@@ -7373,8 +7507,8 @@
       ],
       "identity_reason": "",
       "key": "第一剧场",
-      "latency_ms": 134,
-      "speed_kbps": 47313,
+      "latency_ms": 311,
+      "speed_kbps": 15126,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7383,7 +7517,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1661.0491555619326,
+      "score": 1604.6285741233364,
       "reason": ""
     },
     {
@@ -7399,8 +7533,8 @@
       ],
       "identity_reason": "",
       "key": "罪犯电影",
-      "latency_ms": 407,
-      "speed_kbps": 37319,
+      "latency_ms": 463,
+      "speed_kbps": 19821,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7409,7 +7543,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1500.258681233934,
+      "score": 1471.5792335999229,
       "reason": ""
     },
     {
@@ -7425,8 +7559,8 @@
       ],
       "identity_reason": "",
       "key": "西游记",
-      "latency_ms": 83,
-      "speed_kbps": 77355,
+      "latency_ms": 210,
+      "speed_kbps": 24833,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7435,7 +7569,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1688.5636878803327,
+      "score": 1634.310121554654,
       "reason": ""
     },
     {
@@ -7451,8 +7585,8 @@
       ],
       "identity_reason": "",
       "key": "西游记2",
-      "latency_ms": 636,
-      "speed_kbps": 16067,
+      "latency_ms": 988,
+      "speed_kbps": 18884,
       "width": 848,
       "height": 476,
       "basic_ok": true,
@@ -7461,7 +7595,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1402.8291886921627,
+      "score": 1396.6880727250896,
       "reason": ""
     },
     {
@@ -7477,8 +7611,8 @@
       ],
       "identity_reason": "",
       "key": "谍战电影",
-      "latency_ms": 406,
-      "speed_kbps": 37726,
+      "latency_ms": 435,
+      "speed_kbps": 19830,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7487,7 +7621,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1500.7681456662351,
+      "score": 1472.718881410456,
       "reason": ""
     },
     {
@@ -7503,8 +7637,8 @@
       ],
       "identity_reason": "",
       "key": "贺岁电影",
-      "latency_ms": 636,
-      "speed_kbps": 34721,
+      "latency_ms": 467,
+      "speed_kbps": 18995,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7513,7 +7647,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1603.1756263702996,
+      "score": 1584.7769324435415,
       "reason": ""
     },
     {
@@ -7529,8 +7663,8 @@
       ],
       "identity_reason": "",
       "key": "都市剧场",
-      "latency_ms": 133,
-      "speed_kbps": 53320,
+      "latency_ms": 127,
+      "speed_kbps": 15067,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7539,7 +7673,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1666.938835293117,
+      "score": 1612.4929728033799,
       "reason": ""
     },
     {
@@ -7555,8 +7689,8 @@
       ],
       "identity_reason": "",
       "key": "野蛮亲家",
-      "latency_ms": 392,
-      "speed_kbps": 39661,
+      "latency_ms": 497,
+      "speed_kbps": 18434,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7565,7 +7699,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1503.4930029970362,
+      "score": 1467.079415758388,
       "reason": ""
     },
     {
@@ -7581,17 +7715,17 @@
       ],
       "identity_reason": "",
       "key": "金庸武侠",
-      "latency_ms": 423,
-      "speed_kbps": 43808,
-      "width": 1024,
-      "height": 554,
+      "latency_ms": 456,
+      "speed_kbps": 23421,
+      "width": 1920,
+      "height": 1072,
       "basic_ok": true,
       "video_ok": true,
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1471.126801937737,
+      "score": 1592.7464213486885,
       "reason": ""
     },
     {
@@ -7607,8 +7741,8 @@
       ],
       "identity_reason": "",
       "key": "金枝欲孽",
-      "latency_ms": 639,
-      "speed_kbps": 37362,
+      "latency_ms": 534,
+      "speed_kbps": 19310,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7617,7 +7751,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1606.2285219379528,
+      "score": 1582.8087860121102,
       "reason": ""
     },
     {
@@ -7633,8 +7767,8 @@
       ],
       "identity_reason": "",
       "key": "鉴证实录",
-      "latency_ms": 649,
-      "speed_kbps": 37184,
+      "latency_ms": 445,
+      "speed_kbps": 19081,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7643,7 +7777,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
-      "score": 1490.421830602136,
+      "score": 1470.652444552743,
       "reason": ""
     },
     {
@@ -7659,8 +7793,8 @@
       ],
       "identity_reason": "",
       "key": "闯关东",
-      "latency_ms": 73,
-      "speed_kbps": 72658,
+      "latency_ms": 203,
+      "speed_kbps": 24234,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7669,7 +7803,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1686.2525011234052,
+      "score": 1633.533341320211,
       "reason": ""
     },
     {
@@ -7685,8 +7819,8 @@
       ],
       "identity_reason": "",
       "key": "陀枪师姐",
-      "latency_ms": 407,
-      "speed_kbps": 41209,
+      "latency_ms": 480,
+      "speed_kbps": 20010,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7695,12 +7829,12 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1619.7501550311106,
+      "score": 1586.509976100763,
       "reason": ""
     },
     {
       "name": "风云剧场",
-      "url": "http://173.208.212.130:8181/720p/fyjc.m3u8",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc",
       "source": "Guovin/iptv-api",
       "group": "经典剧场",
       "tvg_id": "风云剧场",
@@ -7711,8 +7845,8 @@
       ],
       "identity_reason": "",
       "key": "风云剧场",
-      "latency_ms": 74,
-      "speed_kbps": 50573,
+      "latency_ms": 326,
+      "speed_kbps": 15313,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7720,8 +7854,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1670.5298723510382,
+      "content_identity_reason": "no channel watermark was recognized (OCR: empty)",
+      "score": 1608.7450733166352,
       "reason": ""
     },
     {
@@ -7737,8 +7871,8 @@
       ],
       "identity_reason": "",
       "key": "鹿鼎记",
-      "latency_ms": 784,
-      "speed_kbps": 42961,
+      "latency_ms": 438,
+      "speed_kbps": 21891,
       "width": 1920,
       "height": 1080,
       "basic_ok": true,
@@ -7747,7 +7881,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1606.472198643062,
+      "score": 1592.0784768712647,
       "reason": ""
     },
     {
@@ -7763,8 +7897,8 @@
       ],
       "identity_reason": "",
       "key": "黄渤电影",
-      "latency_ms": 434,
-      "speed_kbps": 38925,
+      "latency_ms": 448,
+      "speed_kbps": 22027,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7773,7 +7907,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1501.002282565613,
+      "score": 1476.7465316361456,
       "reason": ""
     },
     {
@@ -7788,8 +7922,8 @@
       ],
       "identity_reason": "",
       "key": "ASIAN",
-      "latency_ms": 477,
-      "speed_kbps": 8730,
+      "latency_ms": 574,
+      "speed_kbps": 7069,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7798,7 +7932,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1415.8329781555042,
+      "score": 1404.0382249919094,
       "reason": ""
     },
     {
@@ -7813,8 +7947,8 @@
       ],
       "identity_reason": "",
       "key": "BIGASS",
-      "latency_ms": 500,
-      "speed_kbps": 8756,
+      "latency_ms": 625,
+      "speed_kbps": 7110,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7823,7 +7957,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1452.964392489438,
+      "score": 1438.980822564119,
       "reason": ""
     },
     {
@@ -7838,8 +7972,8 @@
       ],
       "identity_reason": "",
       "key": "BIGDICK",
-      "latency_ms": 482,
-      "speed_kbps": 8766,
+      "latency_ms": 579,
+      "speed_kbps": 7089,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7847,8 +7981,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1453.7337942197494,
+      "content_identity_reason": "no channel watermark was recognized (OCR: H 十 3 ONE ZZ MIYH MORE OF;)",
+      "score": 1440.6927996697657,
       "reason": ""
     },
     {
@@ -7863,8 +7997,8 @@
       ],
       "identity_reason": "",
       "key": "BIGTITS",
-      "latency_ms": 575,
-      "speed_kbps": 8384,
+      "latency_ms": 637,
+      "speed_kbps": 7043,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7873,7 +8007,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1445.6699364229353,
+      "score": 1435.681399696379,
       "reason": ""
     },
     {
@@ -7888,8 +8022,8 @@
       ],
       "identity_reason": "",
       "key": "BLONDE",
-      "latency_ms": 471,
-      "speed_kbps": 8575,
+      "latency_ms": 570,
+      "speed_kbps": 7078,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7897,8 +8031,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1455.635792929634,
+      "content_identity_reason": "no channel watermark was recognized (OCR: | A GOTO MI YH MORE NI)",
+      "score": 1443.3952271758897,
       "reason": ""
     },
     {
@@ -7913,8 +8047,8 @@
       ],
       "identity_reason": "",
       "key": "BLOWJOB",
-      "latency_ms": 506,
-      "speed_kbps": 8543,
+      "latency_ms": 593,
+      "speed_kbps": 6954,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7923,7 +8057,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1454.073976262667,
+      "score": 1441.7102663349615,
       "reason": ""
     },
     {
@@ -7938,8 +8072,8 @@
       ],
       "identity_reason": "",
       "key": "BRUNETTE",
-      "latency_ms": 479,
-      "speed_kbps": 8407,
+      "latency_ms": 569,
+      "speed_kbps": 7184,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7947,8 +8081,8 @@
       "video_probe_status": "passed",
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
-      "content_identity_reason": "no channel watermark was recognized (OCR: 1 COU MIN 一/ ”一 一 -一一”一/一一/ OF;)",
-      "score": 1454.4594249841048,
+      "content_identity_reason": "CCTV watermark OCR failed",
+      "score": 1444.078594825367,
       "reason": ""
     },
     {
@@ -7963,8 +8097,8 @@
       ],
       "identity_reason": "",
       "key": "COMPILATION",
-      "latency_ms": 498,
-      "speed_kbps": 8584,
+      "latency_ms": 582,
+      "speed_kbps": 6987,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7973,7 +8107,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1452.1857361367054,
+      "score": 1439.9455299768765,
       "reason": ""
     },
     {
@@ -7988,8 +8122,8 @@
       ],
       "identity_reason": "",
       "key": "CUCKOLD",
-      "latency_ms": 490,
-      "speed_kbps": 8500,
+      "latency_ms": 592,
+      "speed_kbps": 6953,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -7998,7 +8132,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1454.4955780285807,
+      "score": 1441.7440420088951,
       "reason": ""
     },
     {
@@ -8013,8 +8147,8 @@
       ],
       "identity_reason": "",
       "key": "FETISH",
-      "latency_ms": 492,
-      "speed_kbps": 8469,
+      "latency_ms": 607,
+      "speed_kbps": 7038,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8023,7 +8157,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1451.8419827391351,
+      "score": 1439.2603011914057,
       "reason": ""
     },
     {
@@ -8038,8 +8172,8 @@
       ],
       "identity_reason": "",
       "key": "GANGBANG",
-      "latency_ms": 469,
-      "speed_kbps": 8969,
+      "latency_ms": 578,
+      "speed_kbps": 6980,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8048,7 +8182,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1457.6601070094043,
+      "score": 1442.4717854160433,
       "reason": ""
     },
     {
@@ -8063,8 +8197,8 @@
       ],
       "identity_reason": "",
       "key": "HARDCORE",
-      "latency_ms": 486,
-      "speed_kbps": 8522,
+      "latency_ms": 583,
+      "speed_kbps": 7124,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8073,7 +8207,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1454.7674543365542,
+      "score": 1443.1555998161812,
       "reason": ""
     },
     {
@@ -8088,8 +8222,8 @@
       ],
       "identity_reason": "",
       "key": "INTERRACIAL",
-      "latency_ms": 469,
-      "speed_kbps": 8098,
+      "latency_ms": 633,
+      "speed_kbps": 7024,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8098,7 +8232,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1453.2386620815014,
+      "score": 1440.5437596691936,
       "reason": ""
     },
     {
@@ -8113,8 +8247,8 @@
       ],
       "identity_reason": "",
       "key": "LATINA",
-      "latency_ms": 486,
-      "speed_kbps": 8618,
+      "latency_ms": 682,
+      "speed_kbps": 7055,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8123,7 +8257,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1450.4213678701233,
+      "score": 1433.9550796992378,
       "reason": ""
     },
     {
@@ -8138,8 +8272,8 @@
       ],
       "identity_reason": "",
       "key": "LESBIAN",
-      "latency_ms": 478,
-      "speed_kbps": 8683,
+      "latency_ms": 591,
+      "speed_kbps": 7047,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8148,7 +8282,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1455.8975003062576,
+      "score": 1442.3652507451332,
       "reason": ""
     },
     {
@@ -8163,8 +8297,8 @@
       ],
       "identity_reason": "",
       "key": "LIVECAMS",
-      "latency_ms": 492,
-      "speed_kbps": 8661,
+      "latency_ms": 626,
+      "speed_kbps": 6579,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8173,7 +8307,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1440.4330150495837,
+      "score": 1423.2393340194037,
       "reason": ""
     },
     {
@@ -8188,8 +8322,8 @@
       ],
       "identity_reason": "",
       "key": "ROUGH",
-      "latency_ms": 478,
-      "speed_kbps": 8762,
+      "latency_ms": 575,
+      "speed_kbps": 6993,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8198,7 +8332,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1456.2894992308964,
+      "score": 1442.6723194786334,
       "reason": ""
     },
     {
@@ -8213,8 +8347,8 @@
       ],
       "identity_reason": "",
       "key": "RUSSIAN",
-      "latency_ms": 489,
-      "speed_kbps": 7923,
+      "latency_ms": 583,
+      "speed_kbps": 6938,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8223,7 +8357,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1449.0776379206573,
+      "score": 1439.6009309875071,
       "reason": ""
     },
     {
@@ -8238,8 +8372,8 @@
       ],
       "identity_reason": "",
       "key": "THREESOME",
-      "latency_ms": 489,
-      "speed_kbps": 8551,
+      "latency_ms": 619,
+      "speed_kbps": 6952,
       "width": 1280,
       "height": 720,
       "basic_ok": true,
@@ -8248,7 +8382,7 @@
       "video_probe_attempts": 2,
       "content_identity_status": "unreadable",
       "content_identity_reason": "CCTV watermark OCR failed",
-      "score": 1450.869366409937,
+      "score": 1436.746235503077,
       "reason": ""
     }
   ]
