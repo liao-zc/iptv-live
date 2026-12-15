@@ -3,7 +3,7 @@
 主订阅：`https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u`
 备用订阅：`https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u`
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 13:16:59**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 13:27:02**。
 
 ## 其他直播源订阅入口：
 
