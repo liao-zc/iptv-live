@@ -426,6 +426,17 @@ def identity_validation_reason(item: Candidate, endpoint_claims: dict[str, set[s
     return "channel identity is unverified: URL has no channel token and fewer than two upstreams agree"
 
 
+def confirmed_identity_mismatch(item: Candidate) -> bool:
+    """True only when evidence positively identifies a different channel."""
+    if item.content_identity_status == "mismatch":
+        return True
+    return item.identity_reason.startswith((
+        "URL explicitly identifies ",
+        "URL contains a channel token for ",
+        "same endpoint is listed for conflicting channel identities ",
+    ))
+
+
 def fetch_feed(feed: dict, timeout: int) -> list[Candidate]:
     items: list[Candidate] = []
     for url in feed.get("urls", []):
@@ -945,7 +956,7 @@ def merge_fresh_probe_reports(
                 and item.url not in current_suxuang_urls
             ):
                 continue
-            if item.content_identity_status == "mismatch":
+            if confirmed_identity_mismatch(item):
                 continue
             # Do not let reports created before visual checking was enabled
             # reintroduce an unchecked source into the current playlist.
@@ -1005,7 +1016,7 @@ def main() -> int:
     disabled_channels.sort(key=playlist_sort_key)
     identity_rejected = [
         item for item in candidates
-        if item.identity_reason or item.content_identity_status == "mismatch"
+        if confirmed_identity_mismatch(item)
     ]
     report = report_for(selected, len(candidates), args.node, disabled_channels, identity_rejected)
     if args.probe_only:
@@ -1018,7 +1029,7 @@ def main() -> int:
     selected = unique_playback_urls(merge_fresh_probe_reports(selected, current_suxuang_urls))
     selected = [
         item for item in selected
-        if item.content_identity_status != "mismatch"
+        if not confirmed_identity_mismatch(item)
         and (not item.name.upper().startswith("CCTV") or item.content_identity_status == "matched")
     ]
     identity_verified_urls = {
@@ -1044,11 +1055,13 @@ def main() -> int:
     for item in candidates:
         if not item.key or (item.key, item.url.split("|", 1)[0]) in selected_identities:
             continue
-        if item.identity_reason or item.content_identity_status == "mismatch":
+        if confirmed_identity_mismatch(item):
             # Wrong-channel records are removed from the playlist entirely;
             # retaining them as commented alternatives still invites use.
             continue
-        if item.url not in probe_status:
+        if item.identity_reason:
+            item.reason = f"identity check: {item.identity_reason}"
+        elif item.url not in probe_status:
             item.reason = "not probed (candidate limit)"
         elif not probe_status[item.url]:
             item.reason = "probe failed"
@@ -1074,7 +1087,7 @@ def main() -> int:
     atomic_json(ROOT / "data" / "history.json", history_doc)
     identity_rejected = [
         item for item in candidates
-        if item.identity_reason or item.content_identity_status == "mismatch"
+        if confirmed_identity_mismatch(item)
     ]
     atomic_json(
         ROOT / "reports" / "latest.json",
