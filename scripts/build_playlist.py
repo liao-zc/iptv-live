@@ -671,8 +671,23 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
     with concurrent.futures.ThreadPoolExecutor(max_workers=48) as pool:
         probed = list(pool.map(lambda x: basic_probe(x, timeout), capped))
     passing: dict[str, list[Candidate]] = {}
+    visual_hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
+    manually_verified = visual_hints.get("manually_verified_cctv_urls", {})
     for item in probed:
-        if quality_ok(item, config, history):
+        channel_match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
+        channel_id = "CCTV" + channel_match.group(1) + (channel_match.group(2) or "").upper() if channel_match else ""
+        is_manual_source = (
+            channel_id
+            and item.url.split("|", 1)[0] in manually_verified.get(channel_id, [])
+            and not item.identity_reason
+            and item.basic_ok
+            and item.speed_kbps >= int(config["minimum_speed_kbps"])
+            and item.latency_ms <= int(config["maximum_latency_ms"])
+        )
+        if is_manual_source:
+            item.content_identity_status = "matched"
+            item.content_identity_reason = "source URL is manually verified for this CCTV channel"
+        if quality_ok(item, config, history) or is_manual_source:
             item.score = history_score(item, history)
             passing.setdefault(item.key, []).append(item)
     for values in passing.values():
