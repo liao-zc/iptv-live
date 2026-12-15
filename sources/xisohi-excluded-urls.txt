@@ -104,8 +104,6 @@ http://10.255.127.35:6060/gitv_live/G_CCTV-3-CQ/index.m3u8?Playtype=1&gMac=00&pa
 http://10.255.127.35:6060/gitv_live/G_CCTV-4-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/G_CCTV-4K-HD/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/G_CCTV-5-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
-http://10.255.127.35:6060/gitv_live/G_CCTV-5PLUS-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
-http://10.255.127.35:6060/gitv_live/G_CCTV-5PLUS-CQ/index.m3u8?Playtype=1&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/G_CCTV-6-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/G_CCTV-7-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/G_CCTV-8-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
@@ -446,7 +444,6 @@ http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv38m/8000000/mnf
 http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv4hd8m/8000000/mnf.m3u8
 http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv4k/15000000/mnf.m3u8
 http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv58m/8000000/mnf.m3u8
-http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv5phd8m/8000000/mnf.m3u8
 http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv68m/8000000/mnf.m3u8
 http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv7hd8m/8000000/mnf.m3u8
 http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv8hd8m/8000000/mnf.m3u8
