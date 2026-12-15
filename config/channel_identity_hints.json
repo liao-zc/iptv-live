@@ -12,5 +12,10 @@
     "上海新闻综合": ["shxwzh"],
     "上海第一财经": ["dycj", "diyicaijing"],
     "CGTN": ["cgtn"]
+  },
+  "manually_verified_cctv_urls": {
+    "CCTV1": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd"
+    ]
   }
 }

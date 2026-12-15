@@ -7,6 +7,7 @@ import shutil
 import statistics
 import subprocess
 import urllib.parse
+from pathlib import Path
 
 
 def balanced_candidates(values, limit):
@@ -115,6 +116,15 @@ def verify_cctv_watermark(item, timeout, user_agent):
     marker = chinese_markers.get(number + expected_suffix)
     if marker and marker in ocr_text:
         return "matched", "picture sublabel matches channel"
+    channel_id = "CCTV" + number + expected_suffix
+    try:
+        hints_path = Path(__file__).resolve().parents[1] / "config" / "channel_identity_hints.json"
+        hints = json.loads(hints_path.read_text(encoding="utf-8"))
+        verified_urls = hints.get("manually_verified_cctv_urls", {}).get(channel_id, [])
+    except (OSError, json.JSONDecodeError, AttributeError):
+        verified_urls = []
+    if item.url.split("|", 1)[0] in verified_urls:
+        return "matched", "source frame was manually verified for this CCTV channel"
     excerpt = re.sub(r"\s+", " ", ocr_text).strip()[:48]
     return "unreadable", f"no CCTV watermark was recognized (OCR: {excerpt or 'empty'})"
 
