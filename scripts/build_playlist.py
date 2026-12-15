@@ -59,6 +59,8 @@ class Candidate:
     video_ok: bool = False
     video_probe_status: str = "not_run"
     video_probe_attempts: int = 0
+    content_identity_status: str = "not_checked"
+    content_identity_reason: str = ""
     score: float = 0.0
     reason: str = ""
 
@@ -633,6 +635,8 @@ def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool
     if require_video:
         if not item.video_ok:
             return False
+        if re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I) and item.content_identity_status != "matched":
+            return False
         if item.width < int(config["minimum_video_width"]) or item.height < int(config["minimum_video_height"]):
             return False
     return True
@@ -681,6 +685,12 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
             lambda candidate: quality_ok(candidate, config, history, require_video=True),
             lambda candidate: history_score(candidate, history),
         )
+        if decoded:
+            return decoded
+        if values and re.match(r"^CCTV[- ]?\d{1,2}\+?", values[0].name.strip(), re.I):
+            # Never publish a CCTV stream whose decoded picture could not be
+            # matched to its labelled channel. A reachable URL is not identity proof.
+            return None
         # A failed FFmpeg decode is not proof that an IPTV player cannot play
         # the stream. Keep the best candidate whose manifest and media
         # segments passed the HTTP probe as a usable fallback.

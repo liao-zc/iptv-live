@@ -2,6 +2,7 @@
 
 import collections
 import json
+import re
 import shutil
 import statistics
 import subprocess
@@ -54,11 +55,64 @@ def media_probe(request_bytes, url, timeout, depth=0):
     return latency, int(statistics.median(speeds)), True
 
 
+def verify_cctv_watermark(item, timeout, user_agent):
+    """Require the decoded picture's CCTV watermark to match a CCTV label."""
+    match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
+    if not match:
+        return "not_required", ""
+    number, plus = match.groups()
+    ffmpeg = shutil.which("ffmpeg")
+    tesseract = shutil.which("tesseract")
+    if not ffmpeg or not tesseract:
+        return "unavailable", "visual identity tools are unavailable"
+
+    url = item.url.split("|", 1)[0]
+    frame_timeout = max(timeout + 5, 12)
+    command = [
+        ffmpeg, "-hide_banner", "-loglevel", "error",
+        "-rw_timeout", str(max(timeout, 10) * 1_000_000),
+        "-user_agent", user_agent,
+        "-i", url,
+        "-frames:v", "1",
+        "-vf", "crop=iw*0.38:ih*0.25:0:0,scale=iw*3:ih*3:flags=lanczos,format=gray,eq=contrast=1.6:brightness=0.08",
+        "-f", "image2pipe", "-vcodec", "png", "pipe:1",
+    ]
+    try:
+        frame = subprocess.run(command, capture_output=True, timeout=frame_timeout, check=False)
+    except (OSError, subprocess.TimeoutExpired):
+        return "unreadable", "could not extract a frame for visual identity"
+    if frame.returncode != 0 or not frame.stdout:
+        return "unreadable", "could not extract a frame for visual identity"
+
+    try:
+        recognized = subprocess.run(
+            [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "11"],
+            input=frame.stdout, capture_output=True, text=True,
+            timeout=max(timeout, 10), check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return "unreadable", "CCTV watermark OCR timed out"
+    if recognized.returncode != 0:
+        return "unreadable", "CCTV watermark OCR failed"
+
+    text = re.sub(r"[^A-Z0-9+]", "", (recognized.stdout or "").upper())
+    actual = re.search(r"CCTV(\d{1,2})(\+|K)?", text)
+    if not actual:
+        return "unreadable", "no CCTV watermark was recognized"
+    expected_suffix = (plus or "").upper()
+    actual_suffix = (actual.group(2) or "").upper()
+    if actual.group(1) != number or actual_suffix != expected_suffix:
+        return "mismatch", f"picture watermark says CCTV-{actual.group(1)}{actual_suffix}"
+    return "matched", "picture watermark matches channel label"
+
+
 def decode_video(item, timeout, user_agent):
     """Probe video metadata and retry HLS decoding with more tolerant settings."""
     item.video_ok = False
     item.video_probe_status = "not_run"
     item.video_probe_attempts = 0
+    item.content_identity_status = "not_checked"
+    item.content_identity_reason = ""
     probe = shutil.which("ffprobe")
     decoder = shutil.which("ffmpeg")
     if not probe or not decoder:
@@ -164,6 +218,11 @@ def decode_video(item, timeout, user_agent):
             if decoded.returncode == 0 and frames and max(frames) >= 1:
                 item.video_ok = True
                 item.video_probe_status = "passed_retry" if profile["reconnect"] else "passed"
+                status, reason = verify_cctv_watermark(item, timeout, user_agent)
+                item.content_identity_status = status
+                item.content_identity_reason = reason
+                if status != "matched" and status != "not_required":
+                    item.identity_reason = reason
                 return item
             last_decode_failure = failure_kind(decoded.stderr, "no_video_frames" if not frames else "ffmpeg_decode_failed")
         item.video_probe_status = last_decode_failure
