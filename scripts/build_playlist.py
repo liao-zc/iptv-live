@@ -734,7 +734,10 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         # A failed FFmpeg decode is not proof that an IPTV player cannot play
         # the stream. Keep the best candidate whose manifest and media
         # segments passed the HTTP probe as a usable fallback.
-        fallback = next((item for item in values if item.content_identity_status != "mismatch"), None)
+        fallback = next(
+            (item for item in validation_values if item.content_identity_status != "mismatch"),
+            None,
+        )
         return decoded or fallback
 
     selected = []
