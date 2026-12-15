@@ -87,7 +87,7 @@ def verify_cctv_watermark(item, timeout, user_agent):
     try:
         recognized = subprocess.run(
             [tesseract, "stdin", "stdout", "-l", "eng", "--psm", "11"],
-            input=frame.stdout, capture_output=True, text=True,
+            input=frame.stdout, capture_output=True,
             timeout=max(timeout, 10), check=False,
         )
     except (OSError, subprocess.TimeoutExpired):
@@ -95,7 +95,11 @@ def verify_cctv_watermark(item, timeout, user_agent):
     if recognized.returncode != 0:
         return "unreadable", "CCTV watermark OCR failed"
 
-    text = re.sub(r"[^A-Z0-9+]", "", (recognized.stdout or "").upper())
+    text = re.sub(
+        r"[^A-Z0-9+]",
+        "",
+        (recognized.stdout or b"").decode("utf-8", errors="replace").upper(),
+    )
     actual = re.search(r"CCTV(\d{1,2})(\+|K)?", text)
     if not actual:
         return "unreadable", "no CCTV watermark was recognized"
