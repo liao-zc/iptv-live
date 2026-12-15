@@ -3,7 +3,7 @@
 主订阅：`https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u`
 备用订阅：`https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u`
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 17:13:58**。
+本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-15 17:18:54**。
 
 频道范围：CCTV、全国主要卫视、港澳台和国际主流频道。频道目录在 `config/channel_catalog.json`；目录外的频道不会进入主播放列表。每个频道使用统一的 `tvg-id` 和单一台标；无可用台标时暂不发布该频道。收录所有通过筛查的不同 HTTP(S) 地址，并优先排列不同上游。
 

@@ -1313,7 +1313,7 @@ def main() -> int:
         ROOT / "reports" / "latest.json",
         report_for(selected, len(candidates), args.node, disabled_channels, identity_rejected),
     )
-    write_playlists(ROOT, selected, playlist_sort_key)
+    write_playlists(ROOT, selected, playlist_disabled, playlist_sort_key)
     print(
         f"published_channels={len(selected)} disabled_candidates={len(playlist_disabled)} "
         f"disabled_channels={len(disabled_channels)} identity_rejected={len(identity_rejected)}"
