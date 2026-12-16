@@ -112,6 +112,12 @@ jobs:
             if "$PY" scripts/build_playlist.py; then
               success=true
               break
+            else
+              status=$?
+              if [ "$status" -eq 2 ]; then
+                echo "The verified-channel threshold was not met; skipping identical retries."
+                exit "$status"
+              fi
             fi
             if [ "$attempt" -lt 3 ]; then sleep 30; fi
           done

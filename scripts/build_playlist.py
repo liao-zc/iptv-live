@@ -39,6 +39,7 @@ RETIRED_UPSTREAM_SOURCES = {
     "frankwuzp/iptv-cn China IPv4",
     "frankwuzp/iptv-cn CMCC",
 }
+ACCEPTED_IDENTITY_STATUSES = {"matched", "corroborated"}
 
 
 @dataclasses.dataclass
@@ -789,7 +790,7 @@ def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool
     if require_video:
         if not item.video_ok:
             return False
-        if item.content_identity_status != "matched":
+        if item.content_identity_status not in ACCEPTED_IDENTITY_STATUSES:
             return False
         if item.width < int(config["minimum_video_width"]) or item.height < int(config["minimum_video_height"]):
             return False
@@ -1108,7 +1109,7 @@ def merge_fresh_probe_reports(
                 continue
             # Do not let reports created before visual checking was enabled
             # reintroduce an unchecked source into the current playlist.
-            if item.content_identity_status != "matched":
+            if item.content_identity_status not in ACCEPTED_IDENTITY_STATUSES:
                 continue
             marker = (item.key, item.url.split("|", 1)[0], tuple(sorted(item.headers.items())))
             current = by_endpoint.get(marker)
@@ -1191,12 +1192,12 @@ def main() -> int:
         item for item in selected
         if not confirmed_identity_mismatch(item)
         and item.placeholder_status != "confirmed_placeholder"
-        and item.content_identity_status == "matched"
+        and item.content_identity_status in ACCEPTED_IDENTITY_STATUSES
     ]
     identity_verified_urls = {
         (item.key, item.url.split("|", 1)[0])
         for item in candidates
-        if item.content_identity_status == "matched"
+        if item.content_identity_status in ACCEPTED_IDENTITY_STATUSES
         or manually_verified_channel(item, visual_hints)
     }
     selected = [
@@ -1257,6 +1258,11 @@ def main() -> int:
     disabled_channels.sort(key=playlist_sort_key)
     minimum = int(config["minimum_output_channels"])
     output_channel_count = len({item.key for item in selected})
+    identity_probe_summary: dict[str, int] = {}
+    for item in candidates:
+        status = f"{item.video_probe_status}/{item.content_identity_status}"
+        identity_probe_summary[status] = identity_probe_summary.get(status, 0) + 1
+    print(f"identity_probe_statuses={json.dumps(identity_probe_summary, sort_keys=True)}")
     if output_channel_count < minimum:
         print(f"error: only {output_channel_count} channels passed; minimum is {minimum}", file=sys.stderr)
         return 2

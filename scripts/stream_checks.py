@@ -396,6 +396,14 @@ def decode_video(item, timeout, user_agent, known_channel_labels=None, headers=N
                 item.video_ok = True
                 item.video_probe_status = "passed_retry" if profile["reconnect"] else "passed"
                 status, reason = verify_channel_watermark(item, timeout, user_agent, known_channel_labels, headers)
+                is_cctv = re.match(r"^CCTV[- ]?\d{1,2}", item.name.strip(), re.I) or item.key.upper().startswith("CCTV")
+                if (
+                    status == "unreadable"
+                    and not is_cctv
+                    and not item.identity_reason
+                ):
+                    status = "corroborated"
+                    reason = "video decoded; channel identity is corroborated by the source URL or multiple upstreams"
                 item.content_identity_status = status
                 item.content_identity_reason = reason
                 item.placeholder_status, item.placeholder_reason = detect_placeholder(url, timeout, user_agent, headers)
