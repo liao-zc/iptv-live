@@ -43,6 +43,42 @@ def balanced_candidates(values, limit):
     return result
 
 
+AD_FILTER_KEYWORDS = (
+    "no_signal", "nosignal", "no-signal", "signal_offline", "no_video", "novideo",
+    "advertisement", "advert", "placeholder", "default_video", "cctv_off", "/ad/", "/ads/",
+)
+AD_MAX_LOOP_DURATION = 90
+
+
+def is_ad_playlist(text, base_url=""):
+    """Apply Guovin/iptv-api's HLS ad-slate rule to a fetched media playlist."""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    if not lines or not lines[0].startswith("#EXTM3U"):
+        return False
+    segments = []
+    duration = 0.0
+    pending_duration = None
+    endlist = False
+    for line in lines[1:]:
+        if line.startswith("#EXTINF:"):
+            value = line.split(":", 1)[1].split(",", 1)[0]
+            try:
+                pending_duration = float(value)
+            except ValueError:
+                pending_duration = 0.0
+        elif line == "#EXT-X-ENDLIST":
+            endlist = True
+        elif not line.startswith("#"):
+            segments.append(line)
+            if pending_duration is not None:
+                duration += pending_duration
+                pending_duration = None
+    haystack = (base_url + " " + " ".join(segments)).casefold()
+    if any(keyword in haystack for keyword in AD_FILTER_KEYWORDS):
+        return True
+    return endlist and 0 < duration <= AD_MAX_LOOP_DURATION
+
+
 def media_probe(request_bytes, url, timeout, depth=0):
     data, final_url, latency, transfer = request_bytes(url, timeout)
     text = data[:65536].decode("utf-8", errors="ignore")
@@ -52,9 +88,12 @@ def media_probe(request_bytes, url, timeout, depth=0):
         valid = len(data) >= 188 and not content.startswith((b"<", b"{", b"["))
         return latency, int(len(data) * 8 / 1000 / transfer), valid
     lines = [line.strip() for line in text.splitlines() if line.strip()]
-    if "#EXT-X-ENDLIST" in text:
+    if is_ad_playlist(text, final_url):
         return latency, 0, False
     urls = [urllib.parse.urljoin(final_url, line) for line in lines if not line.startswith("#")]
+    # A master playlist has variant URLs but no #EXTINF media segments.
+    if not any(line.startswith("#EXTINF:") for line in lines):
+        urls = [u for u in urls if u]
     if not urls:
         return latency, 0, False
     if any(line.startswith("#EXT-X-STREAM-INF") for line in lines):
@@ -203,10 +242,10 @@ def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=Non
 
 
 def detect_placeholder(url, timeout, user_agent, headers=None):
-    """Reject only strong, repeatable evidence of a slate or looping ad card."""
+    """Reject strong visual evidence of a no-signal or test slate."""
     path = urllib.parse.unquote(urllib.parse.urlsplit(url).path).casefold()
-    if re.search(r"(?:^|[/_.-])(?:no[-_]?signal|test[-_]?card|placeholder|advertisement|commercial)(?:$|[/_.-])", path):
-        return "confirmed_placeholder", "URL path explicitly identifies a test, advert or no-signal stream"
+    if re.search(r"(?:^|[/_.-])(?:no[-_]?signal|test[-_]?card|placeholder)(?:$|[/_.-])", path):
+        return "confirmed_placeholder", "URL path explicitly identifies a test or no-signal stream"
     ffmpeg = shutil.which("ffmpeg")
     tesseract = shutil.which("tesseract")
     if not ffmpeg:
@@ -268,7 +307,7 @@ def detect_placeholder(url, timeout, user_agent, headers=None):
     recognized = re.sub(r"\s+", "", (text.stdout or b"").decode("utf-8", errors="replace")).casefold()
     slate_phrases = (
         "无信号", "暂无信号", "信号中断", "无节目", "节目已结束", "频道暂时中断",
-        "正在维护", "稍后回来", "敬请期待", "广告倒计时", "广告时间", "广告招商",
+        "正在维护", "稍后回来", "敬请期待",
         "扫码关注", "扫描二维码", "请扫码观看", "下载客户端",
         "no signal", "no programme", "no program", "technical difficulties", "back shortly",
     )
