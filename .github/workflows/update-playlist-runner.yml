@@ -121,7 +121,7 @@ jobs:
           fi
 
       - name: Audit EPG channel coverage
-        run: "$PY" scripts/check_epg_coverage.py --playlist IPTV_ALL.m3u --output reports/epg-coverage.json
+        run: '"$PY" scripts/check_epg_coverage.py --playlist IPTV_ALL.m3u --output reports/epg-coverage.json'
 
       - name: Detect playlist changes
         run: |
