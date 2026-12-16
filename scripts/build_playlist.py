@@ -489,6 +489,34 @@ def identity_url_check(item: Candidate) -> tuple[bool, str]:
     return False, "URL does not expose a recognizable channel identity"
 
 
+def configured_channel_rejection(item: Candidate) -> bool:
+    hints, _ = channel_identity_settings()
+    rejected = hints.get("rejected_cctv_urls", {}) if isinstance(hints, dict) else {}
+    match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
+    if not match:
+        return False
+    channel_id = "CCTV" + match.group(1) + (match.group(2) or "").upper()
+    return item.url.split("|", 1)[0] in rejected.get(channel_id, [])
+
+
+def manually_verified_channel(item: Candidate, hints: dict | None = None) -> bool:
+    hints = hints if isinstance(hints, dict) else load_json(ROOT / "config" / "channel_identity_hints.json", {})
+    manual = hints.get("manually_verified_channel_urls", {})
+    match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
+    keys = [
+        "CCTV" + match.group(1) + (match.group(2) or "").upper() if match else "",
+        item.key,
+        item.tvg_id,
+        item.name,
+    ]
+    if match:
+        manual = {**hints.get("manually_verified_cctv_urls", {}), **manual}
+    return any(
+        item.url.split("|", 1)[0] in manual.get(key, [])
+        for key in keys if key
+    )
+
+
 def identity_validation_reason(item: Candidate, endpoint_claims: dict[str, set[str]]) -> str:
     endpoint = candidate_marker(item)[1]
     claimed_keys = endpoint_claims.get(endpoint, set())
@@ -664,6 +692,8 @@ def collect_candidates(config: dict) -> list[Candidate]:
     for item in items:
         if not item.key or not re.match(r"^https?://", item.url, re.I):
             continue
+        if configured_channel_rejection(item):
+            continue
         marker = candidate_marker(item)
         if item.url.split("|", 1)[0] in blocked_urls:
             continue
@@ -759,11 +789,7 @@ def quality_ok(item: Candidate, config: dict, history: dict, require_video: bool
     if require_video:
         if not item.video_ok:
             return False
-        if item.content_identity_status == "mismatch":
-            return False
-        # A failed OCR/frame extraction is inconclusive. Reject CCTV only when
-        # the decoded picture positively identifies another channel.
-        if re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I) and item.content_identity_status == "mismatch":
+        if item.content_identity_status != "matched":
             return False
         if item.width < int(config["minimum_video_width"]) or item.height < int(config["minimum_video_height"]):
             return False
@@ -786,17 +812,11 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         "previous output": 20,
         "legacy snapshot": 10,
     }
-    # CCTV URLs often hide channel identity behind provider-specific paths.
-    # Keep upstream-labeled CCTV candidates eligible unless evidence positively
-    # contradicts the label. Preserve the stricter URL/corroboration policy for
-    # other channels to avoid broadening the entire probe set.
+    visual_hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
     identity_verified = [
         item for item in items
-        if not item.identity_reason
-        or (
-            re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I)
-            and not confirmed_identity_mismatch(item)
-        )
+        if not confirmed_identity_mismatch(item)
+        or manually_verified_channel(item, visual_hints)
     ]
     visual_labels: dict[str, set[str]] = {}
     for item in items:
@@ -819,14 +839,10 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         probed = list(pool.map(lambda x: basic_probe(x, timeout), candidates_to_probe))
     passing: dict[str, list[Candidate]] = {}
     visual_hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
-    manually_verified = visual_hints.get("manually_verified_cctv_urls", {})
     for item in probed:
-        channel_match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
-        channel_id = "CCTV" + channel_match.group(1) + (channel_match.group(2) or "").upper() if channel_match else ""
         is_manual_source = (
-            channel_id
-            and item.url.split("|", 1)[0] in manually_verified.get(channel_id, [])
-            and not item.identity_reason
+            manually_verified_channel(item, visual_hints)
+            and not confirmed_identity_mismatch(item)
             and item.basic_ok
         )
         if is_manual_source:
@@ -839,18 +855,11 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         values.sort(key=lambda x: (-x.score, x.latency_ms, -x.speed_kbps))
 
     def validate_group(values):
-        requires_visual_identity = any("CCTV" in item.name.upper() for item in values)
-        if requires_visual_identity:
-            verified_map = load_json(ROOT / "config" / "channel_identity_hints.json", {}).get(
-                "manually_verified_cctv_urls", {}
-            )
-            for item in values:
-                match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
-                channel_id = "CCTV" + match.group(1) + (match.group(2) or "").upper() if match else ""
-                if item.basic_ok and item.url.split("|", 1)[0] in verified_map.get(channel_id, []):
-                    item.content_identity_status = "matched"
-                    item.content_identity_reason = "source URL is manually verified for this CCTV channel"
-                    return item
+        for item in values:
+            if item.basic_ok and manually_verified_channel(item, visual_hints):
+                item.content_identity_status = "matched"
+                item.content_identity_reason = "source URL is manually verified for this channel"
+                return item
         # Validate candidates until a suitable primary is found. All reachable
         # alternatives remain eligible for the backup list and are screened
         # individually before publication.
@@ -863,30 +872,8 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         )
         if decoded:
             return decoded
-        if requires_visual_identity:
-            # OCR/FFmpeg inability is not evidence of a wrong channel. Retain
-            # the best reachable source unless a frame positively mismatched.
-            fallback = next(
-                (item for item in validation_values
-                 if item.basic_ok and item.content_identity_status != "mismatch"
-                 and item.placeholder_status != "confirmed_placeholder"),
-                None,
-            )
-            if fallback:
-                fallback.content_identity_status = "source_verified"
-                fallback.content_identity_reason = (
-                    "upstream channel label and reachable stream; visual identity inconclusive"
-                )
-            return fallback
-        # A failed FFmpeg decode is not proof that an IPTV player cannot play
-        # the stream. Keep the best candidate whose manifest and media
-        # segments passed the HTTP probe as a usable fallback.
-        fallback = next(
-            (item for item in validation_values if item.content_identity_status != "mismatch"
-             and item.placeholder_status != "confirmed_placeholder"),
-            None,
-        )
-        return decoded or fallback
+        # Reachability and upstream labels do not prove any channel identity.
+        return None
 
     selected = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
@@ -1109,6 +1096,8 @@ def merge_fresh_probe_reports(
                 continue
             if item.source in RETIRED_UPSTREAM_SOURCES:
                 continue
+            if configured_channel_rejection(item):
+                continue
             if (
                 item.source == "suxuang/myIPTV"
                 and current_suxuang_urls is not None
@@ -1119,9 +1108,7 @@ def merge_fresh_probe_reports(
                 continue
             # Do not let reports created before visual checking was enabled
             # reintroduce an unchecked source into the current playlist.
-            if item.content_identity_status in {"not_checked", "not_required", "unavailable"}:
-                continue
-            if item.name.upper().startswith("CCTV") and item.content_identity_status not in {"matched", "source_verified"}:
+            if item.content_identity_status != "matched":
                 continue
             marker = (item.key, item.url.split("|", 1)[0], tuple(sorted(item.headers.items())))
             current = by_endpoint.get(marker)
@@ -1140,14 +1127,10 @@ def main() -> int:
     candidates = collect_candidates(config)
     selected, probed = select_streams(candidates, config, history_doc.get("streams", {}))
     visual_hints = load_json(ROOT / "config" / "channel_identity_hints.json", {})
-    manually_verified = visual_hints.get("manually_verified_cctv_urls", {})
     for item in candidates:
-        match = re.match(r"^CCTV[- ]?(\d{1,2})(\+|K)?", item.name.strip(), re.I)
-        channel_id = "CCTV" + match.group(1) + (match.group(2) or "").upper() if match else ""
         if (
-            channel_id
-            and item.url.split("|", 1)[0] in manually_verified.get(channel_id, [])
-            and not item.identity_reason
+            manually_verified_channel(item, visual_hints)
+            and not confirmed_identity_mismatch(item)
         ):
             selected_match = next((
                 candidate for candidate in selected
@@ -1168,21 +1151,15 @@ def main() -> int:
                 selected.append(item)
     selected = unique_playback_urls(selected)
     # A channel's primary frame check does not establish the identity of its
-    # backup URLs. Probe each retained URL separately and remove only sources
-    # with a positive channel mismatch; undecodable-but-reachable streams remain
-    # available and are marked as unconfirmed below.
-    pending_visual = [item for item in selected if item.video_probe_attempts == 0]
+    # backup URLs. Probe each retained URL separately.
+    pending_visual = [
+        item for item in selected
+        if item.video_probe_attempts == 0
+        and not manually_verified_channel(item, visual_hints)
+    ]
     if pending_visual:
         with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
             list(pool.map(lambda candidate: ffprobe(candidate, int(config["request_timeout_seconds"]), None), pending_visual))
-    for item in selected:
-        if (
-            item.basic_ok
-            and item.content_identity_status in {"not_checked", "unavailable", "unreadable"}
-            and not confirmed_identity_mismatch(item)
-        ):
-            item.content_identity_status = "source_verified"
-            item.content_identity_reason = "upstream label and reachable media; frame identity inconclusive"
     selected_keys = {x.key for x in selected}
     disabled_channels: list[Candidate] = []
     seen_disabled_keys: set[str] = set()
@@ -1210,37 +1187,17 @@ def main() -> int:
         merge_fresh_probe_reports(selected, current_suxuang_urls)
     ))
     selected = screen_selected_placeholders(selected, int(config["request_timeout_seconds"]))
-    # Promote reachable CCTV candidates whose only missing evidence is a
-    # decoded frame. This also covers secondary URLs retained as backups.
-    for item in selected:
-        if (
-            re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I)
-            and item.basic_ok
-            and not confirmed_identity_mismatch(item)
-            and item.content_identity_status in {"not_checked", "unavailable", "unreadable"}
-        ):
-            item.content_identity_status = "source_verified"
-            item.content_identity_reason = (
-                "upstream channel label and reachable stream; visual identity inconclusive"
-            )
     selected = [
         item for item in selected
         if not confirmed_identity_mismatch(item)
         and item.placeholder_status != "confirmed_placeholder"
-        and item.content_identity_status not in {"not_checked", "unavailable"}
-        and (
-            not item.name.upper().startswith("CCTV")
-            or item.content_identity_status in {"matched", "source_verified"}
-        )
+        and item.content_identity_status == "matched"
     ]
     identity_verified_urls = {
         (item.key, item.url.split("|", 1)[0])
         for item in candidates
-        if not item.identity_reason
-        or (
-            re.match(r"^CCTV[- ]?\d{1,2}\+?", item.name.strip(), re.I)
-            and not confirmed_identity_mismatch(item)
-        )
+        if item.content_identity_status == "matched"
+        or manually_verified_channel(item, visual_hints)
     }
     selected = [
         item for item in selected

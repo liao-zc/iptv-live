@@ -86,7 +86,11 @@ def verify_channel_watermark(item, timeout, user_agent, known_channel_labels=Non
     try:
         hints_path = Path(__file__).resolve().parents[1] / "config" / "channel_identity_hints.json"
         hints = json.loads(hints_path.read_text(encoding="utf-8"))
-        verified_urls = hints.get("manually_verified_cctv_urls", {}).get(channel_id, []) if channel_id else []
+        manual_map = hints.get("manually_verified_channel_urls", {})
+        if channel_id:
+            manual_map = {**hints.get("manually_verified_cctv_urls", {}), **manual_map}
+        channel_keys = [channel_id, item.key, item.tvg_id, item.name]
+        verified_urls = next((manual_map.get(key, []) for key in channel_keys if key and manual_map.get(key)), [])
     except (OSError, json.JSONDecodeError, AttributeError):
         verified_urls = []
     manually_verified = url in verified_urls

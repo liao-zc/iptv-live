@@ -13,9 +13,11 @@
     "上海第一财经": ["dycj", "diyicaijing"],
     "CGTN": ["cgtn"]
   },
-  "manually_verified_cctv_urls": {
+  "manually_verified_channel_urls": {},
+  "manually_verified_cctv_urls": {},
+  "rejected_cctv_urls": {
     "CCTV1": [
-      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd"
+      "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
     ]
   }
 }
