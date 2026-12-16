@@ -49,6 +49,7 @@ class Candidate:
     source: str
     group: str = "其他频道"
     tvg_id: str = ""
+    identity_sources: list[str] = dataclasses.field(default_factory=list)
     logo: str = ""
     supporting_sources: list[str] = dataclasses.field(default_factory=list)
     headers: dict[str, str] = dataclasses.field(default_factory=dict)
@@ -820,12 +821,22 @@ def select_streams(items: list[Candidate], config: dict, history: dict) -> tuple
         or manually_verified_channel(item, visual_hints)
     ]
     visual_labels: dict[str, set[str]] = {}
+    identity_sources: dict[str, set[str]] = {}
     for item in items:
         if item.key:
             visual_labels.setdefault(item.key, set()).update(
                 label for label in (item.name, item.tvg_id) if label
             )
+            for source in item.supporting_sources or [item.source]:
+                if source in {"previous output", "legacy snapshot", "own registry"}:
+                    continue
+                family = "Guovin" if source.startswith("Guovin/") else (
+                    "iptv-org" if source.startswith("iptv-org ") else source.split("/", 1)[0]
+                )
+                identity_sources.setdefault(item.key, set()).add(family)
     visual_labels = {key: sorted(labels) for key, labels in visual_labels.items()}
+    for item in items:
+        item.identity_sources = sorted(identity_sources.get(item.key, set()))
     for item in identity_verified:
         groups.setdefault(item.key, []).append(item)
     candidates_to_probe = []

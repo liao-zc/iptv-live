@@ -404,6 +404,14 @@ def decode_video(item, timeout, user_agent, known_channel_labels=None, headers=N
                 ):
                     status = "corroborated"
                     reason = "video decoded; channel identity is corroborated by the source URL or multiple upstreams"
+                elif (
+                    status == "unreadable"
+                    and is_cctv
+                    and item.key.upper() != "CCTV1"
+                    and len(set(item.identity_sources)) >= 2
+                ):
+                    status = "corroborated"
+                    reason = "video decoded; multiple independent upstreams list this CCTV channel and no conflicting watermark was found"
                 item.content_identity_status = status
                 item.content_identity_reason = reason
                 item.placeholder_status, item.placeholder_reason = detect_placeholder(url, timeout, user_agent, headers)
