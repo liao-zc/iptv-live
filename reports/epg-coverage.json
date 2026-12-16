@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-16T09:26:58.097883+00:00",
+  "checked_at": "2026-12-16T09:52:07.236173+00:00",
   "playlist": "IPTV_ALL.m3u",
-  "active_channels": 38,
-  "covered_channels": 28,
-  "coverage_ratio": 0.7368,
+  "active_channels": 56,
+  "covered_channels": 45,
+  "coverage_ratio": 0.8036,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -28,6 +28,10 @@
     {
       "tvg_id": "CGTN",
       "name": "CGTN"
+    },
+    {
+      "tvg_id": "CNN.us",
+      "name": "CNN"
     },
     {
       "tvg_id": "NHKWorldJapan.jp",
@@ -69,7 +73,7 @@
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
-  "logo_count": 38,
+  "logo_count": 56,
   "broken_logos": [
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
@@ -293,6 +297,13 @@
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
       "ok": true,
+      "status": 206,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/CNN.png",
+      "ok": true,
       "status": 200,
       "content_type": "image/png",
       "error": null
@@ -300,7 +311,7 @@
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
       "ok": true,
-      "status": 200,
+      "status": 206,
       "content_type": "image/png",
       "error": null
     },
@@ -315,6 +326,125 @@
       "url": "https://i.imgur.com/7sJLzKi.png",
       "ok": true,
       "status": 206,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV10.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV11.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV12.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV13.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV14.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV15.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV16.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV17.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV2.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV3.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV4.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV5+.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV5.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV6.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV7.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV8.png",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/CCTV9.png",
+      "ok": true,
+      "status": 200,
       "content_type": "image/png",
       "error": null
     },
