@@ -8,7 +8,8 @@ def unique_playback_urls(items):
     used = set()
     result = []
     for item in ordered:
-        marker = (item.url.split("|", 1)[0], tuple(sorted(item.headers.items())))
+        headers = getattr(item, "headers", {}) or {}
+        marker = (item.url.split("|", 1)[0], tuple(sorted(headers.items())))
         if marker not in used:
             used.add(marker)
             result.append(item)
