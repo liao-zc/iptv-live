@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-16T23:19:09.374902+00:00",
+  "checked_at": "2026-12-17T20:49:49.390391+00:00",
   "playlist": "IPTV_ALL.m3u",
-  "active_channels": 57,
-  "covered_channels": 46,
-  "coverage_ratio": 0.807,
+  "active_channels": 54,
+  "covered_channels": 44,
+  "coverage_ratio": 0.8148,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -16,10 +16,6 @@
     {
       "tvg_id": "BBCNews.uk",
       "name": "BBC News"
-    },
-    {
-      "tvg_id": "BBCOne.uk",
-      "name": "BBC One"
     },
     {
       "tvg_id": "BBCTwo.uk",
@@ -55,14 +51,14 @@
       "url": "https://live.fanmingming.cn/e.xml",
       "channel_ids": 127,
       "channel_ids_with_programmes": 127,
-      "latest_programme_start": "20261219013000 +0800",
+      "latest_programme_start": "20261219133000 +0800",
       "error": null
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 516,
-      "channel_ids_with_programmes": 516,
-      "latest_programme_start": "20261217235900 +0800",
+      "channel_ids": 482,
+      "channel_ids_with_programmes": 482,
+      "latest_programme_start": "20261218235900 +0800",
       "error": null
     },
     {
@@ -73,7 +69,7 @@
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
-  "logo_count": 57,
+  "logo_count": 54,
   "broken_logos": [
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
@@ -210,13 +206,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/浙江卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/海南卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -407,13 +396,6 @@
       "error": null
     },
     {
-      "url": "https://live.fanmingming.cn/tv/CCTV5+.png",
-      "ok": true,
-      "status": 200,
-      "content_type": "image/png",
-      "error": null
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/CCTV5.png",
       "ok": true,
       "status": 200,
@@ -596,13 +578,6 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
-      "url": "https://live.fanmingming.cn/tv/海南卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
       "ok": false,
       "status": null,
@@ -681,13 +656,6 @@
     },
     {
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png",
-      "ok": true,
-      "status": 206,
-      "content_type": "image/png",
-      "error": null
-    },
-    {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/500px-BBC_One_logo_2021.svg.png",
       "ok": true,
       "status": 206,
       "content_type": "image/png",
