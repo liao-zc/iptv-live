@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-19T20:04:53.995518+00:00",
+  "checked_at": "2026-12-20T20:20:09.741313+00:00",
   "playlist": "IPTV_ALL.m3u",
-  "active_channels": 57,
-  "covered_channels": 46,
-  "coverage_ratio": 0.807,
+  "active_channels": 56,
+  "covered_channels": 45,
+  "coverage_ratio": 0.8036,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -18,6 +18,10 @@
       "name": "BBC News"
     },
     {
+      "tvg_id": "BBCOne.uk",
+      "name": "BBC One"
+    },
+    {
       "tvg_id": "BBCTwo.uk",
       "name": "BBC Two"
     },
@@ -28,10 +32,6 @@
     {
       "tvg_id": "CGTN",
       "name": "CGTN"
-    },
-    {
-      "tvg_id": "CNA.sg",
-      "name": "CNA"
     },
     {
       "tvg_id": "NHKWorldJapan.jp",
@@ -55,14 +55,14 @@
       "url": "https://live.fanmingming.cn/e.xml",
       "channel_ids": 127,
       "channel_ids_with_programmes": 127,
-      "latest_programme_start": "20261221133000 +0800",
+      "latest_programme_start": "20261222133000 +0800",
       "error": null
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 481,
-      "channel_ids_with_programmes": 481,
-      "latest_programme_start": "20261220235900 +0800",
+      "channel_ids": 226,
+      "channel_ids_with_programmes": 226,
+      "latest_programme_start": "20261221235900 +0800",
       "error": null
     },
     {
@@ -73,8 +73,29 @@
       "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
-  "logo_count": 57,
+  "logo_count": 56,
   "broken_logos": [
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
       "ok": false,
@@ -244,13 +265,6 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
-      "url": "https://live.fanmingming.cn/tv/西藏卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/贵州卫视.png",
       "ok": false,
       "status": null,
@@ -303,31 +317,24 @@
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
-      "ok": true,
-      "status": 200,
-      "content_type": "image/png",
-      "error": null
-    },
-    {
-      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png",
-      "ok": true,
-      "status": 200,
-      "content_type": "image/png",
-      "error": null
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
-      "ok": true,
-      "status": 200,
-      "content_type": "image/png",
-      "error": null
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
-      "ok": true,
-      "status": 200,
-      "content_type": "image/png",
-      "error": null
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://i.imgur.com/7sJLzKi.png",
@@ -631,13 +638,6 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
-      "url": "https://live.fanmingming.cn/tv/西藏卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/贵州卫视.png",
       "ok": false,
       "status": null,
@@ -688,6 +688,13 @@
     },
     {
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png",
+      "ok": true,
+      "status": 206,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/500px-BBC_One_logo_2021.svg.png",
       "ok": true,
       "status": 206,
       "content_type": "image/png",
