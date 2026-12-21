@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-20T20:20:09.741313+00:00",
+  "checked_at": "2026-12-21T23:13:11.581186+00:00",
   "playlist": "IPTV_ALL.m3u",
-  "active_channels": 56,
-  "covered_channels": 45,
-  "coverage_ratio": 0.8036,
+  "active_channels": 53,
+  "covered_channels": 42,
+  "coverage_ratio": 0.7925,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -55,14 +55,14 @@
       "url": "https://live.fanmingming.cn/e.xml",
       "channel_ids": 127,
       "channel_ids_with_programmes": 127,
-      "latest_programme_start": "20261222133000 +0800",
+      "latest_programme_start": "20261224013000 +0800",
       "error": null
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 226,
-      "channel_ids_with_programmes": 226,
-      "latest_programme_start": "20261221235900 +0800",
+      "channel_ids": 498,
+      "channel_ids_with_programmes": 498,
+      "latest_programme_start": "20261222235900 +0800",
       "error": null
     },
     {
@@ -73,7 +73,7 @@
       "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
-  "logo_count": 56,
+  "logo_count": 53,
   "broken_logos": [
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
@@ -98,13 +98,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/东方卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -154,13 +147,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/四川卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/天津卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -428,13 +414,6 @@
       "error": null
     },
     {
-      "url": "https://live.fanmingming.cn/tv/CCTV5.png",
-      "ok": true,
-      "status": 200,
-      "content_type": "image/png",
-      "error": null
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/CCTV6.png",
       "ok": true,
       "status": 200,
@@ -471,13 +450,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/东方卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -527,13 +499,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/四川卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/天津卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
