@@ -109,11 +109,6 @@ http://10.255.127.35:6060/gitv_live/G_XIZANG/index.m3u8?Playtype=1&gMac=00&partn
 http://10.255.127.35:6060/gitv_live/G_YUNNAN-CQ/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/G_ZHEJIANG-4K/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 http://10.255.127.35:6060/gitv_live/SXWS/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
-http://10.255.129.26:6060/ZTE_EPG16/2/9360?virtualDomain=ZTE_EPG16.live_hls.zte.com
-http://10.255.129.26:6060/ZTE_EPG16/2/9361?virtualDomain=ZTE_EPG16.live_hls.zte.com
-http://10.255.129.26:6060/ZTE_EPG16/2/9362?virtualDomain=ZTE_EPG16.live_hls.zte.com
-http://10.255.129.26:6060/ZTE_EPG16/2/9363?virtualDomain=ZTE_EPG16.live_hls.zte.com
-http://10.255.129.26:6060/ZTE_EPG16/2/9364?virtualDomain=ZTE_EPG16.live_hls.zte.com
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226301/1.m3u8?fmt=ts2hls
 http://111.56.121.176/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226360/1.m3u8?fmt=ts2hls
 http://120.210.193.151:8006/120000000058/G_CCTV-NEWS/index.m3u8
