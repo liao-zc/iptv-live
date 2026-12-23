@@ -34,4 +34,3 @@ EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`�
 | iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2026-12-23 13:51:47 |
 | YanG-1989/m3u | [M3U](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | best-fan/iptv-sources | [M3U](https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8) | 2026-12-23 04:59:17 |
-| akiralereal/iptv | [M3U](https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u) | 2026-12-20 17:17:00 |

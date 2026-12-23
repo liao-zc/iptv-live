@@ -166,14 +166,6 @@ UPSTREAMS = [
         "ref": "main",
         "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
     },
-    {
-        "name": "akiralereal/iptv",
-        "kind": "github_commit",
-        "repo": "akiralereal/iptv",
-        "path": "IPTV.m3u",
-        "ref": "main",
-        "url": "https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u",
-    },
 ]
 
 
