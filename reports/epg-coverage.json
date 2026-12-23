@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T08:11:19.692352+00:00",
+  "checked_at": "2026-12-23T09:05:57.137032+00:00",
   "playlist": "IPTV_ALL.m3u",
   "active_channels": 57,
   "covered_channels": 45,
@@ -59,7 +59,7 @@
       "url": "https://live.fanmingming.cn/e.xml",
       "channel_ids": 127,
       "channel_ids_with_programmes": 127,
-      "latest_programme_start": "20261225013000 +0800",
+      "latest_programme_start": "20261225133000 +0800",
       "error": null
     },
     {
