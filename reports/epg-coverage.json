@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-23T09:05:57.137032+00:00",
+  "checked_at": "2026-12-23T09:21:30.096077+00:00",
   "playlist": "IPTV_ALL.m3u",
-  "active_channels": 57,
+  "active_channels": 56,
   "covered_channels": 45,
-  "coverage_ratio": 0.7895,
+  "coverage_ratio": 0.8036,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -32,10 +32,6 @@
     {
       "tvg_id": "CGTN",
       "name": "CGTN"
-    },
-    {
-      "tvg_id": "CNA.sg",
-      "name": "CNA"
     },
     {
       "tvg_id": "NHKWorldJapan.jp",
@@ -77,17 +73,10 @@
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
-  "logo_count": 57,
+  "logo_count": 56,
   "broken_logos": [
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
-    },
-    {
-      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -328,13 +317,6 @@
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
-    },
-    {
-      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png",
       "ok": false,
       "status": null,
       "content_type": null,
