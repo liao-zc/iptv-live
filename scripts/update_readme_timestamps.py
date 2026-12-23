@@ -9,7 +9,6 @@ import re
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -41,14 +40,6 @@ UPSTREAMS = [
         ],
     },
     {
-        "name": "zwc456baby/iptv_alive",
-        "kind": "github_commit",
-        "repo": "zwc456baby/iptv_alive",
-        "path": "live.m3u",
-        "ref": "master",
-        "urls": ["https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u"],
-    },
-    {
         "name": "suxuang/myIPTV（IPv4）",
         "kind": "github_commit",
         "repo": "suxuang/myIPTV",
@@ -58,14 +49,6 @@ UPSTREAMS = [
             "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
             "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
         ],
-    },
-    {
-        "name": "suxuang/myIPTV（APTV 手机专享）",
-        "kind": "github_commit",
-        "repo": "suxuang/myIPTV",
-        "path": "APTV手机专享.m3u",
-        "ref": "main",
-        "urls": ["https://raw.githubusercontent.com/suxuang/myIPTV/main/APTV%E6%89%8B%E6%9C%BA%E4%B8%93%E4%BA%AB.m3u"],
     },
     *[
         {
@@ -78,17 +61,6 @@ UPSTREAMS = [
         }
         for carrier, carrier_file in (("移动", "mobile"), ("电信", "telecom"), ("联通", "unicom"))
     ],
-    *[
-        {
-            "name": f"Xisohi 江苏单播（{carrier}）",
-            "kind": "github_commit",
-            "repo": "xisohi/CHINA-IPTV",
-            "path": f"Unicast/jiangsu/{carrier_file}.txt",
-            "ref": "main",
-            "urls": [f"https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/jiangsu/{carrier_file}.txt"],
-        }
-        for carrier, carrier_file in (("移动", "mobile"), ("联通", "unicom"))
-    ],
     {
         "name": "zzzzzhy/CHINA-IPTV（单播候选）",
         "kind": "github_commit",
@@ -99,12 +71,6 @@ UPSTREAMS = [
             "https://raw.githubusercontent.com/zzzzzhy/CHINA-IPTV/dist/unicast.m3u",
             "https://cdn.jsdelivr.net/gh/zzzzzhy/CHINA-IPTV@dist/unicast.m3u",
         ],
-    },
-    {
-        "name": "Guovin/iptv-api",
-        "kind": "last_modified",
-        "url": "https://guovin.github.io/iptv-api/result.m3u",
-        "schedule": "手动生成；未设置固定定时任务",
     },
     {
         "name": "Guovin/TV",
@@ -122,15 +88,6 @@ UPSTREAMS = [
         "path": "streams/cn.m3u",
         "ref": "master",
         "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-        "schedule": "每日 08:00（北京时间）",
-    },
-    {
-        "name": "iptv-org 台湾",
-        "kind": "github_commit",
-        "repo": "iptv-org/iptv",
-        "path": "streams/tw.m3u",
-        "ref": "master",
-        "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u",
         "schedule": "每日 08:00（北京时间）",
     },
     {
@@ -175,16 +132,6 @@ def beijing_time(value: datetime) -> str:
     return value.astimezone(BEIJING).strftime(TIME_FORMAT)
 
 
-def fetch_last_modified(url: str) -> str:
-    request = Request(url, method="HEAD", headers={"User-Agent": "iptv-live-readme-updater"})
-    with urlopen(request, timeout=20) as response:
-        header = response.headers.get("Last-Modified")
-    if not header:
-        raise ValueError("HTTP 响应没有 Last-Modified")
-    parsed = parsedate_to_datetime(header)
-    return beijing_time(parsed)
-
-
 def fetch_github_file_commit(repo: str, path: str, ref: str) -> str:
     query = urlencode({"path": path, "per_page": 1, "sha": ref})
     url = f"https://api.github.com/repos/{repo}/commits?{query}"
@@ -205,8 +152,6 @@ def fetch_github_file_commit(repo: str, path: str, ref: str) -> str:
 
 
 def fetch_upstream_time(source: dict[str, str]) -> str:
-    if source["kind"] == "last_modified":
-        return fetch_last_modified(source["url"])
     return fetch_github_file_commit(source["repo"], source["path"], source["ref"])
 
 
@@ -244,7 +189,7 @@ def ensure_upstream_table(readme: str) -> str:
         )
         rows.append("")
         rows.append(
-            "上游 M3U 时间以对应文件的最近提交时间为准（Guovin/iptv-api 使用文件响应中的最后修改时间），均换算为北京时间；运行计划不代表文件每次都会发生变化。"
+            "上游 M3U 时间以对应文件的最近提交时间为准，均换算为北京时间；运行计划不代表文件每次都会发生变化。"
         )
         block = "\n".join(rows) + "\n\n"
         if "## 更新说明" not in readme:
