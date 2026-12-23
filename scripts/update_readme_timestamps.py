@@ -158,6 +158,22 @@ UPSTREAMS = [
         "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
         "schedule": "未找到公开的固定运行计划",
     },
+    {
+        "name": "best-fan/iptv-sources",
+        "kind": "github_commit",
+        "repo": "best-fan/iptv-sources",
+        "path": "cn_all.m3u8",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
+    },
+    {
+        "name": "akiralereal/iptv",
+        "kind": "github_commit",
+        "repo": "akiralereal/iptv",
+        "path": "IPTV.m3u",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u",
+    },
 ]
 
 
