@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T21:34:21.637675+00:00",
+  "checked_at": "2026-12-24T21:33:02.583161+00:00",
   "playlist": "IPTV_ALL.m3u",
   "active_channels": 56,
   "covered_channels": 46,
@@ -49,16 +49,16 @@
   "feeds": [
     {
       "url": "https://live.fanmingming.cn/e.xml",
-      "channel_ids": 127,
-      "channel_ids_with_programmes": 127,
-      "latest_programme_start": "20261225133000 +0800",
+      "channel_ids": 124,
+      "channel_ids_with_programmes": 124,
+      "latest_programme_start": "20261226133000 +0800",
       "error": null
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 484,
-      "channel_ids_with_programmes": 484,
-      "latest_programme_start": "20261224235900 +0800",
+      "channel_ids": 483,
+      "channel_ids_with_programmes": 483,
+      "latest_programme_start": "20261225235900 +0800",
       "error": null
     },
     {
@@ -76,21 +76,21 @@
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
+      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
+      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
+      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
@@ -323,21 +323,21 @@
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
+      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
+      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
+      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://i.imgur.com/7sJLzKi.png",
