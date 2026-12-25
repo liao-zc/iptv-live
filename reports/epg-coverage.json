@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-25T09:30:24.614595+00:00",
+  "checked_at": "2026-12-25T21:34:27.932896+00:00",
   "playlist": "IPTV_ALL.m3u",
-  "active_channels": 56,
-  "covered_channels": 44,
-  "coverage_ratio": 0.7857,
+  "active_channels": 58,
+  "covered_channels": 46,
+  "coverage_ratio": 0.7931,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -16,6 +16,10 @@
     {
       "tvg_id": "BBCNews.uk",
       "name": "BBC News"
+    },
+    {
+      "tvg_id": "BBCOne.uk",
+      "name": "BBC One"
     },
     {
       "tvg_id": "BBCTwo.uk",
@@ -42,10 +46,6 @@
       "name": "Sky News"
     },
     {
-      "tvg_id": "ViuTV",
-      "name": "ViuTV"
-    },
-    {
       "tvg_id": "凤凰卫视中文台",
       "name": "凤凰卫视中文台"
     },
@@ -64,9 +64,9 @@
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 525,
-      "channel_ids_with_programmes": 525,
-      "latest_programme_start": "20261225235900 +0800",
+      "channel_ids": 481,
+      "channel_ids_with_programmes": 481,
+      "latest_programme_start": "20261226235900 +0800",
       "error": null
     },
     {
@@ -74,10 +74,10 @@
       "channel_ids": 0,
       "channel_ids_with_programmes": 0,
       "latest_programme_start": null,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ],
-  "logo_count": 56,
+  "logo_count": 58,
   "broken_logos": [
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
@@ -102,13 +102,6 @@
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
-    },
-    {
-      "url": "https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -255,6 +248,13 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
+      "url": "https://live.fanmingming.cn/tv/海南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
       "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
       "ok": false,
       "status": null,
@@ -270,6 +270,13 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/甘肃卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/西藏卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -349,13 +356,6 @@
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
-    },
-    {
-      "url": "https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -635,6 +635,13 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
+      "url": "https://live.fanmingming.cn/tv/海南卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
       "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
       "ok": false,
       "status": null,
@@ -650,6 +657,13 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/甘肃卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/西藏卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -706,6 +720,13 @@
     },
     {
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png",
+      "ok": true,
+      "status": 206,
+      "content_type": "image/png",
+      "error": null
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/500px-BBC_One_logo_2021.svg.png",
       "ok": true,
       "status": 206,
       "content_type": "image/png",
