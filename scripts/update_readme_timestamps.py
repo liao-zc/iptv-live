@@ -29,6 +29,14 @@ UPSTREAMS = [
         "urls": ["https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8"],
     },
     {
+        "name": "YueChan/Live",
+        "kind": "github_commit",
+        "repo": "YueChan/Live",
+        "path": "GNTV.m3u",
+        "ref": "main",
+        "url": "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u",
+    },
+    {
         "name": "vbskycn/iptv（IPv4）",
         "kind": "github_commit",
         "repo": "vbskycn/iptv",

@@ -16,6 +16,7 @@ EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`�
 | 来源 | 订阅地址 | 文件更新时间（北京时间） |
 | --- | --- | --- |
 | hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2026-12-25 05:07:48 |
+| YueChan/Live | [M3U](https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u) | 2026-12-22 20:28:41 |
 | vbskycn/iptv（IPv4） | [M3U](https://live.zbds.top/tv/iptv4.m3u) · [备用](https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u) | 2026-12-25 00:09:05 |
 | suxuang/myIPTV（IPv4） | [M3U](https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u) · [备用](https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u) | 2026-12-10 09:16:25 |
 | Xisohi 上海单播（移动） | [TXT](https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/Unicast/shanghai/mobile.txt) | 2026-12-24 15:48:03 |

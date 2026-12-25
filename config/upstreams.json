@@ -104,6 +104,12 @@
       ]
     },
     {
+      "name": "YueChan/Live",
+      "urls": [
+        "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u"
+      ]
+    },
+    {
       "name": "vbskycn/iptv",
       "urls": [
         "https://live.zbds.top/tv/iptv4.m3u",
