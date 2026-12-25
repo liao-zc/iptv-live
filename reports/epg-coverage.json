@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-24T21:33:02.583161+00:00",
+  "checked_at": "2026-12-25T09:30:24.614595+00:00",
   "playlist": "IPTV_ALL.m3u",
   "active_channels": 56,
-  "covered_channels": 46,
-  "coverage_ratio": 0.8214,
+  "covered_channels": 44,
+  "coverage_ratio": 0.7857,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -30,12 +30,20 @@
       "name": "CGTN"
     },
     {
+      "tvg_id": "CNA.sg",
+      "name": "CNA"
+    },
+    {
       "tvg_id": "NHKWorldJapan.jp",
       "name": "NHK World Japan"
     },
     {
       "tvg_id": "SkyNews.uk",
       "name": "Sky News"
+    },
+    {
+      "tvg_id": "ViuTV",
+      "name": "ViuTV"
     },
     {
       "tvg_id": "凤凰卫视中文台",
@@ -51,13 +59,13 @@
       "url": "https://live.fanmingming.cn/e.xml",
       "channel_ids": 124,
       "channel_ids_with_programmes": 124,
-      "latest_programme_start": "20261226133000 +0800",
+      "latest_programme_start": "20261227133000 +0800",
       "error": null
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 483,
-      "channel_ids_with_programmes": 483,
+      "channel_ids": 525,
+      "channel_ids_with_programmes": 525,
       "latest_programme_start": "20261225235900 +0800",
       "error": null
     },
@@ -66,7 +74,7 @@
       "channel_ids": 0,
       "channel_ids_with_programmes": 0,
       "latest_programme_start": null,
-      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
   "logo_count": 56,
@@ -76,21 +84,35 @@
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
+    {
+      "url": "https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://live.fanmingming.cn/tv/东南卫视.png",
@@ -233,13 +255,6 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
-      "url": "https://live.fanmingming.cn/tv/海南卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
       "ok": false,
       "status": null,
@@ -255,13 +270,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/甘肃卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/西藏卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -323,21 +331,35 @@
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
+    {
+      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/NHKWorld.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/SkyNews.png",
       "ok": false,
       "status": null,
       "content_type": null,
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 423: Locked"
+    },
+    {
+      "url": "https://gitee.com/suxuang/logo/raw/master/mylogo/ViuTV.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "HTTPError: HTTP Error 423: Locked"
     },
     {
       "url": "https://i.imgur.com/7sJLzKi.png",
@@ -613,13 +635,6 @@
       "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
     },
     {
-      "url": "https://live.fanmingming.cn/tv/海南卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
       "url": "https://live.fanmingming.cn/tv/湖北卫视.png",
       "ok": false,
       "status": null,
@@ -635,13 +650,6 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/甘肃卫视.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
-    },
-    {
-      "url": "https://live.fanmingming.cn/tv/西藏卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
