@@ -70,7 +70,7 @@
 
 <table>
   <tr>
-    <td align="center"><strong>支付宝</strong><br><img src="assets/alipay-payment.jpg" alt="支付宝收款二维码" width="320"></td>
-    <td align="center"><strong>微信支付</strong><br><img src="assets/wechat-payment.jpg" alt="微信收款二维码" width="320"></td>
+    <td align="center"><strong>支付宝</strong><br><img src="assets/alipay-payment.png" alt="支付宝收款二维码" width="300"></td>
+    <td align="center"><strong>微信支付</strong><br><img src="assets/wechat-payment.png" alt="微信收款二维码" width="300"></td>
   </tr>
 </table>
