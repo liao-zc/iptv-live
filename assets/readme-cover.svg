@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+  <title id="title">IPTV 直播源</title>
+  <desc id="desc">精选电视直播频道与节目单，自动采集、检测并更新。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset=".58" stop-color="#102a4a"/>
+      <stop offset="1" stop-color="#174e63"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#28d7c5"/>
+      <stop offset="1" stop-color="#55a8ff"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop offset="0" stop-color="#4df4dd" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#4df4dd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="390" rx="28" fill="url(#bg)"/>
+  <circle cx="1010" cy="165" r="270" fill="url(#orb)"/>
+  <path d="M0 315C210 245 350 405 610 320s410-105 670-10v80H0Z" fill="#0a1c31" opacity=".58"/>
+  <path d="M700 340c100-92 181-92 281 0s180 92 280 0" fill="none" stroke="#4bd9cb" stroke-opacity=".19" stroke-width="2"/>
+  <path d="M760 340c80-70 142-70 222 0s142 70 222 0" fill="none" stroke="#6ab7ff" stroke-opacity=".22" stroke-width="2"/>
+  <g font-family="'Microsoft YaHei','Noto Sans SC',sans-serif">
+    <rect x="72" y="65" width="136" height="34" rx="17" fill="#173c55" stroke="#3bcbbb" stroke-opacity=".5"/>
+    <circle cx="91" cy="82" r="5" fill="#50ead3"/>
+    <text x="106" y="88" fill="#9deee4" font-size="15" letter-spacing="2">精选 · 稳定 · 更新</text>
+    <text x="70" y="178" fill="#f4fbff" font-size="60" font-weight="700">IPTV 直播源</text>
+    <text x="73" y="222" fill="#b9cfe2" font-size="22">把好频道，整理成一份好用的播放列表</text>
+    <g font-size="15" font-weight="600">
+      <rect x="73" y="265" width="126" height="40" rx="20" fill="#173e5b"/><text x="136" y="290" text-anchor="middle" fill="#bcecff">央视 · 卫视</text>
+      <rect x="211" y="265" width="112" height="40" rx="20" fill="#173e5b"/><text x="267" y="290" text-anchor="middle" fill="#bcecff">港澳台</text>
+      <rect x="335" y="265" width="144" height="40" rx="20" fill="#173e5b"/><text x="407" y="290" text-anchor="middle" fill="#bcecff">国际频道</text>
+      <rect x="491" y="265" width="132" height="40" rx="20" fill="#173e5b"/><text x="557" y="290" text-anchor="middle" fill="#bcecff">节目单 EPG</text>
+    </g>
+    <g transform="translate(800 67)">
+      <rect x="0" y="0" width="392" height="224" rx="22" fill="#09192b" stroke="#83d8e6" stroke-opacity=".45" stroke-width="2"/>
+      <rect x="16" y="16" width="360" height="190" rx="13" fill="#10273c"/>
+      <rect x="31" y="31" width="151" height="160" rx="12" fill="#142f49"/>
+      <rect x="196" y="31" width="165" height="73" rx="12" fill="#142f49"/>
+      <rect x="196" y="118" width="165" height="73" rx="12" fill="#142f49"/>
+      <circle cx="107" cy="93" r="43" fill="#112235" stroke="url(#glow)" stroke-width="5"/>
+      <path d="M94 70v46l37-23z" fill="#6ce8dc"/>
+      <text x="107" y="164" text-anchor="middle" fill="#c9e6f4" font-size="15" font-weight="700">LIVE</text>
+      <rect x="213" y="48" width="35" height="35" rx="9" fill="#c52b35"/><text x="230" y="72" text-anchor="middle" fill="white" font-size="13" font-weight="700">CCTV</text>
+      <text x="261" y="62" fill="#eaf7ff" font-size="16" font-weight="700">多频道</text><text x="261" y="84" fill="#8eaec5" font-size="12">统一台标 · 多路源</text>
+      <path d="M216 155h16l8-17 13 31 11-23 9 9h70" fill="none" stroke="#49dfc8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="216" y="183" fill="#aac6da" font-size="12">实时检测与质量排序</text>
+      <path d="M158 224v16m76-16v16m-97 0h115" stroke="#83d8e6" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <text x="1190" y="356" text-anchor="end" fill="#84a9c0" font-size="13" letter-spacing="2">COMMUNITY · OPEN PLAYLIST</text>
+  </g>
+</svg>

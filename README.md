@@ -1,15 +1,45 @@
 # IPTV 直播源
 
-主订阅：`https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u`
-备用订阅：`https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u`
+<p align="center"><img src="assets/readme-cover.svg" alt="IPTV 直播源：精选频道、台标与节目单" width="100%"></p>
 
-本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-29 08:53:06**。
+<p align="center">
+  <img src="https://img.shields.io/badge/频道-CCTV%20%7C%20卫视%20%7C%20港澳台%20%7C%20国际-167d9a?style=for-the-badge" alt="频道范围">
+  <img src="https://img.shields.io/badge/播放列表-M3U-2b9348?style=for-the-badge" alt="M3U 播放列表">
+  <img src="https://img.shields.io/badge/节目单-EPG-f39c35?style=for-the-badge" alt="节目单">
+</p>
 
-频道范围：CCTV、全国主要卫视、港澳台和国际主流频道。频道目录在 `config/channel_catalog.json`；目录外的频道不会进入主播放列表。每个频道使用统一的 `tvg-id` 和单一台标；无可用台标时暂不发布该频道。收录所有通过筛查的不同 HTTP(S) 地址，并优先排列不同上游。
+[![Stars](https://img.shields.io/github/stars/liao-zc/iptv-live?style=flat-square)](https://github.com/liao-zc/iptv-live/stargazers)
+[![更新状态](https://img.shields.io/github/actions/workflow/status/liao-zc/iptv-live/update-playlist-runner.yml?branch=main&style=flat-square&label=playlist%20更新)](https://github.com/liao-zc/iptv-live/actions/workflows/update-playlist-runner.yml)
 
-EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`、`https://assets.livednow.com/epg.xml`。播放列表按历史成功率、延迟和实测速率排序，并包含 VLC 网络缓存提示；定时检查会探测 HLS 媒体、解码画面，并过滤确认的黑屏、无信号和带占位提示的循环画面。
+## 订阅地址
 
-每次更新会生成 `reports/epg-coverage.json`，列出有节目单和缺少节目单的频道。
+**主订阅：** <https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u>
+
+**备用订阅：** <https://testingcf.jsdelivr.net/gh/liao-zc/iptv-live@main/IPTV_ALL.m3u>
+
+复制订阅地址，粘贴到支持 M3U 的播放器中即可使用。VLC、PotPlayer、TiviMate 等播放器均可尝试。
+
+## 每日自动更新
+
+本仓库每天自动运行直播源采集、校验和播放列表更新任务。任务按北京时间每日约 **00:17** 触发；有变更时发布新的 M3U。
+
+> 🕒 **当前 M3U 更新时间（北京时间）**<br>
+> 本仓库 M3U 文件最近更新时间（北京时间）：**2026-12-29 08:53:06**。
+
+## 频道与节目单
+
+<p align="center"><img src="assets/channel-groups.svg" alt="央视频道、全国卫视、港澳台及国际频道分类" width="100%"></p>
+
+- **频道范围：** CCTV、全国主要卫视、港澳台及国际主流频道；不收录地方频道。
+- **频道信息：** 同一频道统一名称、频道 ID 和台标，可整理多个直播地址。
+- **节目单（EPG）：** 已写入播放列表，提供多个节目单地址作为补充。
+- **EPG 地址：** [fanmingming](https://live.fanmingming.cn/e.xml) · [112114](https://epg.112114.xyz/pp.xml.gz) · [Livednow](https://assets.livednow.com/epg.xml)
+
+## 播放体验
+
+直播源会定期采集和检测，按可用记录、历史表现、延迟及速度排序；检测视频画面并过滤确认的无信号、黑屏和循环占位源。播放列表中保留通过筛选的 HTTP(S) 地址。弱网环境可在播放器设置中适当增加网络缓存。
+
+<p align="center"><img src="assets/update-flow.svg" alt="直播源从多源采集、频道校验、画面检测到更新播放列表的流程" width="100%"></p>
 
 ## 其他直播源订阅入口：
 
@@ -29,3 +59,11 @@ EPG：`https://live.fanmingming.cn/e.xml`、`https://epg.112114.xyz/pp.xml.gz`�
 | iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2026-12-29 08:27:22 |
 | YanG-1989/m3u | [M3U](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | best-fan/iptv-sources | [M3U](https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8) | 2026-12-29 05:06:27 |
+
+## 更新说明
+
+频道和台标配置：[频道目录](config/channel_catalog.json) · EPG 覆盖情况：[报告](reports/epg-coverage.json) · 自动更新：[Actions](https://github.com/liao-zc/iptv-live/actions/workflows/update-playlist-runner.yml)
+
+## 赞赏支持
+
+如果这个项目对你有帮助，欢迎自愿赞赏，感谢支持项目持续维护。

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">频道分类</title>
+  <desc id="desc">央视、全国卫视、港澳台和国际主流频道。</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111f35"/><stop offset="1" stop-color="#172e43"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="208" rx="24" fill="#0b1525" stroke="#253b52" stroke-width="2"/>
+  <g font-family="'Microsoft YaHei','Noto Sans SC',sans-serif">
+    <g transform="translate(20 20)">
+      <rect width="280" height="170" rx="18" fill="url(#panel)"/>
+      <circle cx="140" cy="65" r="36" fill="#351a28"/><text x="140" y="73" text-anchor="middle" fill="#ff696d" font-size="24" font-weight="700">CCTV</text>
+      <text x="140" y="130" text-anchor="middle" fill="#eef5fb" font-size="21" font-weight="700">央视频道</text><text x="140" y="153" text-anchor="middle" fill="#94abc0" font-size="13">NEWS · SPORTS · CULTURE</text>
+    </g>
+    <g transform="translate(315 20)">
+      <rect width="280" height="170" rx="18" fill="url(#panel)"/>
+      <circle cx="140" cy="65" r="36" fill="#162d46"/><path d="M115 76 140 39l25 37z" fill="#57b5ff"/><path d="M123 77h34" stroke="#b4e5ff" stroke-width="4" stroke-linecap="round"/>
+      <text x="140" y="130" text-anchor="middle" fill="#eef5fb" font-size="21" font-weight="700">全国卫视</text><text x="140" y="153" text-anchor="middle" fill="#94abc0" font-size="13">NATIONAL SATELLITE TV</text>
+    </g>
+    <g transform="translate(610 20)">
+      <rect width="280" height="170" rx="18" fill="url(#panel)"/>
+      <circle cx="140" cy="65" r="36" fill="#15372f"/><path d="M117 54h46M117 66h46M117 78h46" stroke="#58dfb0" stroke-width="5" stroke-linecap="round"/>
+      <text x="140" y="130" text-anchor="middle" fill="#eef5fb" font-size="21" font-weight="700">港澳台</text><text x="140" y="153" text-anchor="middle" fill="#94abc0" font-size="13">HONG KONG · MACAU · TAIWAN</text>
+    </g>
+    <g transform="translate(905 20)">
+      <rect width="275" height="170" rx="18" fill="url(#panel)"/>
+      <circle cx="137" cy="65" r="36" fill="#30284b"/><circle cx="137" cy="65" r="23" fill="none" stroke="#b69aff" stroke-width="3"/><path d="M114 65h46M137 42c10 12 10 34 0 46M137 42c-10 12-10 34 0 46" fill="none" stroke="#b69aff" stroke-width="2"/>
+      <text x="137" y="130" text-anchor="middle" fill="#eef5fb" font-size="21" font-weight="700">国际频道</text><text x="137" y="153" text-anchor="middle" fill="#94abc0" font-size="13">WORLD NEWS &amp; ENTERTAINMENT</text>
+    </g>
+  </g>
+</svg>
