@@ -70,7 +70,7 @@
 
 <table>
   <tr>
-    <td align="center"><strong>支付宝</strong><br><a href="assets/alipay-payment.jpg"><img src="assets/alipay-payment.jpg" alt="支付宝收款二维码，点击查看原图" width="320"></a></td>
-    <td align="center"><strong>微信支付</strong><br><a href="assets/wechat-payment.jpg"><img src="assets/wechat-payment.jpg" alt="微信收款二维码，点击查看原图" width="320"></a></td>
+    <td align="center"><strong>支付宝</strong><br><img src="assets/alipay-payment.jpg" alt="支付宝收款二维码" width="320"></td>
+    <td align="center"><strong>微信支付</strong><br><img src="assets/wechat-payment.jpg" alt="微信收款二维码" width="320"></td>
   </tr>
 </table>
