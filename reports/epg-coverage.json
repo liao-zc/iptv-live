@@ -1,9 +1,9 @@
 {
-  "checked_at": "2027-01-01T22:31:34.814199+00:00",
+  "checked_at": "2027-01-02T03:57:53.000155+00:00",
   "playlist": "IPTV_ALL.m3u",
   "active_channels": 58,
-  "covered_channels": 45,
-  "coverage_ratio": 0.7759,
+  "covered_channels": 46,
+  "coverage_ratio": 0.7931,
   "missing_channels": [
     {
       "tvg_id": "ABCNews.us",
@@ -38,10 +38,6 @@
       "name": "CNA"
     },
     {
-      "tvg_id": "CNN.us",
-      "name": "CNN"
-    },
-    {
       "tvg_id": "NHKWorldJapan.jp",
       "name": "NHK World Japan"
     },
@@ -61,15 +57,15 @@
   "feeds": [
     {
       "url": "https://live.fanmingming.cn/e.xml",
-      "channel_ids": 124,
-      "channel_ids_with_programmes": 124,
+      "channel_ids": 122,
+      "channel_ids_with_programmes": 122,
       "latest_programme_start": "20270104013000 +0800",
       "error": null
     },
     {
       "url": "https://epg.112114.xyz/pp.xml.gz",
-      "channel_ids": 492,
-      "channel_ids_with_programmes": 492,
+      "channel_ids": 523,
+      "channel_ids_with_programmes": 523,
       "latest_programme_start": "20270102235900 +0800",
       "error": null
     },
@@ -85,13 +81,6 @@
   "broken_logos": [
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
-    },
-    {
-      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/CNN.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -183,6 +172,13 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/天津卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/宁夏卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -339,13 +335,6 @@
     },
     {
       "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/AlJazeera.png",
-      "ok": false,
-      "status": null,
-      "content_type": null,
-      "error": "HTTPError: HTTP Error 423: Locked"
-    },
-    {
-      "url": "https://gitee.com/suxuang/TVlogo/raw/main/img/CNN.png",
       "ok": false,
       "status": null,
       "content_type": null,
@@ -570,6 +559,13 @@
     },
     {
       "url": "https://live.fanmingming.cn/tv/天津卫视.png",
+      "ok": false,
+      "status": null,
+      "content_type": null,
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 8-11: ordinal not in range(128)"
+    },
+    {
+      "url": "https://live.fanmingming.cn/tv/宁夏卫视.png",
       "ok": false,
       "status": null,
       "content_type": null,

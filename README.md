@@ -24,7 +24,7 @@
 本仓库每天自动运行直播源采集、校验和播放列表更新任务。任务按北京时间每日约 **00:17** 触发；有变更时发布新的 M3U。
 
 > 🕒 **当前 M3U 更新时间（北京时间）**<br>
-> 本仓库 M3U 文件最近更新时间（北京时间）：**2027-01-02 06:31:40**。
+> 本仓库 M3U 文件最近更新时间（北京时间）：**2027-01-02 11:57:56**。
 
 ## 频道与节目单
 
@@ -45,7 +45,7 @@
 
 | 来源 | 订阅地址 | 文件更新时间（北京时间） |
 | --- | --- | --- |
-| hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2027-01-02 06:08:08 |
+| hujingguang/ChinaIPTV | [M3U](https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8) | 2027-01-02 11:08:10 |
 | YueChan/Live | [M3U](https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u) | 2026-12-22 20:28:41 |
 | vbskycn/iptv（IPv4） | [M3U](https://live.zbds.top/tv/iptv4.m3u) · [备用](https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u) | 2027-01-02 06:06:59 |
 | suxuang/myIPTV（IPv4） | [M3U](https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u) · [备用](https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u) | 2026-12-10 09:16:25 |
@@ -56,7 +56,7 @@
 | Guovin/TV | [M3U](https://raw.githubusercontent.com/Guovin/TV/gd/output/result.m3u) | 2026-08-27 14:06:24 |
 | iptv-org 中国 | [M3U](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 2026-12-30 20:13:50 |
 | Free-TV/IPTV | [M3U](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | 2026-12-20 05:21:25 |
-| iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2027-01-01 20:13:17 |
+| iptv-org 港澳及国际精选频道 | [频道列表](https://github.com/iptv-org/iptv/tree/master/streams) | 2027-01-02 08:21:41 |
 | YanG-1989/m3u | [M3U](https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u) | 2026-09-18 18:28:52 |
 | best-fan/iptv-sources | [M3U](https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8) | 2027-01-02 04:48:44 |
 
