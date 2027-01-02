@@ -104,6 +104,13 @@
       ]
     },
     {
+      "name": "best-fan/iptv-sources",
+      "urls": [
+        "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8",
+        "https://cdn.jsdelivr.net/gh/best-fan/iptv-sources@main/cn_all.m3u8"
+      ]
+    },
+    {
       "name": "YueChan/Live",
       "urls": [
         "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u"

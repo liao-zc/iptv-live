@@ -25,7 +25,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 from channel_identity import unique_playback_urls
-from playlist_output import write_playlists
+from playlist_output import is_blacklisted, write_playlists
 from stream_checks import balanced_candidates, media_probe, decode_video, detect_placeholder, select_decoded
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -657,6 +657,11 @@ def collect_candidates(config: dict) -> list[Candidate]:
                 ]
             items.extend(parsed)
     items.extend(issue_candidates(timeout))
+    before_blacklist = len(items)
+    items = [item for item in items if not is_blacklisted(item, ROOT)]
+    blocked_count = before_blacklist - len(items)
+    if blocked_count:
+        print(f"blacklisted_candidates={blocked_count}")
     items = admit_catalog_channels(items)
     assign_keys(items)
     apply_channel_logos(items)
@@ -1107,6 +1112,8 @@ def merge_fresh_probe_reports(
             except TypeError:
                 continue
             if item.source in RETIRED_UPSTREAM_SOURCES:
+                continue
+            if is_blacklisted(item, ROOT):
                 continue
             if configured_channel_rejection(item):
                 continue
